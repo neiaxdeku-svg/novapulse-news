@@ -1,19 +1,84 @@
 {
-  "updatedAt": "2026-11-29T00:45:52.393Z",
+  "updatedAt": "2026-11-29T06:55:10.632Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50682897",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "summary": "Discussion with 18 upvotes and 4 comments on Hacker News.",
-      "url": "https://github.com/Zabaca/peat",
+      "id": "hn-50685334",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "summary": "Discussion with 20 upvotes and 2 comments on Hacker News.",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-28T22:39:20.000Z",
+      "publishedAt": "2026-11-29T05:43:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 18
+      "reactions": 20
+    },
+    {
+      "id": "hn-50685105",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "summary": "Discussion with 16 upvotes and 3 comments on Hacker News.",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T04:52:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 16
+    },
+    {
+      "id": "hn-50684400",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "summary": "Discussion with 190 upvotes and 52 comments on Hacker News.",
+      "url": "https://www.attentionshoppers.net/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 190
+    },
+    {
+      "id": "hn-50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "summary": "Discussion with 56 upvotes and 17 comments on Hacker News.",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T01:14:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 56
+    },
+    {
+      "id": "hn-50683945",
+      "title": "Cryptography Incident Review Group",
+      "summary": "Discussion with 52 upvotes and 17 comments on Hacker News.",
+      "url": "https://cirg.org/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T01:10:45.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 52
+    },
+    {
+      "id": "hn-50683565",
+      "title": "Lua as a Query Language",
+      "summary": "Discussion with 58 upvotes and 17 comments on Hacker News.",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T00:09:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 58
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -31,7 +96,7 @@
     {
       "id": "hn-50682659",
       "title": "PocketBase has moved off GitHub",
-      "summary": "Discussion with 116 upvotes and 48 comments on Hacker News.",
+      "summary": "Discussion with 283 upvotes and 120 comments on Hacker News.",
       "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +104,12 @@
       "publishedAt": "2026-11-28T22:12:15.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 116
+      "reactions": 283
     },
     {
       "id": "hn-50682381",
       "title": "The importance of understanding what the fuck is going on",
-      "summary": "Discussion with 21 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 294 upvotes and 177 comments on Hacker News.",
       "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,33 +117,7 @@
       "publishedAt": "2026-11-28T21:41:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 21
-    },
-    {
-      "id": "hn-50682132",
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "summary": "Discussion with 32 upvotes and 5 comments on Hacker News.",
-      "url": "https://archive95.net/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T21:17:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 32
-    },
-    {
-      "id": "hn-50681878",
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "summary": "Discussion with 30 upvotes and 17 comments on Hacker News.",
-      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T20:47:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 30
+      "reactions": 294
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +135,7 @@
     {
       "id": "hn-50681616",
       "title": "Show HN: I made a tiny live replica of SFO",
-      "summary": "Discussion with 246 upvotes and 93 comments on Hacker News.",
+      "summary": "Discussion with 416 upvotes and 124 comments on Hacker News.",
       "url": "https://tinysfo.com/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,12 +143,12 @@
       "publishedAt": "2026-11-28T20:19:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 246
+      "reactions": 416
     },
     {
       "id": "hn-50681509",
       "title": "Gmail \"Send as\" ends January 2027",
-      "summary": "Discussion with 250 upvotes and 167 comments on Hacker News.",
+      "summary": "Discussion with 376 upvotes and 216 comments on Hacker News.",
       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,20 +156,7 @@
       "publishedAt": "2026-11-28T20:07:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 250
-    },
-    {
-      "id": "hn-50680175",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "summary": "Discussion with 150 upvotes and 88 comments on Hacker News.",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T17:53:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 150
+      "reactions": 376
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -148,7 +174,7 @@
     {
       "id": "hn-50679708",
       "title": "Computer Disease (2020)",
-      "summary": "Discussion with 193 upvotes and 71 comments on Hacker News.",
+      "summary": "Discussion with 231 upvotes and 88 comments on Hacker News.",
       "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +182,7 @@
       "publishedAt": "2026-11-28T17:12:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 193
+      "reactions": 231
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +200,7 @@
     {
       "id": "hn-50678901",
       "title": "Silently degrading the model's capabilities is sabotage",
-      "summary": "Discussion with 606 upvotes and 248 comments on Hacker News.",
+      "summary": "Discussion with 780 upvotes and 315 comments on Hacker News.",
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,7 +208,7 @@
       "publishedAt": "2026-11-28T15:55:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 606
+      "reactions": 780
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -198,32 +224,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50676723",
-      "title": "Audible removes download option for purchased audiobooks",
-      "summary": "Discussion with 1046 upvotes and 414 comments on Hacker News.",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T11:51:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1046
-    },
-    {
-      "id": "hn-50676390",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "Discussion with 899 upvotes and 343 comments on Hacker News.",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-28T10:37:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 899
-    },
-    {
       "id": "devto-5137547",
       "title": "What If Every AI Model Was a Pokémon? I Built It.",
       "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
@@ -234,7 +234,7 @@
       "publishedAt": "2026-11-28T10:30:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fslbmv8oslbagdqwl6k2m.png",
       "readTime": "3 min read",
-      "reactions": 28
+      "reactions": 29
     },
     {
       "id": "devto-5134033",
@@ -260,7 +260,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 36
+      "reactions": 38
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -302,32 +302,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50658063",
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "summary": "Discussion with 47 upvotes and 3 comments on Hacker News.",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-26T18:25:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 47
-    },
-    {
-      "id": "hn-50657937",
-      "title": "Nightmare mode: simulating disk failures",
-      "summary": "Discussion with 19 upvotes and 1 comments on Hacker News.",
-      "url": "https://antithesis.com/blog/2026/nightmare-mode/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-26T18:13:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 19
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "A month with the iPhone Duo has changed how I use my phone",
       "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate....",
@@ -352,6 +326,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-50656350",
+      "title": "People who refuse to let their gadgets die",
+      "summary": "Discussion with 10 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-26T15:34:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 10
     },
     {
       "id": "devto-5124143",
@@ -403,7 +390,7 @@
       "publishedAt": "2026-11-26T08:03:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhjra6otsf5yefyzhgnj.jpg",
       "readTime": "3 min read",
-      "reactions": 101
+      "reactions": 102
     },
     {
       "id": "devto-5119155",
@@ -419,6 +406,19 @@
       "reactions": 19
     },
     {
+      "id": "hn-50641990",
+      "title": "Optimizing Rustc's next trait solver",
+      "summary": "Discussion with 80 upvotes and 5 comments on Hacker News.",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-25T13:23:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
+    },
+    {
       "id": "devto-5114865",
       "title": "Stop AI Agents Acting on Bluffs? A Strands Decider 2B Tool Gate Test",
       "summary": "I tested Strands Decider 2B as an AI agent tool gate on 16 refund cases against Nova Pro as a judge: accuracy, thresholds, injection, latency, cost.",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-11-25T13:14:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc11es4k88vaf17kf0ahu.png",
       "readTime": "11 min read",
-      "reactions": 44
+      "reactions": 45
     },
     {
       "id": "devto-5113886",
@@ -458,17 +458,17 @@
       "reactions": 85
     },
     {
-      "id": "hn-50637487",
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "summary": "Discussion with 72 upvotes and 25 comments on Hacker News.",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "id": "hn-50636799",
+      "title": "The Rise of Low Precision Floating Point",
+      "summary": "Discussion with 22 upvotes and 1 comments on Hacker News.",
+      "url": "https://arxiv.org/abs/2611.00301",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-25T02:06:32.000Z",
+      "publishedAt": "2026-11-25T00:17:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 72
+      "reactions": 22
     },
     {
       "id": "devto-5109914",
@@ -562,6 +562,19 @@
       "reactions": 105
     },
     {
+      "id": "devto-5089186",
+      "title": "Beyond Aurora: Sub-20ms Real-Time Payment Fraud & Vector Search with Google Cloud AlloyDB, SCaNN, and Gemini",
+      "summary": "1. Starting from Zero: The 50-Millisecond Coffee Mystery   Imagine you are standing at a...",
+      "url": "https://dev.to/gde/beyond-aurora-sub-20ms-real-time-payment-fraud-vector-search-with-google-cloud-alloydb-scann-ani",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-21T16:15:54Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpadfaentfm28632ec3zy.png",
+      "readTime": "50 min read",
+      "reactions": 36
+    },
+    {
       "id": "devto-5080715",
       "title": "The Chairs Are Back. The Coffee Is On. ☕",
       "summary": "Welcome to The Third Cup.           The Renovation Is Done. We're Open Again!   Finally, the...",
@@ -598,7 +611,7 @@
       "publishedAt": "2026-11-20T16:28:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fha5ti01f54tg2zar52fk.png",
       "readTime": "4 min read",
-      "reactions": 66
+      "reactions": 68
     },
     {
       "id": "devto-5081870",
@@ -702,20 +715,7 @@
       "publishedAt": "2026-11-19T07:21:48Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz1fpw7x5hnz7q1xptklj.jpg",
       "readTime": "16 min read",
-      "reactions": 27
-    },
-    {
-      "id": "devto-5069884",
-      "title": "Stratagems #36: They Finished Their Coffee. The AI Still Has No Answer.",
-      "summary": "Know When to Walk Away  The Thirty-Six Stratagems, Stratagem 36               Open as Usual   When...",
-      "url": "https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-19T03:35:10Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6v4hhay53j7anx0qrai8.png",
-      "readTime": "11 min read",
-      "reactions": 119
+      "reactions": 28
     }
   ]
 }
