@@ -1,7 +1,215 @@
 {
-  "updatedAt": "2026-11-29T18:39:49.975Z",
+  "updatedAt": "2026-11-30T00:51:59.124Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor....",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50693812",
+      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+      "summary": "Discussion with 8 upvotes and 2 comments on Hacker News.",
+      "url": "https://ache.one/notes/the-us-lock-of-the-web",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:54:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 8
+    },
+    {
+      "id": "hn-50693649",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "summary": "Discussion with 48 upvotes and 26 comments on Hacker News.",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 48
+    },
+    {
+      "id": "hn-50693623",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "summary": "Discussion with 28 upvotes and 3 comments on Hacker News.",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:36:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
+      "id": "hn-50693617",
+      "title": "Self-hosted software development factory",
+      "summary": "Discussion with 24 upvotes and 14 comments on Hacker News.",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:36:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50693569",
+      "title": "Post-Quantum Encryption Adoption",
+      "summary": "Discussion with 17 upvotes and 1 comments on Hacker News.",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 17
+    },
+    {
+      "id": "hn-50693390",
+      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+      "summary": "Discussion with 18 upvotes and 3 comments on Hacker News.",
+      "url": "https://github.com/oxydizer/rediwm",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:12:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 18
+    },
+    {
+      "id": "hn-50693315",
+      "title": "Banned from Google?",
+      "summary": "Discussion with 173 upvotes and 77 comments on Hacker News.",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T23:02:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 173
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates....",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Is the newsletter business slowing down?",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI....",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-29T20:20:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50691466",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "Discussion with 132 upvotes and 70 comments on Hacker News.",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T19:54:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 132
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-29T19:46:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Trump-backed crypto token takes another dive",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high....",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T18:38:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50690685",
+      "title": "Why I can't sell you a €1 email inbox",
+      "summary": "Discussion with 646 upvotes and 308 comments on Hacker News.",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 646
+    },
+    {
+      "id": "hn-50690404",
+      "title": "Underrated reasons to be thankful VI",
+      "summary": "Discussion with 128 upvotes and 39 comments on Hacker News.",
+      "url": "https://dynomight.net/thanks-6/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-29T18:03:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 128
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
@@ -14,19 +222,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50690267",
-      "title": "Microplastics in Household Dust",
-      "summary": "Discussion with 40 upvotes and 20 comments on Hacker News.",
-      "url": "https://idw-online.de/en/news881452",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T17:48:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 40
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -44,7 +239,7 @@
     {
       "id": "hn-50690043",
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "summary": "Discussion with 39 upvotes and 14 comments on Hacker News.",
+      "summary": "Discussion with 181 upvotes and 90 comments on Hacker News.",
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,25 +247,12 @@
       "publishedAt": "2026-11-29T17:26:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 39
-    },
-    {
-      "id": "hn-50689977",
-      "title": "Building an Unpopular World",
-      "summary": "Discussion with 27 upvotes and 19 comments on Hacker News.",
-      "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T17:19:13.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 27
+      "reactions": 181
     },
     {
       "id": "hn-50689903",
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "summary": "Discussion with 95 upvotes and 34 comments on Hacker News.",
+      "summary": "Discussion with 183 upvotes and 67 comments on Hacker News.",
       "url": "https://arxiv.org/abs/2611.27425",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,7 +260,7 @@
       "publishedAt": "2026-11-29T17:12:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 95
+      "reactions": 183
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +278,7 @@
     {
       "id": "hn-50689816",
       "title": "If you want failover to work well, use it often",
-      "summary": "Discussion with 73 upvotes and 14 comments on Hacker News.",
+      "summary": "Discussion with 279 upvotes and 71 comments on Hacker News.",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,46 +286,7 @@
       "publishedAt": "2026-11-29T17:02:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 73
-    },
-    {
-      "id": "hn-50689469",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "summary": "Discussion with 29 upvotes and 12 comments on Hacker News.",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T16:32:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 29
-    },
-    {
-      "id": "hn-50689389",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "summary": "Discussion with 99 upvotes and 26 comments on Hacker News.",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-11-29T16:24:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 99
-    },
-    {
-      "id": "hn-50689083",
-      "title": "A portable SCTP userland stack",
-      "summary": "Discussion with 20 upvotes and 8 comments on Hacker News.",
-      "url": "https://github.com/sctplab/usrsctp",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T15:51:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 20
+      "reactions": 279
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -159,48 +302,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
-      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of...",
-      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T15:04:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50687538",
-      "title": "Your family should have a shared two-factor authentication code",
-      "summary": "Discussion with 222 upvotes and 73 comments on Hacker News.",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T13:02:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 222
-    },
-    {
-      "id": "hn-50687448",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "summary": "Discussion with 142 upvotes and 52 comments on Hacker News.",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T12:51:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 142
-    },
-    {
       "id": "hn-50686688",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "summary": "Discussion with 488 upvotes and 240 comments on Hacker News.",
+      "summary": "Discussion with 587 upvotes and 294 comments on Hacker News.",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,46 +312,20 @@
       "publishedAt": "2026-11-29T10:46:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 488
+      "reactions": 587
     },
     {
-      "id": "hn-50685643",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "summary": "Discussion with 191 upvotes and 56 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T06:58:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 191
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "devto-5134132",
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "summary": "Introduction   With the advent of AI, documentation has taken a more important place than...",
+      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-11-28T22:28:01.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-28T20:45:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "publishedAt": "2026-11-28T19:36:20Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83jhyx2ehfjtwx3nw75v.jpg",
+      "readTime": "7 min read",
+      "reactions": 13
     },
     {
       "id": "devto-5140828",
@@ -263,32 +341,6 @@
       "reactions": 40
     },
     {
-      "id": "hn-50680841",
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "summary": "Discussion with 99 upvotes and 69 comments on Hacker News.",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T18:57:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 99
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own....",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5140206",
       "title": "Your MCP tool is an API for an unreliable caller",
       "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
@@ -300,45 +352,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fa7d6baef-7b6c-4748-836f-127c7553edd5%2Fpublic",
       "readTime": "9 min read",
       "reactions": 11
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T16:43:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50678242",
-      "title": "An exhaustive review of design tool hover areas",
-      "summary": "Discussion with 107 upvotes and 11 comments on Hacker News.",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-28T14:49:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 107
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-28T14:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
     },
     {
       "id": "devto-5137547",
@@ -354,6 +367,19 @@
       "reactions": 29
     },
     {
+      "id": "hn-50671342",
+      "title": "So, I rewrote my game in C3",
+      "summary": "Discussion with 23 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-27T20:29:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 23
+    },
+    {
       "id": "devto-5134033",
       "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
       "summary": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you ship languages you despise, and how four Dart scars caught a live bug in a Python flight recorder.",
@@ -367,19 +393,6 @@
       "reactions": 20
     },
     {
-      "id": "hn-50665337",
-      "title": "The Math Behind Counter-Strike Surfing",
-      "summary": "Discussion with 143 upvotes and 22 comments on Hacker News.",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-27T10:47:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 143
-    },
-    {
       "id": "devto-5131295",
       "title": "How I built my own OS",
       "summary": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 42
+      "reactions": 43
     },
     {
       "id": "devto-5124143",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-11-26T09:02:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiokr8xrxb7kgmfnk1h7s.jpg",
       "readTime": "5 min read",
-      "reactions": 39
+      "reactions": 40
     },
     {
       "id": "devto-5120802",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-11-25T13:14:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc11es4k88vaf17kf0ahu.png",
       "readTime": "11 min read",
-      "reactions": 47
+      "reactions": 49
     },
     {
       "id": "devto-5113886",
@@ -547,6 +560,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4f8au80065l84a0rczy.png",
       "readTime": "9 min read",
       "reactions": 19
+    },
+    {
+      "id": "devto-5102818",
+      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
+      "summary": "How stateful agent harnesses run, suspend, and wake in under a second on Agent Substrate 1.0, from one VM to millions of actors.",
+      "url": "https://dev.to/googlecloud/why-millions-of-agents-dont-need-millions-of-vms-on-agent-substrate-2ech",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-23T19:48:10Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fjourney.B8FF4Gwi_1AhrgO.webp",
+      "readTime": "9 min read",
+      "reactions": 8
     },
     {
       "id": "devto-5032798",
@@ -690,32 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsaykgc6y8kkun5ps5gam.jpg",
       "readTime": "21 min read",
       "reactions": 39
-    },
-    {
-      "id": "devto-5076491",
-      "title": "What team-wide AI adoption actually takes",
-      "summary": "I've tried nearly every way to make AI practical at work: new models, routers, agent frameworks,...",
-      "url": "https://dev.to/peter/what-team-wide-ai-adoption-actually-takes-1gbh",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-20T00:36:25Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu7kwsgmm696mwcbkbl0k.png",
-      "readTime": "4 min read",
-      "reactions": 57
-    },
-    {
-      "id": "devto-5076355",
-      "title": "Publishing Markdown to a LinkedIn Article from an Agent Skill",
-      "summary": "LinkedIn's article editor saves two heading levels and no inline code, and its page cannot parse HTML. A step by step walk-through of the LinkedIn article destination in publishing-kit, tested by publishing the kit's own walk-through through it.",
-      "url": "https://dev.to/gde/publishing-markdown-to-a-linkedin-article-from-an-agent-skill-1hbj",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-19T19:45:08Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fpublishing-kit%2Fmain%2Farticles%2Flinkedin-article%2Fcover.dbf080b2.jpg",
-      "readTime": "10 min read",
-      "reactions": 25
     }
   ]
 }
