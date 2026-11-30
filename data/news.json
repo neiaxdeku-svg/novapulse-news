@@ -1,7 +1,46 @@
 {
-  "updatedAt": "2026-11-30T00:51:59.124Z",
+  "updatedAt": "2026-11-30T07:17:14.483Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50695689",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "summary": "Discussion with 20 upvotes and 1 comments on Hacker News.",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T04:17:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 20
+    },
+    {
+      "id": "hn-50695539",
+      "title": "Sudoku's Hidden Rule",
+      "summary": "Discussion with 129 upvotes and 61 comments on Hacker News.",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T03:49:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 129
+    },
+    {
+      "id": "hn-50694650",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "summary": "Discussion with 61 upvotes and 10 comments on Hacker News.",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T01:40:11.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 61
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
@@ -16,22 +55,22 @@
       "reactions": 100
     },
     {
-      "id": "hn-50693812",
-      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
-      "summary": "Discussion with 8 upvotes and 2 comments on Hacker News.",
-      "url": "https://ache.one/notes/the-us-lock-of-the-web",
+      "id": "hn-50693701",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "summary": "Discussion with 136 upvotes and 94 comments on Hacker News.",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-29T23:54:57.000Z",
+      "publishedAt": "2026-11-29T23:42:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 8
+      "reactions": 136
     },
     {
       "id": "hn-50693649",
-      "title": "Claude and I Found a Dwarf Planet Candidate",
-      "summary": "Discussion with 48 upvotes and 26 comments on Hacker News.",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "Discussion with 301 upvotes and 127 comments on Hacker News.",
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +78,12 @@
       "publishedAt": "2026-11-29T23:39:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 48
+      "reactions": 301
     },
     {
       "id": "hn-50693623",
       "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "summary": "Discussion with 28 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 81 upvotes and 22 comments on Hacker News.",
       "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +91,12 @@
       "publishedAt": "2026-11-29T23:36:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 28
+      "reactions": 81
     },
     {
       "id": "hn-50693617",
       "title": "Self-hosted software development factory",
-      "summary": "Discussion with 24 upvotes and 14 comments on Hacker News.",
+      "summary": "Discussion with 131 upvotes and 54 comments on Hacker News.",
       "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,12 +104,12 @@
       "publishedAt": "2026-11-29T23:36:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 24
+      "reactions": 131
     },
     {
       "id": "hn-50693569",
-      "title": "Post-Quantum Encryption Adoption",
-      "summary": "Discussion with 17 upvotes and 1 comments on Hacker News.",
+      "title": "Post-quantum encryption adoption",
+      "summary": "Discussion with 213 upvotes and 94 comments on Hacker News.",
       "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,33 +117,7 @@
       "publishedAt": "2026-11-29T23:31:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 17
-    },
-    {
-      "id": "hn-50693390",
-      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-      "summary": "Discussion with 18 upvotes and 3 comments on Hacker News.",
-      "url": "https://github.com/oxydizer/rediwm",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T23:12:16.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 18
-    },
-    {
-      "id": "hn-50693315",
-      "title": "Banned from Google?",
-      "summary": "Discussion with 173 upvotes and 77 comments on Hacker News.",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T23:02:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 173
+      "reactions": 213
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -146,19 +159,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50691466",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "summary": "Discussion with 132 upvotes and 70 comments on Hacker News.",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T19:54:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 132
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
       "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
@@ -183,32 +183,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50690685",
-      "title": "Why I can't sell you a €1 email inbox",
-      "summary": "Discussion with 646 upvotes and 308 comments on Hacker News.",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-29T18:35:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 646
-    },
-    {
-      "id": "hn-50690404",
-      "title": "Underrated reasons to be thankful VI",
-      "summary": "Discussion with 128 upvotes and 39 comments on Hacker News.",
-      "url": "https://dynomight.net/thanks-6/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T18:03:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 128
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -239,7 +213,7 @@
     {
       "id": "hn-50690043",
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "summary": "Discussion with 181 upvotes and 90 comments on Hacker News.",
+      "summary": "Discussion with 231 upvotes and 111 comments on Hacker News.",
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,12 +221,12 @@
       "publishedAt": "2026-11-29T17:26:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 181
+      "reactions": 231
     },
     {
       "id": "hn-50689903",
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "summary": "Discussion with 183 upvotes and 67 comments on Hacker News.",
+      "summary": "Discussion with 224 upvotes and 71 comments on Hacker News.",
       "url": "https://arxiv.org/abs/2611.27425",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,7 +234,7 @@
       "publishedAt": "2026-11-29T17:12:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 183
+      "reactions": 224
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -278,7 +252,7 @@
     {
       "id": "hn-50689816",
       "title": "If you want failover to work well, use it often",
-      "summary": "Discussion with 279 upvotes and 71 comments on Hacker News.",
+      "summary": "Discussion with 377 upvotes and 89 comments on Hacker News.",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,7 +260,7 @@
       "publishedAt": "2026-11-29T17:02:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 279
+      "reactions": 377
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -300,19 +274,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50686688",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "summary": "Discussion with 587 upvotes and 294 comments on Hacker News.",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-29T10:46:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 587
     },
     {
       "id": "devto-5134132",
@@ -338,7 +299,7 @@
       "publishedAt": "2026-11-28T19:08:58Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg",
       "readTime": "8 min read",
-      "reactions": 40
+      "reactions": 43
     },
     {
       "id": "devto-5140206",
@@ -367,17 +328,43 @@
       "reactions": 29
     },
     {
-      "id": "hn-50671342",
-      "title": "So, I rewrote my game in C3",
-      "summary": "Discussion with 23 upvotes and 1 comments on Hacker News.",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "id": "hn-50676130",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "summary": "Discussion with 25 upvotes and 0 comments on Hacker News.",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-27T20:29:30.000Z",
+      "publishedAt": "2026-11-28T09:42:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 23
+      "reactions": 25
+    },
+    {
+      "id": "hn-50673375",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "summary": "Discussion with 15 upvotes and 3 comments on Hacker News.",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-28T01:08:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 15
+    },
+    {
+      "id": "hn-50673082",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "summary": "Discussion with 33 upvotes and 3 comments on Hacker News.",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-28T00:25:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 33
     },
     {
       "id": "devto-5134033",
@@ -403,7 +390,20 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 43
+      "reactions": 48
+    },
+    {
+      "id": "devto-5126732",
+      "title": "Before You Trust the Canary, Plant a Bug",
+      "summary": "Part 2 of The Art of the Canary in the Age of AI. Still no new agent results. This one is...",
+      "url": "https://dev.to/copyleftdev/before-you-trust-the-canary-plant-a-bug-1k5a",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-26T18:02:26Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=500,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ytimg.com%2Fvi%2Frmre7WVyYr4%2Fmaxresdefault.jpg",
+      "readTime": "10 min read",
+      "reactions": 24
     },
     {
       "id": "devto-5124143",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-11-26T09:02:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiokr8xrxb7kgmfnk1h7s.jpg",
       "readTime": "5 min read",
-      "reactions": 40
+      "reactions": 41
     },
     {
       "id": "devto-5120802",
@@ -442,7 +442,7 @@
       "publishedAt": "2026-11-26T08:16:05Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkec3yfhirrh3b4h4baqj.png",
       "readTime": "3 min read",
-      "reactions": 106
+      "reactions": 108
     },
     {
       "id": "devto-5108945",
@@ -455,7 +455,7 @@
       "publishedAt": "2026-11-26T08:03:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhjra6otsf5yefyzhgnj.jpg",
       "readTime": "3 min read",
-      "reactions": 108
+      "reactions": 112
     },
     {
       "id": "devto-5119155",
@@ -507,7 +507,20 @@
       "publishedAt": "2026-11-25T04:03:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi4klmrn7fetfysknbgcj.webp",
       "readTime": "10 min read",
-      "reactions": 87
+      "reactions": 88
+    },
+    {
+      "id": "hn-50635246",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "summary": "Discussion with 103 upvotes and 49 comments on Hacker News.",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-24T21:49:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 103
     },
     {
       "id": "devto-5109914",
@@ -598,7 +611,7 @@
       "publishedAt": "2026-11-23T13:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uuq7fbkp06wlff82efc.png",
       "readTime": "13 min read",
-      "reactions": 50
+      "reactions": 51
     },
     {
       "id": "devto-5091929",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0iw1v236kimfe2ajhymq.png",
       "readTime": "1 min read",
       "reactions": 43
-    },
-    {
-      "id": "devto-5079085",
-      "title": "Everybody Has an AI Apocalypse Story. Almost Nobody Reads the Fine Print.",
-      "summary": "Think back to the first time you pictured AI.  Maybe it was HAL's calm red eye refusing to open the...",
-      "url": "https://dev.to/kenielzep97/everybody-has-an-ai-apocalypse-story-almost-nobody-reads-the-fine-print-43hm",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-20T05:31:00Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsaykgc6y8kkun5ps5gam.jpg",
-      "readTime": "21 min read",
-      "reactions": 39
     }
   ]
 }
