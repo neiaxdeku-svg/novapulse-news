@@ -1,7 +1,124 @@
 {
-  "updatedAt": "2026-12-01T08:13:24.054Z",
+  "updatedAt": "2026-12-01T13:54:52.515Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50714945",
+      "title": "Advent of Code 2026",
+      "summary": "Discussion with 4 upvotes and 0 comments on Hacker News.",
+      "url": "https://adventofcode.com/2026",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T13:47:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 4
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Amazon is shutting down its Kindle e-book store in India",
+      "summary": "Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods....",
+      "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T13:04:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50713966",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "summary": "Discussion with 121 upvotes and 67 comments on Hacker News.",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-01T12:13:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 121
+    },
+    {
+      "id": "hn-50713737",
+      "title": "Baggins End",
+      "summary": "Discussion with 27 upvotes and 10 comments on Hacker News.",
+      "url": "https://www.bagginsend.net/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T11:48:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 27
+    },
+    {
+      "id": "hn-50713581",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "summary": "Discussion with 71 upvotes and 18 comments on Hacker News.",
+      "url": "https://draftmux.raine.dev/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T11:29:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 71
+    },
+    {
+      "id": "hn-50713342",
+      "title": "Goals don't work. Rely on your values",
+      "summary": "Discussion with 77 upvotes and 32 comments on Hacker News.",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T11:00:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 77
+    },
+    {
+      "id": "hn-50712416",
+      "title": "Hetzner Inference API",
+      "summary": "Discussion with 309 upvotes and 113 comments on Hacker News.",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T08:51:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 309
+    },
+    {
+      "id": "hn-50712373",
+      "title": "Bob's Company",
+      "summary": "Discussion with 286 upvotes and 153 comments on Hacker News.",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T08:46:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 286
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027....",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-01T08:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
@@ -29,19 +146,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50711540",
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "summary": "Discussion with 18 upvotes and 2 comments on Hacker News.",
-      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T06:46:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 18
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
       "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.” ...",
@@ -57,7 +161,7 @@
     {
       "id": "hn-50710269",
       "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "summary": "Discussion with 117 upvotes and 28 comments on Hacker News.",
+      "summary": "Discussion with 219 upvotes and 46 comments on Hacker News.",
       "url": "https://blog.cloudflare.com/open-clairic/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,12 +169,12 @@
       "publishedAt": "2026-12-01T03:08:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 117
+      "reactions": 219
     },
     {
       "id": "hn-50709211",
       "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "summary": "Discussion with 136 upvotes and 80 comments on Hacker News.",
+      "summary": "Discussion with 232 upvotes and 127 comments on Hacker News.",
       "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,33 +182,7 @@
       "publishedAt": "2026-12-01T00:50:51.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 136
-    },
-    {
-      "id": "hn-50708988",
-      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-      "summary": "Discussion with 73 upvotes and 20 comments on Hacker News.",
-      "url": "https://retrocomputing.stackexchange.com/questions/15611",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-01T00:27:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 73
-    },
-    {
-      "id": "hn-50708657",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "summary": "Discussion with 197 upvotes and 51 comments on Hacker News.",
-      "url": "https://adventofpuzzles.io/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T00:01:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 197
+      "reactions": 232
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,22 +198,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50707904",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "Discussion with 246 upvotes and 122 comments on Hacker News.",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T23:00:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 246
-    },
-    {
       "id": "hn-50707866",
       "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "summary": "Discussion with 384 upvotes and 247 comments on Hacker News.",
+      "summary": "Discussion with 523 upvotes and 377 comments on Hacker News.",
       "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,12 +208,12 @@
       "publishedAt": "2026-11-30T22:58:26.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 384
+      "reactions": 523
     },
     {
       "id": "hn-50707834",
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "Discussion with 585 upvotes and 304 comments on Hacker News.",
+      "summary": "Discussion with 723 upvotes and 371 comments on Hacker News.",
       "url": "https://cirg.org/statements/1/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +221,7 @@
       "publishedAt": "2026-11-30T22:55:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 585
+      "reactions": 723
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -170,32 +235,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50707490",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "summary": "Discussion with 146 upvotes and 55 comments on Hacker News.",
-      "url": "https://bel.belfortlabs.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T22:27:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 146
-    },
-    {
-      "id": "hn-50706614",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary": "Discussion with 241 upvotes and 103 comments on Hacker News.",
-      "url": "https://usb2shell.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T21:26:04.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 241
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -239,7 +278,7 @@
     {
       "id": "hn-50705136",
       "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "Discussion with 426 upvotes and 162 comments on Hacker News.",
+      "summary": "Discussion with 524 upvotes and 199 comments on Hacker News.",
       "url": "https://www.crowdgpt.net/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,33 +286,7 @@
       "publishedAt": "2026-11-30T19:48:01.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 426
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October....",
-      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T19:14:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50704063",
-      "title": "People must remain in control of the future",
-      "summary": "Discussion with 228 upvotes and 352 comments on Hacker News.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T18:49:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 228
+      "reactions": 524
     },
     {
       "id": "devto-5153559",
@@ -286,33 +299,7 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 19
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"...",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T17:28:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50699609",
-      "title": "We Must Pace the Frontier, Part 2",
-      "summary": "Discussion with 481 upvotes and 948 comments on Hacker News.",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T13:35:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 481
+      "reactions": 32
     },
     {
       "id": "devto-5152137",
@@ -325,7 +312,7 @@
       "publishedAt": "2026-11-30T13:26:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
       "readTime": "13 min read",
-      "reactions": 8
+      "reactions": 16
     },
     {
       "id": "devto-5151123",
@@ -338,7 +325,7 @@
       "publishedAt": "2026-11-30T11:16:16Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcelwui8jb14rwgeqhuf.jpg",
       "readTime": "6 min read",
-      "reactions": 97
+      "reactions": 99
     },
     {
       "id": "devto-5147322",
@@ -351,33 +338,33 @@
       "publishedAt": "2026-11-29T23:45:29Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
       "readTime": "11 min read",
-      "reactions": 25
+      "reactions": 26
     },
     {
-      "id": "hn-50686422",
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "summary": "Discussion with 101 upvotes and 9 comments on Hacker News.",
-      "url": "https://github.com/Th0rgal/satmux",
+      "id": "hn-50688056",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "summary": "Discussion with 36 upvotes and 20 comments on Hacker News.",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-29T09:50:16.000Z",
+      "publishedAt": "2026-11-29T14:10:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 101
+      "reactions": 36
     },
     {
-      "id": "hn-50684523",
-      "title": "Reading unreadable tapes: A universal reader for mini QIC cartridges",
-      "summary": "Discussion with 6 upvotes and 0 comments on Hacker News.",
-      "url": "https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader",
+      "id": "hn-50685007",
+      "title": "Chez Scheme from a Clojurian Perspective",
+      "summary": "Discussion with 43 upvotes and 33 comments on Hacker News.",
+      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-29T02:47:05.000Z",
+      "publishedAt": "2026-11-29T04:30:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 6
+      "reactions": 43
     },
     {
       "id": "devto-5134132",
@@ -390,7 +377,7 @@
       "publishedAt": "2026-11-28T19:36:20Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83jhyx2ehfjtwx3nw75v.jpg",
       "readTime": "7 min read",
-      "reactions": 21
+      "reactions": 22
     },
     {
       "id": "devto-5140828",
@@ -403,7 +390,33 @@
       "publishedAt": "2026-11-28T19:08:58Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg",
       "readTime": "8 min read",
-      "reactions": 56
+      "reactions": 59
+    },
+    {
+      "id": "hn-50680403",
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "summary": "Discussion with 41 upvotes and 12 comments on Hacker News.",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-28T18:17:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 41
+    },
+    {
+      "id": "devto-5140206",
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-28T16:47:07Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fa7d6baef-7b6c-4748-836f-127c7553edd5%2Fpublic",
+      "readTime": "9 min read",
+      "reactions": 13
     },
     {
       "id": "devto-5137547",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-11-28T10:30:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fslbmv8oslbagdqwl6k2m.png",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 30
     },
     {
       "id": "devto-5134033",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-11-27T16:31:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9f90ue8xv2zfj6yrqe43.jpg",
       "readTime": "19 min read",
-      "reactions": 32
+      "reactions": 33
     },
     {
       "id": "devto-5133876",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-11-27T16:16:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e4b-thinking-1650ti%2Fdevto-cover.6acaec69.jpg",
       "readTime": "11 min read",
-      "reactions": 16
+      "reactions": 21
     },
     {
       "id": "devto-5131295",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 66
+      "reactions": 68
     },
     {
       "id": "devto-5126766",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-11-26T18:18:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-3050%2Fdevto-cover.ef55dd33.jpg",
       "readTime": "12 min read",
-      "reactions": 19
+      "reactions": 24
     },
     {
       "id": "devto-5126732",
@@ -585,7 +598,7 @@
       "publishedAt": "2026-11-25T04:03:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi4klmrn7fetfysknbgcj.webp",
       "readTime": "10 min read",
-      "reactions": 89
+      "reactions": 90
     },
     {
       "id": "devto-5109914",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpadfaentfm28632ec3zy.png",
       "readTime": "50 min read",
       "reactions": 36
-    },
-    {
-      "id": "devto-5080715",
-      "title": "The Chairs Are Back. The Coffee Is On. ☕",
-      "summary": "Welcome to The Third Cup.           The Renovation Is Done. We're Open Again!   Finally, the...",
-      "url": "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-21T11:24:29Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3zgv4z7esusgb6fkjeiu.jpg",
-      "readTime": "5 min read",
-      "reactions": 123
     }
   ]
 }
