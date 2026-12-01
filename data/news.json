@@ -1,11 +1,219 @@
 {
-  "updatedAt": "2026-11-30T18:56:31.438Z",
+  "updatedAt": "2026-12-01T01:16:05.303Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50708911",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "summary": "Discussion with 80 upvotes and 25 comments on Hacker News.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-01T00:22:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
+    },
+    {
+      "id": "hn-50708657",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "summary": "Discussion with 28 upvotes and 8 comments on Hacker News.",
+      "url": "https://adventofpuzzles.io/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T00:01:11.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage....",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T23:27:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50707904",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "summary": "Discussion with 139 upvotes and 56 comments on Hacker News.",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T23:00:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 139
+    },
+    {
+      "id": "hn-50707866",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "summary": "Discussion with 111 upvotes and 57 comments on Hacker News.",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 111
+    },
+    {
+      "id": "hn-50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "summary": "Discussion with 259 upvotes and 171 comments on Hacker News.",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 259
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life....",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T22:40:40.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50707490",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "summary": "Discussion with 24 upvotes and 4 comments on Hacker News.",
+      "url": "https://bel.belfortlabs.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T22:27:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50707363",
+      "title": "ItaliaCiv",
+      "summary": "Discussion with 53 upvotes and 3 comments on Hacker News.",
+      "url": "https://italiaciv.it/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T22:18:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 53
+    },
+    {
+      "id": "hn-50706614",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "summary": "Discussion with 110 upvotes and 38 comments on Hacker News.",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T21:26:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 110
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or ...",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy....",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-11-30T20:59:55.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook....",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T20:09:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "Discussion with 292 upvotes and 116 comments on Hacker News.",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-11-30T19:48:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 292
+    },
+    {
+      "id": "hn-50704595",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "summary": "Discussion with 84 upvotes and 38 comments on Hacker News.",
+      "url": "https://devicedaw.github.io/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-11-30T19:18:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 84
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October....",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T19:14:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
       "id": "hn-50704063",
       "title": "People must remain in control of the future",
-      "summary": "Discussion with 5 upvotes and 1 comments on Hacker News.",
+      "summary": "Discussion with 131 upvotes and 201 comments on Hacker News.",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,89 +221,24 @@
       "publishedAt": "2026-11-30T18:49:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 5
+      "reactions": 131
     },
     {
-      "id": "hn-50703799",
-      "title": "A 5090 has more transistors than existed on the planet in 1968",
-      "summary": "Discussion with 49 upvotes and 5 comments on Hacker News.",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T18:28:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
-    },
-    {
-      "id": "hn-50703719",
-      "title": "Now It Can Be Told",
-      "summary": "Discussion with 60 upvotes and 12 comments on Hacker News.",
-      "url": "https://scottaaronson.blog/?p=10405",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T18:22:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 60
-    },
-    {
-      "id": "hn-50703573",
-      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-      "summary": "Discussion with 44 upvotes and 13 comments on Hacker News.",
-      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
+      "id": "devto-5153559",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-11-30T18:13:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 44
-    },
-    {
-      "id": "hn-50703563",
-      "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
-      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T18:11:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 9
-    },
-    {
-      "id": "hn-50703208",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "summary": "Discussion with 17 upvotes and 5 comments on Hacker News.",
-      "url": "https://gentable.ai/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T17:47:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 17
-    },
-    {
-      "id": "hn-50702913",
-      "title": "Artex, go hack yourself: How we got RCE in ARTEX",
-      "summary": "Discussion with 33 upvotes and 6 comments on Hacker News.",
-      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-11-30T17:30:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 33
+      "publishedAt": "2026-11-30T18:12:02Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
+      "readTime": "10 min read",
+      "reactions": 10
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
       "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"...",
       "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
       "source": "TechCrunch",
@@ -146,126 +289,48 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
-      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions....",
-      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T16:05:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story....",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T15:59:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Most adults would rather quit social media than comply with digital ID age checks",
-      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules....",
-      "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T15:57:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50701430",
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "summary": "Discussion with 78 upvotes and 37 comments on Hacker News.",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-11-30T15:52:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 78
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer....",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T15:45:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature....",
-      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-11-30T15:30:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50700773",
-      "title": "The TV Mahjong Game: Straight and to the Point",
-      "summary": "Discussion with 39 upvotes and 3 comments on Hacker News.",
-      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T15:06:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 39
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets....",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T15:05:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50699391",
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "summary": "Discussion with 199 upvotes and 23 comments on Hacker News.",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "id": "hn-50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "Discussion with 509 upvotes and 706 comments on Hacker News.",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-11-30T13:15:32.000Z",
+      "publishedAt": "2026-11-30T15:41:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 199
+      "reactions": 509
+    },
+    {
+      "id": "hn-50699609",
+      "title": "We Must Pace the Frontier, Part 2",
+      "summary": "Discussion with 357 upvotes and 702 comments on Hacker News.",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T13:35:52.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 357
+    },
+    {
+      "id": "devto-5152137",
+      "title": "Should you split your agent's brain from its hands?",
+      "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
+      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-30T13:26:12Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
+      "readTime": "13 min read",
+      "reactions": 8
     },
     {
       "id": "hn-50699217",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "summary": "Discussion with 395 upvotes and 132 comments on Hacker News.",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "summary": "Discussion with 477 upvotes and 156 comments on Hacker News.",
       "url": "https://weights-as-code.pages.dev/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,25 +338,12 @@
       "publishedAt": "2026-11-30T13:00:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 395
-    },
-    {
-      "id": "hn-50699057",
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "summary": "Discussion with 156 upvotes and 23 comments on Hacker News.",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T12:41:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 156
+      "reactions": 477
     },
     {
       "id": "hn-50698903",
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "summary": "Discussion with 560 upvotes and 317 comments on Hacker News.",
+      "summary": "Discussion with 795 upvotes and 396 comments on Hacker News.",
       "url": "https://github.com/QuixiAI/nvdriver",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,33 +351,7 @@
       "publishedAt": "2026-11-30T12:24:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 560
-    },
-    {
-      "id": "hn-50698834",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "summary": "Discussion with 349 upvotes and 71 comments on Hacker News.",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T12:15:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 349
-    },
-    {
-      "id": "hn-50698797",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "Discussion with 938 upvotes and 300 comments on Hacker News.",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T12:09:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 938
+      "reactions": 795
     },
     {
       "id": "devto-5151123",
@@ -338,7 +364,7 @@
       "publishedAt": "2026-11-30T11:16:16Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcelwui8jb14rwgeqhuf.jpg",
       "readTime": "6 min read",
-      "reactions": 89
+      "reactions": 92
     },
     {
       "id": "devto-5147322",
@@ -351,7 +377,7 @@
       "publishedAt": "2026-11-29T23:45:29Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
       "readTime": "11 min read",
-      "reactions": 12
+      "reactions": 19
     },
     {
       "id": "devto-5134132",
@@ -380,19 +406,6 @@
       "reactions": 45
     },
     {
-      "id": "devto-5140206",
-      "title": "Your MCP tool is an API for an unreliable caller",
-      "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
-      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-28T16:47:07Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fa7d6baef-7b6c-4748-836f-127c7553edd5%2Fpublic",
-      "readTime": "9 min read",
-      "reactions": 12
-    },
-    {
       "id": "devto-5137547",
       "title": "What If Every AI Model Was a Pokémon? I Built It.",
       "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
@@ -416,7 +429,20 @@
       "publishedAt": "2026-11-27T16:31:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9f90ue8xv2zfj6yrqe43.jpg",
       "readTime": "19 min read",
-      "reactions": 22
+      "reactions": 27
+    },
+    {
+      "id": "devto-5133876",
+      "title": "Thinking on Constrained Deployments: Gemma E4B on 4GB 1650",
+      "summary": "Gemma 4 E4B fits a 4 GB laptop card and answers like an 8 GB desktop card in 15 of 16 settings, at 1.59 times the time. The drafter nearly doubles its speed; thinking doubles its time.",
+      "url": "https://dev.to/gde/thinking-on-constrained-deployments-gemma-e4b-on-4gb-1650-2cc6",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-27T16:16:35Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e4b-thinking-1650ti%2Fdevto-cover.6acaec69.jpg",
+      "readTime": "11 min read",
+      "reactions": 15
     },
     {
       "id": "devto-5131295",
@@ -429,7 +455,20 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 56
+      "reactions": 58
+    },
+    {
+      "id": "devto-5126766",
+      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
+      "summary": "Gemma 4 E2B loses most of a long document: as served on an 8 GB RTX 3050 it found 52 of 80 hidden facts at 16k tokens and 14 at 32k. Thinking on helps and still leaves it short. Keep its documents under 16k tokens, or use the 12B.",
+      "url": "https://dev.to/gde/benchmarking-gemma-4-e2b-with-long-contexts-1jb9",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-26T18:18:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-3050%2Fdevto-cover.ef55dd33.jpg",
+      "readTime": "12 min read",
+      "reactions": 19
     },
     {
       "id": "devto-5126732",
@@ -455,7 +494,7 @@
       "publishedAt": "2026-11-26T12:46:19Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focuj1jk18d2zta0sr10a.jpg",
       "readTime": "22 min read",
-      "reactions": 19
+      "reactions": 24
     },
     {
       "id": "devto-5095240",
@@ -481,7 +520,7 @@
       "publishedAt": "2026-11-26T08:16:05Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkec3yfhirrh3b4h4baqj.png",
       "readTime": "3 min read",
-      "reactions": 115
+      "reactions": 117
     },
     {
       "id": "devto-5108945",
@@ -494,7 +533,7 @@
       "publishedAt": "2026-11-26T08:03:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhjra6otsf5yefyzhgnj.jpg",
       "readTime": "3 min read",
-      "reactions": 119
+      "reactions": 117
     },
     {
       "id": "devto-5119155",
@@ -549,19 +588,6 @@
       "reactions": 89
     },
     {
-      "id": "devto-5112739",
-      "title": "Your AI Agent Trusted the Tool. The Tool Changed Overnight.",
-      "summary": "Subtitle: How changing MCP servers, modified tool schemas, and silent permission expansion can turn a...",
-      "url": "https://dev.to/katul1512/your-ai-agent-trusted-the-tool-the-tool-changed-overnight-2f65",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-25T03:14:22Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3f7qv5cv063yh5hbnyd3.jpg",
-      "readTime": "16 min read",
-      "reactions": 32
-    },
-    {
       "id": "devto-5109914",
       "title": "I Let Claude Code Create My AWS Account",
       "summary": "Every time I've helped someone start on AWS, the same thing happens. They're keen, they have an idea,...",
@@ -588,6 +614,19 @@
       "reactions": 67
     },
     {
+      "id": "devto-5032802",
+      "title": "Local Means Local: Test Firebase AI Logic Fallback Before Dispatch",
+      "summary": "A button labeled “Run on this device” makes a concrete promise about where its input will be...",
+      "url": "https://dev.to/gde/local-means-local-test-firebase-ai-logic-fallback-before-dispatch-5fbh",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-24T15:22:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F41soku1psfs5dqihgjz4.jpg",
+      "readTime": "4 min read",
+      "reactions": 22
+    },
+    {
       "id": "devto-5105841",
       "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
       "summary": "Why I Stopped Overthinking Replies (and Deployments)   For the first time, I'm not writing...",
@@ -599,32 +638,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy1za44c4jvwfasc8ng16.png",
       "readTime": "2 min read",
       "reactions": 38
-    },
-    {
-      "id": "devto-5105535",
-      "title": "The Art of the Canary in the Age of AI",
-      "summary": "Companion repository: copyleftdev/canary-article — full experiment, source code, run artifacts,...",
-      "url": "https://dev.to/copyleftdev/the-art-of-the-canary-in-the-age-of-ai-2o41",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-24T06:23:47Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4f8au80065l84a0rczy.png",
-      "readTime": "9 min read",
-      "reactions": 19
-    },
-    {
-      "id": "devto-5102818",
-      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
-      "summary": "How stateful agent harnesses run, suspend, and wake in under a second on Agent Substrate 1.0, from one VM to millions of actors.",
-      "url": "https://dev.to/googlecloud/why-millions-of-agents-dont-need-millions-of-vms-on-agent-substrate-2ech",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-23T19:48:10Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fjourney.B8FF4Gwi_1AhrgO.webp",
-      "readTime": "9 min read",
-      "reactions": 8
     },
     {
       "id": "devto-5032798",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3zgv4z7esusgb6fkjeiu.jpg",
       "readTime": "5 min read",
       "reactions": 123
-    },
-    {
-      "id": "devto-5084735",
-      "title": "Harvard Says Most Organizations are Using AI Write More Code but Don't Deliver More. Here's How to Fix It.",
-      "summary": "We gave developers coding agents but kept the old way of working. Then we were surprised when nothing...",
-      "url": "https://dev.to/remojansen/harvard-says-most-organizations-are-using-ai-write-more-code-but-dont-deliver-more-heres-how-to-1jjk",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-20T23:19:25Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg36g47ikmelo94gjrifu.jpg",
-      "readTime": "11 min read",
-      "reactions": 28
     }
   ]
 }
