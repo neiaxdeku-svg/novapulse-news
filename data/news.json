@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-02T01:40:44.206Z",
+  "updatedAt": "2026-12-02T08:07:51.938Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as...",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50724771",
+      "title": "TinyGo 0.45.0 Released",
+      "summary": "Discussion with 113 upvotes and 13 comments on Hacker News.",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T03:49:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 113
+    },
+    {
+      "id": "hn-50724381",
+      "title": "OpenMono: The open-source mono font",
+      "summary": "Discussion with 130 upvotes and 38 comments on Hacker News.",
+      "url": "https://openmono.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T02:50:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 130
+    },
+    {
+      "id": "hn-50724245",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "summary": "Discussion with 135 upvotes and 13 comments on Hacker News.",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T02:30:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 135
+    },
+    {
+      "id": "hn-50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Discussion with 150 upvotes and 93 comments on Hacker News.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T01:56:11.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 150
+    },
+    {
+      "id": "hn-50723105",
+      "title": "Finding your ISP router's credentials",
+      "summary": "Discussion with 87 upvotes and 33 comments on Hacker News.",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T00:08:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 87
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -29,19 +107,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50722317",
-      "title": "Warren Buffett has died",
-      "summary": "Discussion with 988 upvotes and 386 comments on Hacker News.",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T23:04:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 988
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Tariffs and taxes push battery prices up, but maybe not for long",
       "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide....",
@@ -53,6 +118,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-50721509",
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "summary": "Discussion with 46 upvotes and 9 comments on Hacker News.",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T21:47:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 46
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +174,7 @@
     {
       "id": "hn-50721160",
       "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "summary": "Discussion with 73 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 121 upvotes and 16 comments on Hacker News.",
       "url": "https://caveman.so/news/introducing-caveling-2-mini",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,20 +182,7 @@
       "publishedAt": "2026-12-01T21:20:01.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 73
-    },
-    {
-      "id": "hn-50721097",
-      "title": "The cost of a story, and how it’s gone since we removed the paywall",
-      "summary": "Discussion with 61 upvotes and 28 comments on Hacker News.",
-      "url": "https://www.sltrib.com/annual-report-2026/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T21:14:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 61
+      "reactions": 121
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -135,7 +200,7 @@
     {
       "id": "hn-50720734",
       "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "summary": "Discussion with 131 upvotes and 35 comments on Hacker News.",
+      "summary": "Discussion with 240 upvotes and 82 comments on Hacker News.",
       "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,20 +208,7 @@
       "publishedAt": "2026-12-01T20:39:45.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 131
-    },
-    {
-      "id": "hn-50720630",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "summary": "Discussion with 71 upvotes and 16 comments on Hacker News.",
-      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-01T20:30:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 71
+      "reactions": 240
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -185,22 +237,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion....",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-01T19:38:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "hn-50719485",
       "title": "ATProto's private data protocol is now in beta",
-      "summary": "Discussion with 230 upvotes and 97 comments on Hacker News.",
+      "summary": "Discussion with 313 upvotes and 135 comments on Hacker News.",
       "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,12 +247,12 @@
       "publishedAt": "2026-12-01T19:07:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 230
+      "reactions": 313
     },
     {
       "id": "hn-50718594",
       "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "summary": "Discussion with 75 upvotes and 32 comments on Hacker News.",
+      "summary": "Discussion with 176 upvotes and 110 comments on Hacker News.",
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,12 +260,12 @@
       "publishedAt": "2026-12-01T18:05:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 75
+      "reactions": 176
     },
     {
       "id": "hn-50718402",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "summary": "Discussion with 960 upvotes and 404 comments on Hacker News.",
+      "summary": "Discussion with 1388 upvotes and 560 comments on Hacker News.",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,25 +273,12 @@
       "publishedAt": "2026-12-01T17:52:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 960
-    },
-    {
-      "id": "hn-50717614",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "Discussion with 183 upvotes and 44 comments on Hacker News.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T17:06:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 183
+      "reactions": 1388
     },
     {
       "id": "hn-50717444",
       "title": "Ty 1.0: Fast Python type checker and language server",
-      "summary": "Discussion with 433 upvotes and 108 comments on Hacker News.",
+      "summary": "Discussion with 565 upvotes and 131 comments on Hacker News.",
       "url": "https://astral.sh/blog/ty-1.0",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,7 +286,7 @@
       "publishedAt": "2026-12-01T16:55:20.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 433
+      "reactions": 565
     },
     {
       "id": "devto-5051814",
@@ -273,7 +299,7 @@
       "publishedAt": "2026-12-01T16:31:17Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1po6ux07e1v18gag3kes.png",
       "readTime": "1 min read",
-      "reactions": 43
+      "reactions": 60
     },
     {
       "id": "devto-5147006",
@@ -286,12 +312,12 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 28
+      "reactions": 37
     },
     {
       "id": "hn-50716305",
       "title": "Cryptopocalypse",
-      "summary": "Discussion with 473 upvotes and 272 comments on Hacker News.",
+      "summary": "Discussion with 583 upvotes and 309 comments on Hacker News.",
       "url": "https://www.argmin.net/p/cryptopocalypse",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,20 +325,7 @@
       "publishedAt": "2026-12-01T15:37:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 473
-    },
-    {
-      "id": "hn-50715275",
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "summary": "Discussion with 300 upvotes and 166 comments on Hacker News.",
-      "url": "https://hugo0.com/micromorts",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T14:13:59.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 300
+      "reactions": 583
     },
     {
       "id": "devto-5153559",
@@ -325,7 +338,7 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 46
+      "reactions": 48
     },
     {
       "id": "devto-5152137",
@@ -343,7 +356,7 @@
     {
       "id": "hn-50698717",
       "title": "Advent of Code 2026",
-      "summary": "Discussion with 363 upvotes and 510 comments on Hacker News.",
+      "summary": "Discussion with 507 upvotes and 566 comments on Hacker News.",
       "url": "https://adventofcode.com/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -351,7 +364,7 @@
       "publishedAt": "2026-11-30T11:52:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 363
+      "reactions": 507
     },
     {
       "id": "devto-5151123",
@@ -367,19 +380,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50694060",
-      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-      "summary": "Discussion with 39 upvotes and 16 comments on Hacker News.",
-      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-30T00:21:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 39
-    },
-    {
       "id": "devto-5147322",
       "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
       "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page's own count.",
@@ -390,20 +390,33 @@
       "publishedAt": "2026-11-29T23:45:29Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
       "readTime": "11 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
-      "id": "hn-50687515",
-      "title": "TCP/IP over the air with LinHT",
-      "summary": "Discussion with 116 upvotes and 17 comments on Hacker News.",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "id": "hn-50690049",
+      "title": "Paprika Powers This Village in Serbia",
+      "summary": "Discussion with 18 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-11-29T12:59:16.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "category": "dev",
+      "publishedAt": "2026-11-29T17:26:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 116
+      "reactions": 18
+    },
+    {
+      "id": "devto-5144496",
+      "title": "I Want to Become a Google Developer Expert. Here's My Plan.",
+      "summary": "Hi dev.to! I'm Sergi Olives, a problem solver who uses software development to make the world a bit...",
+      "url": "https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-29T17:26:19Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztl6k3ri0zmxm9b6s51j.jpg",
+      "readTime": "4 min read",
+      "reactions": 10
     },
     {
       "id": "devto-5134132",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-11-28T19:36:20Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83jhyx2ehfjtwx3nw75v.jpg",
       "readTime": "7 min read",
-      "reactions": 22
+      "reactions": 23
     },
     {
       "id": "devto-5140828",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-11-28T19:08:58Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg",
       "readTime": "8 min read",
-      "reactions": 63
+      "reactions": 65
     },
     {
       "id": "devto-5140206",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-11-28T16:47:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fa7d6baef-7b6c-4748-836f-127c7553edd5%2Fpublic",
       "readTime": "9 min read",
-      "reactions": 13
+      "reactions": 14
     },
     {
       "id": "devto-5137547",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-11-27T16:31:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9f90ue8xv2zfj6yrqe43.jpg",
       "readTime": "19 min read",
-      "reactions": 41
+      "reactions": 43
     },
     {
       "id": "devto-5133876",
@@ -494,7 +507,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 85
+      "reactions": 87
     },
     {
       "id": "devto-5126766",
@@ -533,7 +546,7 @@
       "publishedAt": "2026-11-26T12:46:19Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focuj1jk18d2zta0sr10a.jpg",
       "readTime": "22 min read",
-      "reactions": 30
+      "reactions": 31
     },
     {
       "id": "devto-5095240",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-11-26T09:02:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiokr8xrxb7kgmfnk1h7s.jpg",
       "readTime": "5 min read",
-      "reactions": 46
+      "reactions": 49
     },
     {
       "id": "devto-5120802",
@@ -572,7 +585,7 @@
       "publishedAt": "2026-11-26T08:03:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhjra6otsf5yefyzhgnj.jpg",
       "readTime": "3 min read",
-      "reactions": 134
+      "reactions": 135
     },
     {
       "id": "devto-5119155",
@@ -598,7 +611,7 @@
       "publishedAt": "2026-11-25T13:14:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc11es4k88vaf17kf0ahu.png",
       "readTime": "11 min read",
-      "reactions": 49
+      "reactions": 50
     },
     {
       "id": "devto-5113886",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uuq7fbkp06wlff82efc.png",
       "readTime": "13 min read",
       "reactions": 51
-    },
-    {
-      "id": "devto-5091929",
-      "title": "I Made My RAG Safer. It Got Worse Under Load",
-      "summary": "RAG isn't dead, but unverified RAG should be. Here's what checking every sentence actually cost me on...",
-      "url": "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-22T05:23:14Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqbzez02x7i1msg8en4m1.png",
-      "readTime": "7 min read",
-      "reactions": 76
     }
   ]
 }
