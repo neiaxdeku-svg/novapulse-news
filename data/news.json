@@ -1,7 +1,137 @@
 {
-  "updatedAt": "2026-12-02T19:47:13.479Z",
+  "updatedAt": "2026-12-03T01:59:11.602Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm....",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-03T01:44:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge selle...",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T22:44:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50736864",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "summary": "Discussion with 77 upvotes and 136 comments on Hacker News.",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T21:52:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 77
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents....",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T21:42:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "summary": "Teens can now hail Waymo robotaxis in eight cities total....",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T21:41:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "Discussion with 469 upvotes and 103 comments on Hacker News.",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 469
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates....",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T20:53:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators....",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T20:46:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50735795",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "summary": "Discussion with 78 upvotes and 29 comments on Hacker News.",
+      "url": "https://guitarist.tools",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T20:40:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 78
+    },
+    {
+      "id": "hn-50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "Discussion with 540 upvotes and 355 comments on Hacker News.",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-02T20:28:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 540
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Flock to lay off 28% of its staff",
@@ -18,7 +148,7 @@
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool....",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool....",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -27,6 +157,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-50734452",
+      "title": "What to Make of the NSA Advisory",
+      "summary": "Discussion with 561 upvotes and 168 comments on Hacker News.",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 561
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -55,22 +198,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50733838",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "summary": "Discussion with 21 upvotes and 9 comments on Hacker News.",
-      "url": "https://github.com/finiteloop/truss",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T18:51:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 21
-    },
-    {
       "id": "hn-50733624",
       "title": "Zig gets improved float parser/formatter",
-      "summary": "Discussion with 50 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 168 upvotes and 40 comments on Hacker News.",
       "url": "https://codeberg.org/ziglang/zig/pulls/37793",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,12 +208,12 @@
       "publishedAt": "2026-12-02T18:42:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 50
+      "reactions": 168
     },
     {
       "id": "hn-50733552",
       "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "summary": "Discussion with 55 upvotes and 19 comments on Hacker News.",
+      "summary": "Discussion with 183 upvotes and 87 comments on Hacker News.",
       "url": "https://8e9f.github.io/amber_eye/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,51 +221,25 @@
       "publishedAt": "2026-12-02T18:38:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 55
+      "reactions": 183
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear....",
-      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T18:35:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50733215",
-      "title": "AI Adoption Is an Org Design Problem",
-      "summary": "Discussion with 20 upvotes and 4 comments on Hacker News.",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-02T18:22:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 20
-    },
-    {
-      "id": "hn-50732953",
-      "title": "Meta Announces IRL App",
-      "summary": "Discussion with 24 upvotes and 12 comments on Hacker News.",
-      "url": "https://irl.meta.com/",
+      "id": "hn-50733083",
+      "title": "Laravel Go",
+      "summary": "Discussion with 153 upvotes and 125 comments on Hacker News.",
+      "url": "https://github.com/laravel/go",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-02T18:07:08.000Z",
+      "publishedAt": "2026-12-02T18:16:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 24
+      "reactions": 153
     },
     {
       "id": "hn-50732864",
       "title": "The end of freelance web development",
-      "summary": "Discussion with 122 upvotes and 89 comments on Hacker News.",
+      "summary": "Discussion with 355 upvotes and 305 comments on Hacker News.",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,103 +247,25 @@
       "publishedAt": "2026-12-02T18:00:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 122
+      "reactions": 355
     },
     {
-      "id": "hn-50732761",
-      "title": "Subminute CI",
-      "summary": "Discussion with 81 upvotes and 26 comments on Hacker News.",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "id": "hn-50731512",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "summary": "Discussion with 145 upvotes and 153 comments on Hacker News.",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T17:54:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 81
-    },
-    {
-      "id": "hn-50732263",
-      "title": "Apple honors Warren Buffett on their homepage",
-      "summary": "Discussion with 42 upvotes and 2 comments on Hacker News.",
-      "url": "https://www.apple.com/?date=20261202",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-02T17:21:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 42
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"...",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
       "category": "ai",
-      "publishedAt": "2026-12-02T17:02:00.000Z",
+      "publishedAt": "2026-12-02T16:35:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more....",
-      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-02T17:00:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him....",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-02T16:55:23.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50731215",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "Discussion with 62 upvotes and 11 comments on Hacker News.",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T16:20:23.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 62
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says....",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 145
     },
     {
       "id": "hn-50730738",
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "summary": "Discussion with 949 upvotes and 604 comments on Hacker News.",
+      "summary": "Discussion with 1621 upvotes and 867 comments on Hacker News.",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,12 +273,12 @@
       "publishedAt": "2026-12-02T15:52:27.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 949
+      "reactions": 1621
     },
     {
       "id": "hn-50730556",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "summary": "Discussion with 111 upvotes and 300 comments on Hacker News.",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "summary": "Discussion with 314 upvotes and 932 comments on Hacker News.",
       "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,33 +286,33 @@
       "publishedAt": "2026-12-02T15:41:51.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 111
+      "reactions": 314
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-      "summary": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down....",
-      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T14:50:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "id": "devto-5115160",
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
+      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-02T13:12:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
+      "readTime": "7 min read",
+      "reactions": 18
     },
     {
-      "id": "hn-50726701",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "summary": "Discussion with 522 upvotes and 108 comments on Hacker News.",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "id": "hn-50719276",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "summary": "Discussion with 137 upvotes and 178 comments on Hacker News.",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-02T08:41:23.000Z",
+      "publishedAt": "2026-12-01T18:52:27.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 522
+      "reactions": 137
     },
     {
       "id": "devto-5147006",
@@ -299,12 +325,12 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 42
+      "reactions": 44
     },
     {
       "id": "hn-50716606",
       "title": "Ask HN: Who is hiring? (December 2026)",
-      "summary": "Discussion with 96 upvotes and 166 comments on Hacker News.",
+      "summary": "Discussion with 173 upvotes and 205 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50716606",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,33 +338,7 @@
       "publishedAt": "2026-12-01T16:01:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 96
-    },
-    {
-      "id": "hn-50716605",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "summary": "Discussion with 37 upvotes and 370 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50716605",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-01T16:01:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 37
-    },
-    {
-      "id": "hn-50707119",
-      "title": "John V. Blankenbaker, the maker of the Kenbak-1 computer, has died",
-      "summary": "Discussion with 21 upvotes and 4 comments on Hacker News.",
-      "url": "https://www.kenbak.com/johnblankenbaker",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-11-30T22:01:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 173
     },
     {
       "id": "devto-5153559",
@@ -351,7 +351,20 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 58
+      "reactions": 63
+    },
+    {
+      "id": "hn-50700017",
+      "title": "JOP – Java Optimized Processor",
+      "summary": "Discussion with 20 upvotes and 5 comments on Hacker News.",
+      "url": "https://www.jopdesign.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-11-30T14:05:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 20
     },
     {
       "id": "devto-5152137",
@@ -403,7 +416,7 @@
       "publishedAt": "2026-11-29T17:26:19Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztl6k3ri0zmxm9b6s51j.jpg",
       "readTime": "4 min read",
-      "reactions": 10
+      "reactions": 11
     },
     {
       "id": "devto-5134132",
@@ -533,7 +546,7 @@
       "publishedAt": "2026-11-26T12:46:19Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focuj1jk18d2zta0sr10a.jpg",
       "readTime": "22 min read",
-      "reactions": 33
+      "reactions": 34
     },
     {
       "id": "devto-5095240",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-11-26T09:02:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiokr8xrxb7kgmfnk1h7s.jpg",
       "readTime": "5 min read",
-      "reactions": 54
+      "reactions": 56
     },
     {
       "id": "devto-5120802",
@@ -585,7 +598,7 @@
       "publishedAt": "2026-11-25T20:32:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4cq2gwo9j7g6aqhmas0l.png",
       "readTime": "12 min read",
-      "reactions": 20
+      "reactions": 21
     },
     {
       "id": "devto-5114865",
@@ -637,7 +650,7 @@
       "publishedAt": "2026-11-24T17:33:19Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0csb5hra0wogd71orb06.png",
       "readTime": "8 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
       "id": "devto-5103474",
@@ -679,19 +692,6 @@
       "reactions": 43
     },
     {
-      "id": "devto-5105535",
-      "title": "The Art of the Canary in the Age of AI",
-      "summary": "Companion repository: copyleftdev/canary-article — full experiment, source code, run artifacts,...",
-      "url": "https://dev.to/copyleftdev/the-art-of-the-canary-in-the-age-of-ai-2o41",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-24T06:23:47Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4f8au80065l84a0rczy.png",
-      "readTime": "9 min read",
-      "reactions": 19
-    },
-    {
       "id": "devto-5032798",
       "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
       "summary": "“Make this message better” is not one task. It can mean correcting a spelling mistake, changing the...",
@@ -702,7 +702,7 @@
       "publishedAt": "2026-11-23T15:10:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffp018xebq23vqh8pwzj3.jpg",
       "readTime": "4 min read",
-      "reactions": 43
+      "reactions": 44
     },
     {
       "id": "devto-5094625",
@@ -715,7 +715,7 @@
       "publishedAt": "2026-11-23T13:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uuq7fbkp06wlff82efc.png",
       "readTime": "13 min read",
-      "reactions": 51
+      "reactions": 52
     }
   ]
 }
