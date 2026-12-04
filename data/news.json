@@ -1,11 +1,115 @@
 {
-  "updatedAt": "2026-12-04T07:02:08.809Z",
+  "updatedAt": "2026-12-04T13:07:18.893Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive....",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50760079",
+      "title": "Ask HN: What non-AI products are you working on?",
+      "summary": "Discussion with 26 upvotes and 15 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T12:52:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
+      "id": "hn-50758542",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "Discussion with 102 upvotes and 36 comments on Hacker News.",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 102
+    },
+    {
+      "id": "hn-50758376",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "summary": "Discussion with 171 upvotes and 33 comments on Hacker News.",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T09:15:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 171
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up....",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T08:50:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50757548",
+      "title": "Avoiding embarrassment is getting expensive",
+      "summary": "Discussion with 168 upvotes and 97 comments on Hacker News.",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T07:29:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 168
+    },
+    {
+      "id": "hn-50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Discussion with 227 upvotes and 197 comments on Hacker News.",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 227
+    },
+    {
+      "id": "hn-50757204",
+      "title": "Future of Software Is Open Source",
+      "summary": "Discussion with 138 upvotes and 95 comments on Hacker News.",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T06:34:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 138
+    },
+    {
       "id": "hn-50756729",
       "title": "Keeping HTTPS Connections Safe in Chrome",
-      "summary": "Discussion with 73 upvotes and 26 comments on Hacker News.",
+      "summary": "Discussion with 325 upvotes and 182 comments on Hacker News.",
       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,12 +117,12 @@
       "publishedAt": "2026-12-04T05:16:56.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 73
+      "reactions": 325
     },
     {
       "id": "hn-50756380",
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "summary": "Discussion with 62 upvotes and 2 comments on Hacker News.",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "summary": "Discussion with 110 upvotes and 4 comments on Hacker News.",
       "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,25 +130,12 @@
       "publishedAt": "2026-12-04T04:17:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 62
-    },
-    {
-      "id": "hn-50756365",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "summary": "Discussion with 114 upvotes and 90 comments on Hacker News.",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T04:14:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 114
+      "reactions": 110
     },
     {
       "id": "hn-50755448",
       "title": "Qwen4-35B-A3B",
-      "summary": "Discussion with 514 upvotes and 103 comments on Hacker News.",
+      "summary": "Discussion with 790 upvotes and 179 comments on Hacker News.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +143,12 @@
       "publishedAt": "2026-12-04T02:12:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 514
+      "reactions": 790
     },
     {
       "id": "hn-50754860",
       "title": "I quit big tech to build with AI",
-      "summary": "Discussion with 421 upvotes and 233 comments on Hacker News.",
+      "summary": "Discussion with 672 upvotes and 328 comments on Hacker News.",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,7 +156,7 @@
       "publishedAt": "2026-12-04T00:55:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 421
+      "reactions": 672
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -172,22 +263,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion....",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-03T21:43:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "hn-50751970",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "Discussion with 288 upvotes and 60 comments on Hacker News.",
+      "summary": "Discussion with 355 upvotes and 85 comments on Hacker News.",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,38 +273,12 @@
       "publishedAt": "2026-12-03T20:30:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 288
-    },
-    {
-      "id": "hn-50751763",
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "summary": "Discussion with 150 upvotes and 54 comments on Hacker News.",
-      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-03T20:15:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 150
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia....",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-03T19:59:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 355
     },
     {
       "id": "hn-50750276",
       "title": "Post-quantum key exchange in Tailscale v1.106",
-      "summary": "Discussion with 390 upvotes and 68 comments on Hacker News.",
+      "summary": "Discussion with 456 upvotes and 85 comments on Hacker News.",
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,25 +286,12 @@
       "publishedAt": "2026-12-03T18:29:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 390
-    },
-    {
-      "id": "hn-50749376",
-      "title": "Prelude 9B open European model",
-      "summary": "Discussion with 859 upvotes and 217 comments on Hacker News.",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-03T17:32:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 859
+      "reactions": 456
     },
     {
       "id": "hn-50749139",
       "title": "Rex is now available to everyone",
-      "summary": "Discussion with 803 upvotes and 270 comments on Hacker News.",
+      "summary": "Discussion with 926 upvotes and 317 comments on Hacker News.",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,25 +299,12 @@
       "publishedAt": "2026-12-03T17:20:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 803
-    },
-    {
-      "id": "hn-50748433",
-      "title": "Laravel for COBOL",
-      "summary": "Discussion with 420 upvotes and 130 comments on Hacker News.",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-03T16:37:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 420
+      "reactions": 926
     },
     {
       "id": "hn-50748168",
       "title": "How far behind are open-weight models?",
-      "summary": "Discussion with 615 upvotes and 490 comments on Hacker News.",
+      "summary": "Discussion with 709 upvotes and 565 comments on Hacker News.",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,20 +312,7 @@
       "publishedAt": "2026-12-03T16:22:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 615
-    },
-    {
-      "id": "hn-50747624",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "Discussion with 470 upvotes and 157 comments on Hacker News.",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-03T15:52:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 470
+      "reactions": 709
     },
     {
       "id": "devto-5176728",
@@ -312,12 +325,12 @@
       "publishedAt": "2026-12-03T15:40:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 34
     },
     {
       "id": "hn-50744609",
       "title": "Cloudflare will be fully post-quantum in 2027",
-      "summary": "Discussion with 810 upvotes and 420 comments on Hacker News.",
+      "summary": "Discussion with 874 upvotes and 432 comments on Hacker News.",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +338,7 @@
       "publishedAt": "2026-12-03T12:26:38.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 810
+      "reactions": 874
     },
     {
       "id": "devto-5171506",
@@ -338,7 +351,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 28
+      "reactions": 30
     },
     {
       "id": "devto-5170921",
@@ -352,19 +365,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20uztefe7u9j21tqymtm.jpg",
       "readTime": "18 min read",
       "reactions": 27
-    },
-    {
-      "id": "hn-50736151",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "summary": "Discussion with 209 upvotes and 113 comments on Hacker News.",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-02T21:04:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 209
     },
     {
       "id": "devto-5115160",
@@ -416,7 +416,20 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 81
+      "reactions": 88
+    },
+    {
+      "id": "devto-5152137",
+      "title": "Should you split your agent's brain from its hands?",
+      "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
+      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-30T13:26:12Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
+      "readTime": "13 min read",
+      "reactions": 16
     },
     {
       "id": "devto-5151123",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-11-29T23:45:29Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
       "readTime": "11 min read",
-      "reactions": 33
+      "reactions": 34
     },
     {
       "id": "devto-5134132",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-11-28T19:08:58Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg",
       "readTime": "8 min read",
-      "reactions": 75
+      "reactions": 76
     },
     {
       "id": "devto-5140206",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F41soku1psfs5dqihgjz4.jpg",
       "readTime": "4 min read",
       "reactions": 22
-    },
-    {
-      "id": "devto-5105841",
-      "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
-      "summary": "Why I Stopped Overthinking Replies (and Deployments)   For the first time, I'm not writing...",
-      "url": "https://dev.to/startupcafe/how-one-blind-reply-on-x-took-me-to-deepminds-london-hq-twice-31ff",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-24T07:16:26Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy1za44c4jvwfasc8ng16.png",
-      "readTime": "2 min read",
-      "reactions": 43
     }
   ]
 }
