@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-05T01:00:26.299Z",
+  "updatedAt": "2026-12-05T06:57:28.517Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50770393",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "summary": "Discussion with 38 upvotes and 11 comments on Hacker News.",
+      "url": "https://bspicesim.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T04:52:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 38
+    },
+    {
+      "id": "hn-50770294",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "summary": "Discussion with 50 upvotes and 10 comments on Hacker News.",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "hn-50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "Discussion with 160 upvotes and 84 comments on Hacker News.",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T01:56:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 160
+    },
+    {
+      "id": "hn-50769304",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "summary": "Discussion with 88 upvotes and 39 comments on Hacker News.",
+      "url": "https://tinybrowser.ericc.ch/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T01:48:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 88
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"...",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "Discussion with 451 upvotes and 185 comments on Hacker News.",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 451
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -18,7 +96,7 @@
     {
       "id": "hn-50767789",
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "Discussion with 80 upvotes and 35 comments on Hacker News.",
+      "summary": "Discussion with 214 upvotes and 88 comments on Hacker News.",
       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,7 +104,7 @@
       "publishedAt": "2026-12-04T22:28:51.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 80
+      "reactions": 214
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -57,7 +135,7 @@
     {
       "id": "hn-50767519",
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "Discussion with 17 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 150 upvotes and 23 comments on Hacker News.",
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,20 +143,7 @@
       "publishedAt": "2026-12-04T22:01:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 17
-    },
-    {
-      "id": "hn-50767100",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "summary": "Discussion with 243 upvotes and 117 comments on Hacker News.",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T21:25:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 243
+      "reactions": 150
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -107,32 +172,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50765708",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Discussion with 99 upvotes and 32 comments on Hacker News.",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T19:33:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 99
-    },
-    {
-      "id": "hn-50765700",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Discussion with 128 upvotes and 61 comments on Hacker News.",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T19:32:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 128
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect....",
@@ -146,22 +185,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50764602",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Discussion with 163 upvotes and 100 comments on Hacker News.",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T18:12:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 163
-    },
-    {
       "id": "hn-50764475",
       "title": "Claude still falls for old jailbreak exploits",
-      "summary": "Discussion with 287 upvotes and 166 comments on Hacker News.",
+      "summary": "Discussion with 342 upvotes and 192 comments on Hacker News.",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,20 +195,7 @@
       "publishedAt": "2026-12-04T18:03:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 287
-    },
-    {
-      "id": "hn-50764457",
-      "title": "Open Source Volumetric Capture",
-      "summary": "Discussion with 115 upvotes and 0 comments on Hacker News.",
-      "url": "https://ritmps.github.io/chumps/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T18:01:59.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 115
+      "reactions": 342
     },
     {
       "id": "devto-5153374",
@@ -195,12 +208,12 @@
       "publishedAt": "2026-12-04T17:57:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
       "readTime": "10 min read",
-      "reactions": 11
+      "reactions": 12
     },
     {
       "id": "hn-50764364",
       "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary": "Discussion with 199 upvotes and 61 comments on Hacker News.",
+      "summary": "Discussion with 237 upvotes and 72 comments on Hacker News.",
       "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,12 +221,12 @@
       "publishedAt": "2026-12-04T17:56:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 199
+      "reactions": 237
     },
     {
       "id": "hn-50764235",
       "title": "Into which trinitarian heresy hath ye fallen?",
-      "summary": "Discussion with 343 upvotes and 247 comments on Hacker News.",
+      "summary": "Discussion with 444 upvotes and 335 comments on Hacker News.",
       "url": "https://blesswrong.com",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,7 +234,7 @@
       "publishedAt": "2026-12-04T17:48:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 343
+      "reactions": 444
     },
     {
       "id": "devto-5185286",
@@ -234,25 +247,12 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 61
-    },
-    {
-      "id": "hn-50763084",
-      "title": "The spectrum between coding and vibe coding",
-      "summary": "Discussion with 134 upvotes and 86 comments on Hacker News.",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T16:33:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 134
+      "reactions": 65
     },
     {
       "id": "hn-50762585",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Discussion with 742 upvotes and 525 comments on Hacker News.",
+      "summary": "Discussion with 852 upvotes and 592 comments on Hacker News.",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,12 +260,12 @@
       "publishedAt": "2026-12-04T16:00:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 742
+      "reactions": 852
     },
     {
       "id": "hn-50762368",
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "Discussion with 395 upvotes and 147 comments on Hacker News.",
+      "summary": "Discussion with 486 upvotes and 169 comments on Hacker News.",
       "url": "https://cleanyour.tv",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,7 +273,7 @@
       "publishedAt": "2026-12-04T15:44:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 395
+      "reactions": 486
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-04T14:10:23Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
       "readTime": "3 min read",
-      "reactions": 14
+      "reactions": 20
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -338,38 +338,12 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 87
-    },
-    {
-      "id": "hn-50758542",
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "Discussion with 289 upvotes and 141 comments on Hacker News.",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T09:34:13.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 289
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow....",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T08:50:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 93
     },
     {
       "id": "hn-50757517",
       "title": "Intellectual Debt After Generative AI",
-      "summary": "Discussion with 465 upvotes and 342 comments on Hacker News.",
+      "summary": "Discussion with 548 upvotes and 374 comments on Hacker News.",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -377,7 +351,20 @@
       "publishedAt": "2026-12-04T07:24:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 465
+      "reactions": 548
+    },
+    {
+      "id": "hn-50748207",
+      "title": "The Demise of Deno",
+      "summary": "Discussion with 34 upvotes and 16 comments on Hacker News.",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-03T16:25:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 34
     },
     {
       "id": "devto-5176728",
@@ -419,6 +406,32 @@
       "reactions": 28
     },
     {
+      "id": "devto-5152984",
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "summary": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter.",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-02T15:36:37Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-agent-e2b-e4b-12b-3050%2Fdevto-cover.366a9111.jpg",
+      "readTime": "12 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50729878",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "summary": "Discussion with 19 upvotes and 2 comments on Hacker News.",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T15:01:22.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 19
+    },
+    {
       "id": "devto-5115160",
       "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
       "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 56
+      "reactions": 57
     },
     {
       "id": "devto-5153559",
@@ -468,7 +481,20 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 99
+      "reactions": 100
+    },
+    {
+      "id": "devto-5152137",
+      "title": "Should you split your agent's brain from its hands?",
+      "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
+      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-11-30T13:26:12Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
+      "readTime": "13 min read",
+      "reactions": 16
     },
     {
       "id": "devto-5151123",
@@ -585,7 +611,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 98
+      "reactions": 99
     },
     {
       "id": "devto-5126766",
@@ -690,32 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc11es4k88vaf17kf0ahu.png",
       "readTime": "11 min read",
       "reactions": 60
-    },
-    {
-      "id": "devto-5113886",
-      "title": "Part 7: What Reading the Code Could Never Find",
-      "summary": "This is the last part of a series on building an HL7 v2-to-FHIR R4 interoperability service in...",
-      "url": "https://dev.to/ndcodes/part-7-what-reading-the-code-could-never-find-8c1",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-25T06:38:30Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ge5am2pdibnoq6khn69.png",
-      "readTime": "12 min read",
-      "reactions": 21
-    },
-    {
-      "id": "devto-5112821",
-      "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "summary": "Raise your hand if you've been curious about Ponytail. 🙋 Same spec, same model, same prompt. One...",
-      "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-25T04:03:43Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi4klmrn7fetfysknbgcj.webp",
-      "readTime": "10 min read",
-      "reactions": 90
     }
   ]
 }
