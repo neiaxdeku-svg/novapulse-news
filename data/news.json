@@ -1,11 +1,141 @@
 {
-  "updatedAt": "2026-12-04T18:55:26.253Z",
+  "updatedAt": "2026-12-05T01:00:26.299Z",
   "totalArticles": 55,
   "articles": [
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving....",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50767789",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary": "Discussion with 80 upvotes and 35 comments on Hacker News.",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T22:28:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more....",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T22:22:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory....",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50767519",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary": "Discussion with 17 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T22:01:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 17
+    },
+    {
+      "id": "hn-50767100",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "summary": "Discussion with 243 upvotes and 117 comments on Hacker News.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T21:25:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 243
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints....",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India....",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T20:51:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50765708",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "summary": "Discussion with 99 upvotes and 32 comments on Hacker News.",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-04T19:33:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 99
+    },
+    {
+      "id": "hn-50765700",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Discussion with 128 upvotes and 61 comments on Hacker News.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T19:32:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 128
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect....",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect....",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -18,7 +148,7 @@
     {
       "id": "hn-50764602",
       "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Discussion with 6 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 163 upvotes and 100 comments on Hacker News.",
       "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,12 +156,12 @@
       "publishedAt": "2026-12-04T18:12:51.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 6
+      "reactions": 163
     },
     {
       "id": "hn-50764475",
-      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-      "summary": "Discussion with 68 upvotes and 23 comments on Hacker News.",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "Discussion with 287 upvotes and 166 comments on Hacker News.",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +169,38 @@
       "publishedAt": "2026-12-04T18:03:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 68
+      "reactions": 287
+    },
+    {
+      "id": "hn-50764457",
+      "title": "Open Source Volumetric Capture",
+      "summary": "Discussion with 115 upvotes and 0 comments on Hacker News.",
+      "url": "https://ritmps.github.io/chumps/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T18:01:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 115
+    },
+    {
+      "id": "devto-5153374",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it.",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-04T17:57:43Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
+      "readTime": "10 min read",
+      "reactions": 11
     },
     {
       "id": "hn-50764364",
-      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-      "summary": "Discussion with 45 upvotes and 2 comments on Hacker News.",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "summary": "Discussion with 199 upvotes and 61 comments on Hacker News.",
       "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +208,12 @@
       "publishedAt": "2026-12-04T17:56:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 45
+      "reactions": 199
     },
     {
       "id": "hn-50764235",
       "title": "Into which trinitarian heresy hath ye fallen?",
-      "summary": "Discussion with 58 upvotes and 32 comments on Hacker News.",
+      "summary": "Discussion with 343 upvotes and 247 comments on Hacker News.",
       "url": "https://blesswrong.com",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,7 +221,7 @@
       "publishedAt": "2026-12-04T17:48:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 58
+      "reactions": 343
     },
     {
       "id": "devto-5185286",
@@ -78,38 +234,12 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 45
-    },
-    {
-      "id": "hn-50763626",
-      "title": "Icewind Dale",
-      "summary": "Discussion with 70 upvotes and 39 comments on Hacker News.",
-      "url": "https://www.filfre.net/2026/12/icewind-dale/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T17:08:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 70
-    },
-    {
-      "id": "hn-50763308",
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "summary": "Discussion with 80 upvotes and 24 comments on Hacker News.",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T16:47:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 80
+      "reactions": 61
     },
     {
       "id": "hn-50763084",
       "title": "The spectrum between coding and vibe coding",
-      "summary": "Discussion with 39 upvotes and 19 comments on Hacker News.",
+      "summary": "Discussion with 134 upvotes and 86 comments on Hacker News.",
       "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,25 +247,12 @@
       "publishedAt": "2026-12-04T16:33:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 39
-    },
-    {
-      "id": "hn-50762625",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "summary": "Discussion with 83 upvotes and 30 comments on Hacker News.",
-      "url": "https://github.com/weavon/weavon",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T16:03:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 83
+      "reactions": 134
     },
     {
       "id": "hn-50762585",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Discussion with 375 upvotes and 244 comments on Hacker News.",
+      "summary": "Discussion with 742 upvotes and 525 comments on Hacker News.",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,25 +260,12 @@
       "publishedAt": "2026-12-04T16:00:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 375
-    },
-    {
-      "id": "hn-50762554",
-      "title": "HN Jobs Trends",
-      "summary": "Discussion with 188 upvotes and 107 comments on Hacker News.",
-      "url": "https://hnjobs.mathieularose.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T15:57:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 188
+      "reactions": 742
     },
     {
       "id": "hn-50762368",
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "Discussion with 176 upvotes and 78 comments on Hacker News.",
+      "summary": "Discussion with 395 upvotes and 147 comments on Hacker News.",
       "url": "https://cleanyour.tv",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,20 +273,7 @@
       "publishedAt": "2026-12-04T15:44:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 176
-    },
-    {
-      "id": "hn-50761885",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "summary": "Discussion with 107 upvotes and 24 comments on Hacker News.",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T15:12:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 107
+      "reactions": 395
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -221,7 +312,7 @@
       "publishedAt": "2026-12-04T14:10:23Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
       "readTime": "3 min read",
-      "reactions": 12
+      "reactions": 14
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,32 +328,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50759957",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "summary": "Discussion with 459 upvotes and 166 comments on Hacker News.",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-04T12:37:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 459
-    },
-    {
-      "id": "hn-50759568",
-      "title": "Got PQC?",
-      "summary": "Discussion with 242 upvotes and 115 comments on Hacker News.",
-      "url": "https://www.gotpqc.com",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T11:50:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 242
-    },
-    {
       "id": "devto-5160772",
       "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
       "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
@@ -273,20 +338,20 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 80
+      "reactions": 87
     },
     {
-      "id": "hn-50758376",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "summary": "Discussion with 310 upvotes and 57 comments on Hacker News.",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "id": "hn-50758542",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "Discussion with 289 upvotes and 141 comments on Hacker News.",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-04T09:15:31.000Z",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 310
+      "reactions": 289
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -302,69 +367,17 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public....",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "hn-50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Discussion with 465 upvotes and 342 comments on Hacker News.",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-04T00:38:56.000Z",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Mega...",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T00:35:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution....",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T00:14:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation....",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-03T23:49:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administrat...",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-03T22:46:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "readTime": "3 min read",
+      "reactions": 465
     },
     {
       "id": "devto-5176728",
@@ -377,7 +390,7 @@
       "publishedAt": "2026-12-03T15:40:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
-      "reactions": 35
+      "reactions": 37
     },
     {
       "id": "devto-5171506",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 30
+      "reactions": 31
     },
     {
       "id": "devto-5170921",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 33
+      "reactions": 42
     },
     {
       "id": "devto-5166354",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 54
+      "reactions": 56
     },
     {
       "id": "devto-5153559",
@@ -455,20 +468,7 @@
       "publishedAt": "2026-11-30T18:12:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
       "readTime": "10 min read",
-      "reactions": 93
-    },
-    {
-      "id": "devto-5152137",
-      "title": "Should you split your agent's brain from its hands?",
-      "summary": "Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.",
-      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-30T13:26:12Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
-      "readTime": "13 min read",
-      "reactions": 16
+      "reactions": 99
     },
     {
       "id": "devto-5151123",
@@ -585,7 +585,7 @@
       "publishedAt": "2026-11-27T09:12:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7920vprngowwntqoxtz.gif",
       "readTime": "30 min read",
-      "reactions": 97
+      "reactions": 98
     },
     {
       "id": "devto-5126766",
@@ -689,7 +689,7 @@
       "publishedAt": "2026-11-25T13:14:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc11es4k88vaf17kf0ahu.png",
       "readTime": "11 min read",
-      "reactions": 50
+      "reactions": 60
     },
     {
       "id": "devto-5113886",
