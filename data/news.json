@@ -1,11 +1,102 @@
 {
-  "updatedAt": "2026-12-06T00:49:37.087Z",
+  "updatedAt": "2026-12-06T06:56:37.558Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50781297",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "summary": "Discussion with 33 upvotes and 5 comments on Hacker News.",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 33
+    },
+    {
+      "id": "hn-50781172",
+      "title": "Pioneer Head Unit Animations",
+      "summary": "Discussion with 9 upvotes and 3 comments on Hacker News.",
+      "url": "https://github.com/youxufkhan/carozerra",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T05:08:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
+      "id": "hn-50780836",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary": "Discussion with 139 upvotes and 31 comments on Hacker News.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 139
+    },
+    {
+      "id": "hn-50780294",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Discussion with 50 upvotes and 2 comments on Hacker News.",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "hn-50780204",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "summary": "Discussion with 93 upvotes and 30 comments on Hacker News.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 93
+    },
+    {
+      "id": "hn-50780145",
+      "title": "Open Music Theory",
+      "summary": "Discussion with 107 upvotes and 20 comments on Hacker News.",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T02:03:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 107
+    },
+    {
+      "id": "hn-50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "summary": "Discussion with 106 upvotes and 30 comments on Hacker News.",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T00:37:45.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 106
+    },
+    {
       "id": "hn-50779419",
       "title": "The bitter lesson for agent memory",
-      "summary": "Discussion with 32 upvotes and 2 comments on Hacker News.",
+      "summary": "Discussion with 245 upvotes and 80 comments on Hacker News.",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,38 +104,25 @@
       "publishedAt": "2026-12-06T00:06:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 32
+      "reactions": 245
     },
     {
-      "id": "hn-50778105",
-      "title": "RSS Still Works",
-      "summary": "Discussion with 212 upvotes and 83 comments on Hacker News.",
-      "url": "https://toolbox.rss.here.now/",
+      "id": "hn-50778976",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "summary": "Discussion with 143 upvotes and 46 comments on Hacker News.",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T21:37:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 212
-    },
-    {
-      "id": "hn-50778103",
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "summary": "Discussion with 39 upvotes and 3 comments on Hacker News.",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T21:37:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 39
+      "reactions": 143
     },
     {
       "id": "hn-50778049",
       "title": "OpenBridge, a modern standard for industrial UIs",
-      "summary": "Discussion with 156 upvotes and 28 comments on Hacker News.",
+      "summary": "Discussion with 263 upvotes and 49 comments on Hacker News.",
       "url": "https://www.openbridge.no",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,46 +130,7 @@
       "publishedAt": "2026-12-05T21:31:51.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 156
-    },
-    {
-      "id": "hn-50777899",
-      "title": "I'm Archiving the GTK Bindings",
-      "summary": "Discussion with 57 upvotes and 32 comments on Hacker News.",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T21:14:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 57
-    },
-    {
-      "id": "hn-50777858",
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "summary": "Discussion with 55 upvotes and 80 comments on Hacker News.",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T21:10:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 55
-    },
-    {
-      "id": "hn-50777765",
-      "title": "Cryptography rumors are getting more specific",
-      "summary": "Discussion with 102 upvotes and 59 comments on Hacker News.",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T20:59:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 102
+      "reactions": 263
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +148,7 @@
     {
       "id": "hn-50776982",
       "title": "The need for at least a third mobile OS option",
-      "summary": "Discussion with 96 upvotes and 67 comments on Hacker News.",
+      "summary": "Discussion with 209 upvotes and 149 comments on Hacker News.",
       "url": "https://blog.ovalerio.net/archives/3359",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,20 +156,7 @@
       "publishedAt": "2026-12-05T19:30:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 96
-    },
-    {
-      "id": "hn-50776787",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "summary": "Discussion with 162 upvotes and 26 comments on Hacker News.",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T19:12:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 162
+      "reactions": 209
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -146,22 +172,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50775795",
-      "title": "Yes, P-256 is probably cooked",
-      "summary": "Discussion with 201 upvotes and 103 comments on Hacker News.",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T17:37:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 201
-    },
-    {
       "id": "hn-50775641",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "Discussion with 857 upvotes and 632 comments on Hacker News.",
+      "summary": "Discussion with 1048 upvotes and 717 comments on Hacker News.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,7 +182,7 @@
       "publishedAt": "2026-12-05T17:22:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 857
+      "reactions": 1048
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -213,7 +226,7 @@
     {
       "id": "hn-50774578",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "Discussion with 313 upvotes and 115 comments on Hacker News.",
+      "summary": "Discussion with 376 upvotes and 131 comments on Hacker News.",
       "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,7 +234,7 @@
       "publishedAt": "2026-12-05T15:38:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 313
+      "reactions": 376
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,19 +250,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50772977",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "summary": "Discussion with 533 upvotes and 270 comments on Hacker News.",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T12:51:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 533
-    },
-    {
       "id": "devto-5190773",
       "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
       "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
@@ -260,20 +260,7 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 52
-    },
-    {
-      "id": "hn-50772169",
-      "title": "Your Attention Costs $100k",
-      "summary": "Discussion with 991 upvotes and 432 comments on Hacker News.",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T10:41:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 991
+      "reactions": 60
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -338,7 +325,7 @@
       "publishedAt": "2026-12-04T17:57:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
       "readTime": "10 min read",
-      "reactions": 19
+      "reactions": 20
     },
     {
       "id": "devto-5185286",
@@ -351,7 +338,7 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 73
+      "reactions": 72
     },
     {
       "id": "devto-5176526",
@@ -390,7 +377,7 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 105
+      "reactions": 108
     },
     {
       "id": "devto-5176728",
@@ -404,19 +391,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
       "reactions": 38
-    },
-    {
-      "id": "hn-50743213",
-      "title": "Proof-oriented programming in Verus vs. Lean",
-      "summary": "Discussion with 35 upvotes and 8 comments on Hacker News.",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-03T09:42:09.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 35
     },
     {
       "id": "devto-5171506",
@@ -468,7 +442,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 55
+      "reactions": 57
     },
     {
       "id": "devto-5166354",
@@ -484,6 +458,32 @@
       "reactions": 17
     },
     {
+      "id": "hn-50727227",
+      "title": "Two-Photon Mesoscope",
+      "summary": "Discussion with 33 upvotes and 3 comments on Hacker News.",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-02T10:05:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 33
+    },
+    {
+      "id": "hn-50717499",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "summary": "Discussion with 53 upvotes and 1 comments on Hacker News.",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-01T16:59:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 53
+    },
+    {
       "id": "devto-5147006",
       "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
       "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 60
+      "reactions": 63
     },
     {
       "id": "devto-5153559",
