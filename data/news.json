@@ -1,11 +1,167 @@
 {
-  "updatedAt": "2026-12-05T18:42:34.887Z",
+  "updatedAt": "2026-12-06T00:49:37.087Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50779419",
+      "title": "The bitter lesson for agent memory",
+      "summary": "Discussion with 32 upvotes and 2 comments on Hacker News.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 32
+    },
+    {
+      "id": "hn-50778105",
+      "title": "RSS Still Works",
+      "summary": "Discussion with 212 upvotes and 83 comments on Hacker News.",
+      "url": "https://toolbox.rss.here.now/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T21:37:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 212
+    },
+    {
+      "id": "hn-50778103",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "summary": "Discussion with 39 upvotes and 3 comments on Hacker News.",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T21:37:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 39
+    },
+    {
+      "id": "hn-50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "summary": "Discussion with 156 upvotes and 28 comments on Hacker News.",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T21:31:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 156
+    },
+    {
+      "id": "hn-50777899",
+      "title": "I'm Archiving the GTK Bindings",
+      "summary": "Discussion with 57 upvotes and 32 comments on Hacker News.",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T21:14:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 57
+    },
+    {
+      "id": "hn-50777858",
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "summary": "Discussion with 55 upvotes and 80 comments on Hacker News.",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T21:10:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 55
+    },
+    {
+      "id": "hn-50777765",
+      "title": "Cryptography rumors are getting more specific",
+      "summary": "Discussion with 102 upvotes and 59 comments on Hacker News.",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T20:59:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 102
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies....",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50776982",
+      "title": "The need for at least a third mobile OS option",
+      "summary": "Discussion with 96 upvotes and 67 comments on Hacker News.",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 96
+    },
+    {
+      "id": "hn-50776787",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "summary": "Discussion with 162 upvotes and 26 comments on Hacker News.",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T19:12:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 162
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music....",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50775795",
+      "title": "Yes, P-256 is probably cooked",
+      "summary": "Discussion with 201 upvotes and 103 comments on Hacker News.",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T17:37:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 201
+    },
+    {
       "id": "hn-50775641",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "Discussion with 229 upvotes and 180 comments on Hacker News.",
+      "summary": "Discussion with 857 upvotes and 632 comments on Hacker News.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,20 +169,7 @@
       "publishedAt": "2026-12-05T17:22:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 229
-    },
-    {
-      "id": "hn-50775540",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-      "summary": "Discussion with 30 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T17:09:04.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 30
+      "reactions": 857
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -70,7 +213,7 @@
     {
       "id": "hn-50774578",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "Discussion with 120 upvotes and 43 comments on Hacker News.",
+      "summary": "Discussion with 313 upvotes and 115 comments on Hacker News.",
       "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,7 +221,7 @@
       "publishedAt": "2026-12-05T15:38:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 120
+      "reactions": 313
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -94,87 +237,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50773867",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "Discussion with 46 upvotes and 9 comments on Hacker News.",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-05T14:23:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 46
-    },
-    {
-      "id": "hn-50773827",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "summary": "Discussion with 54 upvotes and 3 comments on Hacker News.",
-      "url": "https://rlvrbook.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T14:18:04.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 54
-    },
-    {
-      "id": "hn-50773634",
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "summary": "Discussion with 46 upvotes and 22 comments on Hacker News.",
-      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-05T14:00:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 46
-    },
-    {
-      "id": "hn-50773386",
-      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-      "summary": "Discussion with 34 upvotes and 10 comments on Hacker News.",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-05T13:36:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 34
-    },
-    {
-      "id": "hn-50773224",
-      "title": "Why not rewrite ESLint in Rust?",
-      "summary": "Discussion with 143 upvotes and 136 comments on Hacker News.",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T13:19:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 143
-    },
-    {
-      "id": "hn-50773105",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "Discussion with 75 upvotes and 40 comments on Hacker News.",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-05T13:06:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 75
-    },
-    {
       "id": "hn-50772977",
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "summary": "Discussion with 358 upvotes and 166 comments on Hacker News.",
+      "summary": "Discussion with 533 upvotes and 270 comments on Hacker News.",
       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,33 +247,7 @@
       "publishedAt": "2026-12-05T12:51:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 358
-    },
-    {
-      "id": "hn-50772972",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "summary": "Discussion with 57 upvotes and 17 comments on Hacker News.",
-      "url": "https://github.com/microtun/microtun-boot",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T12:50:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 57
-    },
-    {
-      "id": "hn-50772881",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "summary": "Discussion with 87 upvotes and 27 comments on Hacker News.",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T12:37:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 87
+      "reactions": 533
     },
     {
       "id": "devto-5190773",
@@ -221,12 +260,12 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 49
+      "reactions": 52
     },
     {
       "id": "hn-50772169",
       "title": "Your Attention Costs $100k",
-      "summary": "Discussion with 855 upvotes and 390 comments on Hacker News.",
+      "summary": "Discussion with 991 upvotes and 432 comments on Hacker News.",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,20 +273,7 @@
       "publishedAt": "2026-12-05T10:41:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 855
-    },
-    {
-      "id": "hn-50770970",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "summary": "Discussion with 638 upvotes and 286 comments on Hacker News.",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-05T06:44:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 638
+      "reactions": 991
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -302,32 +328,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints....",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India....",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-04T20:51:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5153374",
       "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
       "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it.",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 72
+      "reactions": 73
     },
     {
       "id": "devto-5176526",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-04T15:17:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
       "readTime": "3 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
       "id": "devto-5183219",
@@ -390,7 +390,7 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 95
+      "reactions": 105
     },
     {
       "id": "devto-5176728",
@@ -406,6 +406,19 @@
       "reactions": 38
     },
     {
+      "id": "hn-50743213",
+      "title": "Proof-oriented programming in Verus vs. Lean",
+      "summary": "Discussion with 35 upvotes and 8 comments on Hacker News.",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-03T09:42:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 35
+    },
+    {
       "id": "devto-5171506",
       "title": "🛠️🐈 Catbot's Job Hunting Tool",
       "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 31
+      "reactions": 32
     },
     {
       "id": "devto-5170921",
@@ -432,17 +445,17 @@
       "reactions": 29
     },
     {
-      "id": "hn-50734761",
-      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "summary": "Discussion with 88 upvotes and 7 comments on Hacker News.",
-      "url": "https://scene.p10node.org/en",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T19:43:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 88
+      "id": "devto-5152984",
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "summary": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter.",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-02T15:36:37Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-agent-e2b-e4b-12b-3050%2Fdevto-cover.366a9111.jpg",
+      "readTime": "12 min read",
+      "reactions": 25
     },
     {
       "id": "devto-5115160",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 53
+      "reactions": 55
     },
     {
       "id": "devto-5166354",
@@ -481,7 +494,7 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 59
+      "reactions": 60
     },
     {
       "id": "devto-5153559",
@@ -702,20 +715,7 @@
       "publishedAt": "2026-11-26T08:03:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkhjra6otsf5yefyzhgnj.jpg",
       "readTime": "3 min read",
-      "reactions": 142
-    },
-    {
-      "id": "devto-5119155",
-      "title": "Can Your Agent Review Your Cloud Architecture?",
-      "summary": "A Well-Architected review used to be a multi-day effort when I was a solutions architect. The Agent Toolkit for AWS ships a real Well-Architected skill that reads your code, pulls the live framework from AWS docs, and produces an evidence-backed report. Here's what it does, where it helps, and where it still needs you.",
-      "url": "https://dev.to/aws/can-your-agent-review-your-cloud-architecture-4coh",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-25T20:32:18Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4cq2gwo9j7g6aqhmas0l.png",
-      "readTime": "12 min read",
-      "reactions": 21
+      "reactions": 143
     }
   ]
 }
