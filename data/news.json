@@ -1,45 +1,71 @@
 {
-  "updatedAt": "2026-12-07T00:49:38.511Z",
+  "updatedAt": "2026-12-07T07:19:43.164Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50789171",
-      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
-      "summary": "Discussion with 6 upvotes and 8 comments on Hacker News.",
-      "url": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+      "id": "hn-50790743",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "summary": "Discussion with 353 upvotes and 79 comments on Hacker News.",
+      "url": "https://chetaslua.github.io/pelican-ride/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-06T23:51:36.000Z",
+      "publishedAt": "2026-12-07T03:41:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 6
+      "reactions": 353
     },
     {
-      "id": "hn-50789142",
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "summary": "Discussion with 27 upvotes and 3 comments on Hacker News.",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "id": "hn-50790663",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "summary": "Discussion with 71 upvotes and 29 comments on Hacker News.",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-06T23:45:32.000Z",
+      "publishedAt": "2026-12-07T03:31:52.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 27
+      "reactions": 71
     },
     {
-      "id": "hn-50788834",
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "id": "hn-50790598",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "summary": "Discussion with 113 upvotes and 77 comments on Hacker News.",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T03:19:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 113
+    },
+    {
+      "id": "hn-50790538",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "summary": "Discussion with 74 upvotes and 56 comments on Hacker News.",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-06T22:59:51.000Z",
+      "publishedAt": "2026-12-07T03:10:45.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 9
+      "reactions": 74
+    },
+    {
+      "id": "hn-50790089",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "summary": "Discussion with 315 upvotes and 161 comments on Hacker News.",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T01:58:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 315
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -57,7 +83,7 @@
     {
       "id": "hn-50788058",
       "title": "Show HN: German Enigma Machine Walkthrough",
-      "summary": "Discussion with 65 upvotes and 7 comments on Hacker News.",
+      "summary": "Discussion with 115 upvotes and 10 comments on Hacker News.",
       "url": "https://raemond.com/enigma/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,12 +91,12 @@
       "publishedAt": "2026-12-06T21:36:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 65
+      "reactions": 115
     },
     {
       "id": "hn-50788025",
       "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "summary": "Discussion with 72 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 160 upvotes and 46 comments on Hacker News.",
       "url": "https://github.com/matu6968/open-mt7601u-fw",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,7 +104,7 @@
       "publishedAt": "2026-12-06T21:33:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 72
+      "reactions": 160
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +135,7 @@
     {
       "id": "hn-50787397",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Discussion with 63 upvotes and 62 comments on Hacker News.",
+      "summary": "Discussion with 272 upvotes and 271 comments on Hacker News.",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,20 +143,7 @@
       "publishedAt": "2026-12-06T20:29:13.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 63
-    },
-    {
-      "id": "hn-50787332",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary": "Discussion with 395 upvotes and 240 comments on Hacker News.",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-06T20:21:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 395
+      "reactions": 272
     },
     {
       "id": "devto-5199518",
@@ -143,20 +156,7 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 24
-    },
-    {
-      "id": "hn-50785772",
-      "title": "How fast can you break an elliptic curve?",
-      "summary": "Discussion with 212 upvotes and 64 comments on Hacker News.",
-      "url": "https://ecdlp.live/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-06T17:44:04.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 212
+      "reactions": 39
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +187,7 @@
     {
       "id": "hn-50785014",
       "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "summary": "Discussion with 404 upvotes and 69 comments on Hacker News.",
+      "summary": "Discussion with 498 upvotes and 78 comments on Hacker News.",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,12 +195,12 @@
       "publishedAt": "2026-12-06T16:20:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 404
+      "reactions": 498
     },
     {
       "id": "hn-50784883",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "Discussion with 754 upvotes and 280 comments on Hacker News.",
+      "summary": "Discussion with 865 upvotes and 305 comments on Hacker News.",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,7 +208,7 @@
       "publishedAt": "2026-12-06T16:04:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 754
+      "reactions": 865
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -222,32 +222,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50784058",
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "summary": "Discussion with 243 upvotes and 168 comments on Hacker News.",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-06T14:28:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 243
-    },
-    {
-      "id": "hn-50783703",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "Discussion with 683 upvotes and 277 comments on Hacker News.",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-06T13:36:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 683
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -325,20 +299,7 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 77
-    },
-    {
-      "id": "hn-50766658",
-      "title": "Style in body is now valid HTML",
-      "summary": "Discussion with 6 upvotes and 0 comments on Hacker News.",
-      "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-04T20:50:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 6
+      "reactions": 79
     },
     {
       "id": "devto-5153374",
@@ -351,7 +312,7 @@
       "publishedAt": "2026-12-04T17:57:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
       "readTime": "10 min read",
-      "reactions": 22
+      "reactions": 23
     },
     {
       "id": "devto-5185286",
@@ -364,7 +325,7 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 73
+      "reactions": 75
     },
     {
       "id": "devto-5176526",
@@ -377,7 +338,7 @@
       "publishedAt": "2026-12-04T15:17:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
       "readTime": "3 min read",
-      "reactions": 30
+      "reactions": 31
     },
     {
       "id": "devto-5183219",
@@ -393,6 +354,19 @@
       "reactions": 23
     },
     {
+      "id": "hn-50760568",
+      "title": "Visited Links Are Purple",
+      "summary": "Discussion with 35 upvotes and 18 comments on Hacker News.",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T13:40:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 35
+    },
+    {
       "id": "devto-5160772",
       "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
       "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
@@ -406,6 +380,45 @@
       "reactions": 118
     },
     {
+      "id": "hn-50758346",
+      "title": "The Arraylist That Never Moves",
+      "summary": "Discussion with 32 upvotes and 13 comments on Hacker News.",
+      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-04T09:11:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 32
+    },
+    {
+      "id": "hn-50753954",
+      "title": "Hardware design rules you should never break",
+      "summary": "Discussion with 108 upvotes and 33 comments on Hacker News.",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-03T23:23:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 108
+    },
+    {
+      "id": "hn-50750056",
+      "title": "The software industry was built on a capability gap that no longer exists",
+      "summary": "Discussion with 24 upvotes and 9 comments on Hacker News.",
+      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-03T18:14:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
       "id": "devto-5177845",
       "title": "Catbot Skin Update and Performance Optimization 🪞",
       "summary": "I had previously written a post about an attempt to create Catbot's fur by hand, and I was making...",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-03T17:45:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fphstkgjya57kdbmjv3vg.png",
       "readTime": "2 min read",
-      "reactions": 37
+      "reactions": 38
     },
     {
       "id": "devto-5176728",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-12-03T15:40:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
-      "reactions": 39
+      "reactions": 40
     },
     {
       "id": "devto-5096671",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 40
+      "reactions": 41
     },
     {
       "id": "devto-5170921",
@@ -469,19 +482,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20uztefe7u9j21tqymtm.jpg",
       "readTime": "18 min read",
       "reactions": 29
-    },
-    {
-      "id": "hn-50736518",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "summary": "Discussion with 54 upvotes and 1 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-02T21:29:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 54
     },
     {
       "id": "devto-5152984",
@@ -507,7 +507,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 62
+      "reactions": 65
     },
     {
       "id": "devto-5166354",
@@ -520,7 +520,7 @@
       "publishedAt": "2026-12-02T10:20:23Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz2je3c75xolllkqbtyva.png",
       "readTime": "4 min read",
-      "reactions": 19
+      "reactions": 20
     },
     {
       "id": "devto-5147006",
@@ -533,12 +533,12 @@
       "publishedAt": "2026-12-01T16:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
-      "reactions": 68
+      "reactions": 69
     },
     {
       "id": "hn-50716851",
       "title": "I randomly started caring about coconut water",
-      "summary": "Discussion with 295 upvotes and 196 comments on Hacker News.",
+      "summary": "Discussion with 412 upvotes and 281 comments on Hacker News.",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -546,7 +546,7 @@
       "publishedAt": "2026-12-01T16:14:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 295
+      "reactions": 412
     },
     {
       "id": "devto-5153559",
