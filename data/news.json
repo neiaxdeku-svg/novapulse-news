@@ -1,37 +1,154 @@
 {
-  "updatedAt": "2026-12-08T07:03:09.960Z",
+  "updatedAt": "2026-12-08T13:04:10.113Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50805124",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
-      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "id": "hn-50807594",
+      "title": "HashiCorp Has Been Breached",
+      "summary": "Discussion with 25 upvotes and 1 comments on Hacker News.",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T07:00:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 25
+    },
+    {
+      "id": "hn-50807349",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "summary": "Discussion with 23 upvotes and 7 comments on Hacker News.",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T12:29:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 23
+    },
+    {
+      "id": "hn-50807128",
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T12:02:17.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
       "reactions": 1
     },
     {
-      "id": "hn-50803387",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "summary": "Discussion with 82 upvotes and 10 comments on Hacker News.",
-      "url": "https://zhoujingyu.com/nedo/",
+      "id": "hn-50807101",
+      "title": "Deep Research Agents to Try in 2027",
+      "summary": "Discussion with 8 upvotes and 1 comments on Hacker News.",
+      "url": "https://extranous.com/blog/top-deep-research-ai-tools-2027/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T11:59:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 8
+    },
+    {
+      "id": "hn-50806994",
+      "title": "Local LLM Development is here?",
+      "summary": "Discussion with 53 upvotes and 54 comments on Hacker News.",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-08T02:03:23.000Z",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 82
+      "reactions": 53
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is...",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Move other lithium-ion. Thermal batteries are heating up.",
+      "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries....",
+      "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "devto-5213376",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T10:07:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
+      "readTime": "5 min read",
+      "reactions": 55
+    },
+    {
+      "id": "hn-50805617",
+      "title": "Ten years ago I asked HN for help",
+      "summary": "Discussion with 626 upvotes and 96 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T08:17:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 626
+    },
+    {
+      "id": "hn-50805459",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "summary": "Discussion with 78 upvotes and 12 comments on Hacker News.",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T07:54:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 78
+    },
+    {
+      "id": "devto-5211477",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T06:24:53Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
+      "readTime": "3 min read",
+      "reactions": 64
     },
     {
       "id": "hn-50803268",
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "summary": "Discussion with 198 upvotes and 95 comments on Hacker News.",
+      "summary": "Discussion with 283 upvotes and 152 comments on Hacker News.",
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +156,12 @@
       "publishedAt": "2026-12-08T01:43:08.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 198
+      "reactions": 283
     },
     {
       "id": "hn-50803168",
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "summary": "Discussion with 145 upvotes and 18 comments on Hacker News.",
+      "summary": "Discussion with 252 upvotes and 43 comments on Hacker News.",
       "url": "https://mrbruh.com/zoom/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,20 +169,20 @@
       "publishedAt": "2026-12-08T01:32:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 145
+      "reactions": 252
     },
     {
-      "id": "hn-50802361",
-      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
-      "summary": "Discussion with 23 upvotes and 15 comments on Hacker News.",
-      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "id": "hn-50802204",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "summary": "Discussion with 417 upvotes and 360 comments on Hacker News.",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T23:50:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-07T23:34:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 23
+      "reactions": 417
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -107,22 +224,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50800830",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "summary": "Discussion with 232 upvotes and 69 comments on Hacker News.",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T21:20:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 232
-    },
-    {
       "id": "hn-50800677",
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "summary": "Discussion with 548 upvotes and 123 comments on Hacker News.",
+      "summary": "Discussion with 662 upvotes and 152 comments on Hacker News.",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,7 +234,7 @@
       "publishedAt": "2026-12-07T21:06:26.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 548
+      "reactions": 662
     },
     {
       "id": "devto-5208629",
@@ -143,7 +247,7 @@
       "publishedAt": "2026-12-07T20:52:40Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
       "readTime": "8 min read",
-      "reactions": 33
+      "reactions": 39
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -172,35 +276,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50799662",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "Discussion with 335 upvotes and 101 comments on Hacker News.",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T19:49:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 335
-    },
-    {
-      "id": "hn-50799160",
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "summary": "Discussion with 287 upvotes and 66 comments on Hacker News.",
-      "url": "https://defyallchallenges.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T19:11:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 287
-    },
-    {
       "id": "hn-50798828",
       "title": "Thank You HN: Six Years of Mathematics",
-      "summary": "Discussion with 870 upvotes and 93 comments on Hacker News.",
+      "summary": "Discussion with 1122 upvotes and 130 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,7 +286,7 @@
       "publishedAt": "2026-12-07T18:46:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 870
+      "reactions": 1122
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -239,7 +317,7 @@
     {
       "id": "hn-50797973",
       "title": "Ask HN: Is learning a waste of time?",
-      "summary": "Discussion with 565 upvotes and 495 comments on Hacker News.",
+      "summary": "Discussion with 800 upvotes and 691 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,20 +325,7 @@
       "publishedAt": "2026-12-07T17:37:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 565
-    },
-    {
-      "id": "hn-50797510",
-      "title": "They are vibecoding in the field",
-      "summary": "Discussion with 522 upvotes and 292 comments on Hacker News.",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T17:00:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 522
+      "reactions": 800
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -276,58 +341,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests fro...",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books....",
-      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T16:46:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50797321",
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "summary": "Discussion with 340 upvotes and 202 comments on Hacker News.",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T16:44:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 340
-    },
-    {
-      "id": "hn-50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "summary": "Discussion with 283 upvotes and 262 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-07T15:39:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 283
-    },
-    {
       "id": "devto-5096683",
       "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
       "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
@@ -338,33 +351,20 @@
       "publishedAt": "2026-12-07T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
-      "reactions": 21
+      "reactions": 24
     },
     {
-      "id": "devto-5206085",
-      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
-      "summary": "So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read...",
-      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+      "id": "devto-5203251",
+      "title": "Testing bug reports that never touched a SQLite database",
+      "summary": "I had a fresh AI instance read SQLite's own documentation and write seven bug reports without running any code, then checked each one against real SQLite: three held up, two were false alarms, and two turned out to be wording problems rather than bugs.",
+      "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
       "source": "Dev Community",
       "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-07T13:05:47Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
-      "readTime": "4 min read",
-      "reactions": 37
-    },
-    {
-      "id": "devto-5201380",
-      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
-      "summary": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...",
-      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T02:16:13Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
+      "publishedAt": "2026-12-07T11:00:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk0yqvf5vx80koxlroon4.png",
       "readTime": "8 min read",
-      "reactions": 25
+      "reactions": 19
     },
     {
       "id": "devto-5199518",
@@ -377,20 +377,33 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 64
+      "reactions": 75
     },
     {
-      "id": "hn-50776954",
-      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
-      "summary": "Discussion with 17 upvotes and 1 comments on Hacker News.",
-      "url": "https://est900.com/writeup",
+      "id": "hn-50783076",
+      "title": "Nokia Composer in 512 Bytes",
+      "summary": "Discussion with 31 upvotes and 7 comments on Hacker News.",
+      "url": "https://zserge.com/posts/nokia/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-05T19:27:44.000Z",
+      "publishedAt": "2026-12-06T11:42:08.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 17
+      "reactions": 31
+    },
+    {
+      "id": "hn-50782864",
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "summary": "Discussion with 31 upvotes and 3 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T11:01:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 31
     },
     {
       "id": "devto-5192639",
@@ -403,7 +416,7 @@
       "publishedAt": "2026-12-05T18:13:52Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
       "readTime": "17 min read",
-      "reactions": 30
+      "reactions": 33
     },
     {
       "id": "devto-5096677",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-05T14:54:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg",
       "readTime": "4 min read",
-      "reactions": 21
+      "reactions": 22
     },
     {
       "id": "devto-5190773",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 97
+      "reactions": 112
     },
     {
       "id": "devto-5153374",
@@ -494,7 +507,7 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 126
+      "reactions": 127
     },
     {
       "id": "devto-5177845",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2F2a22dbaf-2f55-4688-8e06-40ad28ee9f82%2Fpublic",
       "readTime": "9 min read",
       "reactions": 16
-    },
-    {
-      "id": "devto-5137547",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
-      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-28T10:30:51Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fslbmv8oslbagdqwl6k2m.png",
-      "readTime": "3 min read",
-      "reactions": 30
     }
   ]
 }
