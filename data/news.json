@@ -1,19 +1,149 @@
 {
-  "updatedAt": "2026-12-07T18:58:04.762Z",
+  "updatedAt": "2026-12-08T00:55:22.513Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50798847",
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "summary": "Discussion with 8 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "id": "hn-50802529",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "summary": "Discussion with 35 upvotes and 35 comments on Hacker News.",
+      "url": "https://ai-circular-economy.com/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-07T18:47:02.000Z",
+      "publishedAt": "2026-12-08T00:08:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 8
+      "reactions": 35
+    },
+    {
+      "id": "hn-50802424",
+      "title": "Beyond the Theorem Economy",
+      "summary": "Discussion with 26 upvotes and 6 comments on Hacker News.",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T23:56:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery....",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack....",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T21:52:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024....",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50800830",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "summary": "Discussion with 126 upvotes and 31 comments on Hacker News.",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T21:20:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 126
+    },
+    {
+      "id": "hn-50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "summary": "Discussion with 344 upvotes and 70 comments on Hacker News.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 344
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process....",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed....",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T19:56:22.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "Discussion with 230 upvotes and 80 comments on Hacker News.",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 230
+    },
+    {
+      "id": "hn-50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Discussion with 612 upvotes and 77 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 612
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -42,22 +172,35 @@
       "reactions": 100
     },
     {
-      "id": "hn-50797518",
-      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.runconverge.com/careers/product-engineer",
+      "id": "hn-50797973",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "summary": "Discussion with 292 upvotes and 293 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-07T17:01:25.000Z",
+      "publishedAt": "2026-12-07T17:37:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1
+      "reactions": 292
+    },
+    {
+      "id": "hn-50797510",
+      "title": "They are vibecoding in the field",
+      "summary": "Discussion with 424 upvotes and 256 comments on Hacker News.",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 424
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger...",
+      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger ...",
       "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -70,7 +213,7 @@
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests fr...",
+      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests fro...",
       "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -79,19 +222,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50797440",
-      "title": "GitHub needs collective moderation primitives",
-      "summary": "Discussion with 86 upvotes and 29 comments on Hacker News.",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T16:54:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 86
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +239,7 @@
     {
       "id": "hn-50797321",
       "title": "Small acts of kindness matter more than you think (2023)",
-      "summary": "Discussion with 66 upvotes and 23 comments on Hacker News.",
+      "summary": "Discussion with 271 upvotes and 167 comments on Hacker News.",
       "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,163 +247,20 @@
       "publishedAt": "2026-12-07T16:44:34.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 66
+      "reactions": 271
     },
     {
-      "id": "hn-50797207",
-      "title": "Little Snitch 7 is available",
-      "summary": "Discussion with 137 upvotes and 88 comments on Hacker News.",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "id": "hn-50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary": "Discussion with 140 upvotes and 134 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-07T16:35:15.000Z",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 137
-    },
-    {
-      "id": "hn-50797112",
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "summary": "Discussion with 91 upvotes and 33 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.07426",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T16:26:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 91
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversatio...",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-07T15:47:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50796407",
-      "title": "Bento: Take Software Apart",
-      "summary": "Discussion with 100 upvotes and 48 comments on Hacker News.",
-      "url": "https://takeitapart.app/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T15:30:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50796264",
-      "title": "NamiOS: Declarative, Opinionated and Polished Linux",
-      "summary": "Discussion with 49 upvotes and 32 comments on Hacker News.",
-      "url": "https://namios.dev/namios",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T15:20:13.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
-    },
-    {
-      "id": "hn-50796259",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "summary": "Discussion with 93 upvotes and 42 comments on Hacker News.",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-07T15:19:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 93
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today....",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-07T14:35:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers....",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-07T14:33:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50795676",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "summary": "Discussion with 581 upvotes and 116 comments on Hacker News.",
-      "url": "https://www.materia-ui.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T14:32:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 581
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown....",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-07T14:18:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger....",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-07T14:09:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50795092",
-      "title": "The Flattening of Culture Enters the A.I. Era",
-      "summary": "Discussion with 125 upvotes and 84 comments on Hacker News.",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T13:37:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 125
+      "reactions": 140
     },
     {
       "id": "devto-5206085",
@@ -286,25 +273,12 @@
       "publishedAt": "2026-12-07T13:05:47Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
       "readTime": "4 min read",
-      "reactions": 31
-    },
-    {
-      "id": "hn-50794287",
-      "title": "Tesla and SpaceX end talks over merger",
-      "summary": "Discussion with 202 upvotes and 310 comments on Hacker News.",
-      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T12:12:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 202
+      "reactions": 37
     },
     {
       "id": "hn-50793983",
       "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "summary": "Discussion with 446 upvotes and 121 comments on Hacker News.",
+      "summary": "Discussion with 518 upvotes and 142 comments on Hacker News.",
       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,7 +286,7 @@
       "publishedAt": "2026-12-07T11:35:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 446
+      "reactions": 518
     },
     {
       "id": "devto-5203251",
@@ -328,19 +302,6 @@
       "reactions": 18
     },
     {
-      "id": "hn-50793627",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "summary": "Discussion with 394 upvotes and 136 comments on Hacker News.",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-07T10:46:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 394
-    },
-    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -352,6 +313,32 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
       "reactions": 63
+    },
+    {
+      "id": "hn-50780079",
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "summary": "Discussion with 24 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T01:50:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50779738",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "summary": "Discussion with 87 upvotes and 40 comments on Hacker News.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-06T00:55:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 87
     },
     {
       "id": "devto-5192639",
@@ -390,7 +377,7 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 89
+      "reactions": 91
     },
     {
       "id": "devto-5153374",
@@ -416,20 +403,20 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 81
+      "reactions": 82
     },
     {
-      "id": "hn-50762611",
-      "title": "If you use Tokio, you should override the default allocator",
-      "summary": "Discussion with 87 upvotes and 50 comments on Hacker News.",
-      "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "id": "hn-50762214",
+      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "summary": "Discussion with 44 upvotes and 15 comments on Hacker News.",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-04T16:02:11.000Z",
+      "publishedAt": "2026-12-04T15:33:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 87
+      "reactions": 44
     },
     {
       "id": "devto-5176526",
@@ -510,6 +497,19 @@
       "reactions": 27
     },
     {
+      "id": "hn-50744488",
+      "title": "Xbox CLI",
+      "summary": "Discussion with 160 upvotes and 76 comments on Hacker News.",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-03T12:13:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 160
+    },
+    {
       "id": "devto-5171506",
       "title": "🛠️🐈 Catbot's Job Hunting Tool",
       "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
@@ -520,7 +520,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 41
+      "reactions": 42
     },
     {
       "id": "devto-5170921",
