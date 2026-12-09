@@ -1,11 +1,63 @@
 {
-  "updatedAt": "2026-12-09T07:33:36.848Z",
+  "updatedAt": "2026-12-09T13:20:31.692Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "summary": "Spotify is proposing structural changes that may impact 250 roles next year...",
+      "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T12:15:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fun...",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain....",
+      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50820041",
+      "title": "We Are All Playable Characters",
+      "summary": "Discussion with 32 upvotes and 24 comments on Hacker News.",
+      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T08:25:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 32
+    },
+    {
       "id": "hn-50819142",
       "title": "The Intel 8087 chip: logarithm algorithms",
-      "summary": "Discussion with 22 upvotes and 2 comments on Hacker News.",
+      "summary": "Discussion with 91 upvotes and 20 comments on Hacker News.",
       "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,25 +65,12 @@
       "publishedAt": "2026-12-09T06:28:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 22
-    },
-    {
-      "id": "hn-50819079",
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "summary": "Discussion with 29 upvotes and 24 comments on Hacker News.",
-      "url": "https://www.anthropic.com/legal/aup",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T06:18:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 91
     },
     {
       "id": "hn-50818663",
       "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "summary": "Discussion with 38 upvotes and 7 comments on Hacker News.",
+      "summary": "Discussion with 221 upvotes and 99 comments on Hacker News.",
       "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,25 +78,12 @@
       "publishedAt": "2026-12-09T05:08:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 38
-    },
-    {
-      "id": "hn-50818260",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "summary": "Discussion with 32 upvotes and 2 comments on Hacker News.",
-      "url": "https://daemonless.io/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T04:05:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 32
+      "reactions": 221
     },
     {
       "id": "hn-50818230",
       "title": "Building a networking switch ASIC chip",
-      "summary": "Discussion with 18 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 103 upvotes and 10 comments on Hacker News.",
       "url": "https://essenceia.github.io/projects/expresso/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,12 +91,12 @@
       "publishedAt": "2026-12-09T03:59:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 18
+      "reactions": 103
     },
     {
       "id": "hn-50818064",
       "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "summary": "Discussion with 219 upvotes and 72 comments on Hacker News.",
+      "summary": "Discussion with 467 upvotes and 130 comments on Hacker News.",
       "url": "https://github.com/google/anneal",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,7 +104,7 @@
       "publishedAt": "2026-12-09T03:30:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 219
+      "reactions": 467
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +200,7 @@
     {
       "id": "hn-50813672",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "Discussion with 312 upvotes and 117 comments on Hacker News.",
+      "summary": "Discussion with 399 upvotes and 159 comments on Hacker News.",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,25 +208,12 @@
       "publishedAt": "2026-12-08T19:57:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 312
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms....",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T19:45:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 399
     },
     {
       "id": "hn-50813095",
       "title": "Vega",
-      "summary": "Discussion with 379 upvotes and 90 comments on Hacker News.",
+      "summary": "Discussion with 440 upvotes and 106 comments on Hacker News.",
       "url": "https://www.nianticspatial.com/blog/vega",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,38 +221,25 @@
       "publishedAt": "2026-12-08T19:19:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 379
+      "reactions": 440
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic....",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "hn-50812260",
+      "title": "I am curious about the anti-AI motivations",
+      "summary": "Discussion with 241 upvotes and 535 comments on Hacker News.",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-08T18:04:02.000Z",
+      "publishedAt": "2026-12-08T18:25:27.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown...",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "readTime": "3 min read",
+      "reactions": 241
     },
     {
       "id": "hn-50810966",
       "title": "Nano Banana 3",
-      "summary": "Discussion with 1000 upvotes and 489 comments on Hacker News.",
+      "summary": "Discussion with 1143 upvotes and 527 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,12 +247,12 @@
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1000
+      "reactions": 1143
     },
     {
       "id": "hn-50810899",
       "title": "State of AI, 2026",
-      "summary": "Discussion with 425 upvotes and 147 comments on Hacker News.",
+      "summary": "Discussion with 514 upvotes and 171 comments on Hacker News.",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,12 +260,12 @@
       "publishedAt": "2026-12-08T17:00:16.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 425
+      "reactions": 514
     },
     {
       "id": "hn-50809071",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "Discussion with 826 upvotes and 555 comments on Hacker News.",
+      "summary": "Discussion with 936 upvotes and 599 comments on Hacker News.",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,7 +273,7 @@
       "publishedAt": "2026-12-08T14:48:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 826
+      "reactions": 936
     },
     {
       "id": "devto-5214375",
@@ -287,19 +287,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
       "reactions": 38
-    },
-    {
-      "id": "hn-50806994",
-      "title": "Local LLM development is here?",
-      "summary": "Discussion with 337 upvotes and 321 comments on Hacker News.",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T11:43:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 337
     },
     {
       "id": "devto-5213376",
@@ -325,7 +312,20 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 114
+      "reactions": 125
+    },
+    {
+      "id": "devto-5210564",
+      "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+      "summary": "Hybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it.",
+      "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T03:53:27Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fjeethk%2Fhybrid-assist%2Fmain%2Fdocs%2Fimages%2Farticle%2Farticle-cover-1000x420.png%3Fv%3D2",
+      "readTime": "8 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5208629",
@@ -338,7 +338,7 @@
       "publishedAt": "2026-12-07T20:52:40Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
       "readTime": "8 min read",
-      "reactions": 45
+      "reactions": 46
     },
     {
       "id": "devto-5096683",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-07T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
-      "reactions": 27
+      "reactions": 28
     },
     {
       "id": "devto-5206085",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-07T13:05:47Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
       "readTime": "4 min read",
-      "reactions": 44
+      "reactions": 46
     },
     {
       "id": "devto-5203251",
@@ -380,19 +380,6 @@
       "reactions": 19
     },
     {
-      "id": "devto-5201380",
-      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
-      "summary": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...",
-      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T02:16:13Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
-      "readTime": "8 min read",
-      "reactions": 26
-    },
-    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -403,20 +390,33 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 86
+      "reactions": 88
     },
     {
-      "id": "hn-50778583",
-      "title": "Windows Subsystem for macOS",
-      "summary": "Discussion with 84 upvotes and 48 comments on Hacker News.",
-      "url": "https://github.com/mxhm11cr/WSM",
+      "id": "hn-50784426",
+      "title": "Confessions of a Good Samaritan Coder",
+      "summary": "Discussion with 15 upvotes and 11 comments on Hacker News.",
+      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-05T22:28:39.000Z",
+      "publishedAt": "2026-12-06T15:14:05.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 84
+      "reactions": 15
+    },
+    {
+      "id": "hn-50780575",
+      "title": "The 10 Levels of Shader Math",
+      "summary": "Discussion with 134 upvotes and 24 comments on Hacker News.",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T03:20:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 134
     },
     {
       "id": "devto-5192639",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-12-05T18:13:52Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
       "readTime": "17 min read",
-      "reactions": 39
+      "reactions": 42
     },
     {
       "id": "devto-5096677",
@@ -442,12 +442,12 @@
       "publishedAt": "2026-12-05T14:54:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg",
       "readTime": "4 min read",
-      "reactions": 22
+      "reactions": 23
     },
     {
       "id": "hn-50773150",
       "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "summary": "Discussion with 154 upvotes and 123 comments on Hacker News.",
+      "summary": "Discussion with 202 upvotes and 191 comments on Hacker News.",
       "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -455,7 +455,7 @@
       "publishedAt": "2026-12-05T13:10:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 154
+      "reactions": 202
     },
     {
       "id": "devto-5190773",
@@ -468,12 +468,12 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 131
+      "reactions": 134
     },
     {
       "id": "hn-50771154",
       "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "summary": "Discussion with 104 upvotes and 18 comments on Hacker News.",
+      "summary": "Discussion with 174 upvotes and 38 comments on Hacker News.",
       "url": "https://twitter.com/paulmillr/status/2129049156719427881",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-05T07:26:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 104
+      "reactions": 174
     },
     {
       "id": "devto-5153374",
@@ -533,7 +533,7 @@
       "publishedAt": "2026-12-04T14:10:23Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
       "readTime": "3 min read",
-      "reactions": 27
+      "reactions": 28
     },
     {
       "id": "devto-5160772",
@@ -572,7 +572,7 @@
       "publishedAt": "2026-12-03T15:40:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
-      "reactions": 42
+      "reactions": 43
     },
     {
       "id": "devto-5171506",
@@ -624,7 +624,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 67
+      "reactions": 68
     },
     {
       "id": "devto-5166354",
