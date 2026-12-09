@@ -1,32 +1,84 @@
 {
-  "updatedAt": "2026-12-09T01:02:09.442Z",
+  "updatedAt": "2026-12-09T07:33:36.848Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50816784",
-      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
-      "summary": "Discussion with 55 upvotes and 20 comments on Hacker News.",
-      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "id": "hn-50819142",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "summary": "Discussion with 22 upvotes and 2 comments on Hacker News.",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T00:32:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "gadgets",
+      "publishedAt": "2026-12-09T06:28:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 55
+      "reactions": 22
     },
     {
-      "id": "hn-50816582",
-      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
-      "summary": "Discussion with 14 upvotes and 1 comments on Hacker News.",
-      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "id": "hn-50819079",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "summary": "Discussion with 29 upvotes and 24 comments on Hacker News.",
+      "url": "https://www.anthropic.com/legal/aup",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-09T06:18:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
+    },
+    {
+      "id": "hn-50818663",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "summary": "Discussion with 38 upvotes and 7 comments on Hacker News.",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-09T00:03:49.000Z",
+      "publishedAt": "2026-12-09T05:08:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 14
+      "reactions": 38
+    },
+    {
+      "id": "hn-50818260",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "summary": "Discussion with 32 upvotes and 2 comments on Hacker News.",
+      "url": "https://daemonless.io/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-09T04:05:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 32
+    },
+    {
+      "id": "hn-50818230",
+      "title": "Building a networking switch ASIC chip",
+      "summary": "Discussion with 18 upvotes and 0 comments on Hacker News.",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-09T03:59:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 18
+    },
+    {
+      "id": "hn-50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "summary": "Discussion with 219 upvotes and 72 comments on Hacker News.",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 219
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -43,7 +95,7 @@
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for i...",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
@@ -94,32 +146,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50814491",
-      "title": "After the Lead Detonation in Iowa",
-      "summary": "Discussion with 272 upvotes and 162 comments on Hacker News.",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T20:58:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 272
-    },
-    {
-      "id": "hn-50814250",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "summary": "Discussion with 51 upvotes and 15 comments on Hacker News.",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T20:39:37.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 51
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
       "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrun...",
@@ -148,7 +174,7 @@
     {
       "id": "hn-50813672",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "Discussion with 176 upvotes and 58 comments on Hacker News.",
+      "summary": "Discussion with 312 upvotes and 117 comments on Hacker News.",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +182,7 @@
       "publishedAt": "2026-12-08T19:57:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 176
+      "reactions": 312
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +200,7 @@
     {
       "id": "hn-50813095",
       "title": "Vega",
-      "summary": "Discussion with 261 upvotes and 70 comments on Hacker News.",
+      "summary": "Discussion with 379 upvotes and 90 comments on Hacker News.",
       "url": "https://www.nianticspatial.com/blog/vega",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,7 +208,7 @@
       "publishedAt": "2026-12-08T19:19:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 261
+      "reactions": 379
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -213,7 +239,7 @@
     {
       "id": "hn-50810966",
       "title": "Nano Banana 3",
-      "summary": "Discussion with 809 upvotes and 397 comments on Hacker News.",
+      "summary": "Discussion with 1000 upvotes and 489 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,12 +247,12 @@
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 809
+      "reactions": 1000
     },
     {
       "id": "hn-50810899",
       "title": "State of AI, 2026",
-      "summary": "Discussion with 288 upvotes and 109 comments on Hacker News.",
+      "summary": "Discussion with 425 upvotes and 147 comments on Hacker News.",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,25 +260,12 @@
       "publishedAt": "2026-12-08T17:00:16.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 288
-    },
-    {
-      "id": "hn-50810573",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "summary": "Discussion with 188 upvotes and 69 comments on Hacker News.",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T16:36:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 188
+      "reactions": 425
     },
     {
       "id": "hn-50809071",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "Discussion with 635 upvotes and 468 comments on Hacker News.",
+      "summary": "Discussion with 826 upvotes and 555 comments on Hacker News.",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,20 +273,7 @@
       "publishedAt": "2026-12-08T14:48:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 635
-    },
-    {
-      "id": "hn-50808749",
-      "title": "Ask HN: I'm burned out",
-      "summary": "Discussion with 614 upvotes and 336 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T14:25:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 614
+      "reactions": 826
     },
     {
       "id": "devto-5214375",
@@ -286,12 +286,12 @@
       "publishedAt": "2026-12-08T12:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
-      "reactions": 36
+      "reactions": 38
     },
     {
       "id": "hn-50806994",
       "title": "Local LLM development is here?",
-      "summary": "Discussion with 235 upvotes and 261 comments on Hacker News.",
+      "summary": "Discussion with 337 upvotes and 321 comments on Hacker News.",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,7 +299,7 @@
       "publishedAt": "2026-12-08T11:43:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 235
+      "reactions": 337
     },
     {
       "id": "devto-5213376",
@@ -325,20 +325,7 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 97
-    },
-    {
-      "id": "hn-50804628",
-      "title": "The New Autodidacts",
-      "summary": "Discussion with 101 upvotes and 51 comments on Hacker News.",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T05:33:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 101
+      "reactions": 114
     },
     {
       "id": "devto-5208629",
@@ -416,7 +403,20 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 85
+      "reactions": 86
+    },
+    {
+      "id": "hn-50778583",
+      "title": "Windows Subsystem for macOS",
+      "summary": "Discussion with 84 upvotes and 48 comments on Hacker News.",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T22:28:39.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 84
     },
     {
       "id": "devto-5192639",
@@ -447,7 +447,7 @@
     {
       "id": "hn-50773150",
       "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "summary": "Discussion with 80 upvotes and 55 comments on Hacker News.",
+      "summary": "Discussion with 154 upvotes and 123 comments on Hacker News.",
       "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -455,7 +455,7 @@
       "publishedAt": "2026-12-05T13:10:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 80
+      "reactions": 154
     },
     {
       "id": "devto-5190773",
@@ -468,20 +468,20 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 122
+      "reactions": 131
     },
     {
-      "id": "hn-50765947",
-      "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
-      "summary": "Discussion with 10 upvotes and 0 comments on Hacker News.",
-      "url": "https://melmagazine.com/en-us/story/mudflap-girl",
+      "id": "hn-50771154",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "summary": "Discussion with 104 upvotes and 18 comments on Hacker News.",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-04T19:53:50.000Z",
+      "publishedAt": "2026-12-05T07:26:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 10
+      "reactions": 104
     },
     {
       "id": "devto-5153374",
@@ -533,7 +533,7 @@
       "publishedAt": "2026-12-04T14:10:23Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
       "readTime": "3 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
       "id": "devto-5160772",
@@ -546,7 +546,7 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 134
+      "reactions": 135
     },
     {
       "id": "devto-5177845",
@@ -585,7 +585,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 43
+      "reactions": 44
     },
     {
       "id": "devto-5170921",
