@@ -1,19 +1,188 @@
 {
-  "updatedAt": "2026-12-08T18:51:17.853Z",
+  "updatedAt": "2026-12-09T01:02:09.442Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50812001",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "summary": "Discussion with 225 upvotes and 63 comments on Hacker News.",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "id": "hn-50816784",
+      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+      "summary": "Discussion with 55 upvotes and 20 comments on Hacker News.",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-08T18:09:27.000Z",
+      "publishedAt": "2026-12-09T00:32:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 225
+      "reactions": 55
+    },
+    {
+      "id": "hn-50816582",
+      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "summary": "Discussion with 14 upvotes and 1 comments on Hacker News.",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T00:03:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 14
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer....",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T23:54:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for i...",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear....",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T22:54:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Vevo is shutting down in 2027",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels....",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T21:26:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away....",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T21:20:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50814491",
+      "title": "After the Lead Detonation in Iowa",
+      "summary": "Discussion with 272 upvotes and 162 comments on Hacker News.",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T20:58:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 272
+    },
+    {
+      "id": "hn-50814250",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "Discussion with 51 upvotes and 15 comments on Hacker News.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T20:39:37.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 51
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrun...",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T20:32:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&amp;P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies....",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-08T20:08:46.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "Discussion with 176 upvotes and 58 comments on Hacker News.",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 176
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms....",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50813095",
+      "title": "Vega",
+      "summary": "Discussion with 261 upvotes and 70 comments on Hacker News.",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T19:19:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 261
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -42,48 +211,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion....",
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50811663",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Discussion with 36 upvotes and 9 comments on Hacker News.",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T17:50:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 36
-    },
-    {
-      "id": "devto-5215584",
-      "title": "Nano Banana is back, with everything you asked for and even more!",
-      "summary": "Every time I talk about Nano Banana on stage or scroll through your comments, I hear the same...",
-      "url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-08T17:47:57Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv0lj4b8oogyi40h0gikw.png",
-      "readTime": "18 min read",
-      "reactions": 15
-    },
-    {
       "id": "hn-50810966",
       "title": "Nano Banana 3",
-      "summary": "Discussion with 356 upvotes and 190 comments on Hacker News.",
+      "summary": "Discussion with 809 upvotes and 397 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,25 +221,12 @@
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 356
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States....",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-08T17:00:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 809
     },
     {
       "id": "hn-50810899",
-      "title": "State of AI 2026 by OpenRouter",
-      "summary": "Discussion with 74 upvotes and 28 comments on Hacker News.",
+      "title": "State of AI, 2026",
+      "summary": "Discussion with 288 upvotes and 109 comments on Hacker News.",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,51 +234,12 @@
       "publishedAt": "2026-12-08T17:00:16.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 74
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns....",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50810882",
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "summary": "Discussion with 178 upvotes and 80 comments on Hacker News.",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T16:59:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 178
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers....",
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T16:41:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 288
     },
     {
       "id": "hn-50810573",
       "title": "Life has seven secrets but I can only remember one at a time",
-      "summary": "Discussion with 36 upvotes and 5 comments on Hacker News.",
+      "summary": "Discussion with 188 upvotes and 69 comments on Hacker News.",
       "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,103 +247,12 @@
       "publishedAt": "2026-12-08T16:36:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 36
-    },
-    {
-      "id": "hn-50810265",
-      "title": "The Singularity",
-      "summary": "Discussion with 62 upvotes and 85 comments on Hacker News.",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T16:16:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 62
-    },
-    {
-      "id": "hn-50810109",
-      "title": "Plasma physics progress towards fusion energy",
-      "summary": "Discussion with 56 upvotes and 39 comments on Hacker News.",
-      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T16:04:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 56
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them...",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more....",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025...",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-08T15:47:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games....",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-08T15:41:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50809372",
-      "title": "Updates to R2 Pricing in 2027",
-      "summary": "Discussion with 140 upvotes and 67 comments on Hacker News.",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T15:11:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 140
+      "reactions": 188
     },
     {
       "id": "hn-50809071",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "Discussion with 361 upvotes and 256 comments on Hacker News.",
+      "summary": "Discussion with 635 upvotes and 468 comments on Hacker News.",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,12 +260,12 @@
       "publishedAt": "2026-12-08T14:48:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 361
+      "reactions": 635
     },
     {
       "id": "hn-50808749",
-      "title": "Ask HN: I'm Burned Out",
-      "summary": "Discussion with 287 upvotes and 163 comments on Hacker News.",
+      "title": "Ask HN: I'm burned out",
+      "summary": "Discussion with 614 upvotes and 336 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,33 +273,33 @@
       "publishedAt": "2026-12-08T14:25:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 287
+      "reactions": 614
     },
     {
-      "id": "hn-50807594",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "summary": "Discussion with 678 upvotes and 266 comments on Hacker News.",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-08T12:57:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 678
+      "id": "devto-5214375",
+      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+      "summary": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's...",
+      "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T12:07:35Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
+      "readTime": "4 min read",
+      "reactions": 36
     },
     {
-      "id": "hn-50807349",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "summary": "Discussion with 262 upvotes and 178 comments on Hacker News.",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "id": "hn-50806994",
+      "title": "Local LLM development is here?",
+      "summary": "Discussion with 235 upvotes and 261 comments on Hacker News.",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T12:29:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 262
+      "reactions": 235
     },
     {
       "id": "devto-5213376",
@@ -325,20 +312,7 @@
       "publishedAt": "2026-12-08T10:07:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
       "readTime": "5 min read",
-      "reactions": 60
-    },
-    {
-      "id": "hn-50805617",
-      "title": "Ten years ago I asked HN for help",
-      "summary": "Discussion with 1223 upvotes and 196 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T08:17:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1223
+      "reactions": 62
     },
     {
       "id": "devto-5211477",
@@ -351,7 +325,20 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 87
+      "reactions": 97
+    },
+    {
+      "id": "hn-50804628",
+      "title": "The New Autodidacts",
+      "summary": "Discussion with 101 upvotes and 51 comments on Hacker News.",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T05:33:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 101
     },
     {
       "id": "devto-5208629",
@@ -377,7 +364,7 @@
       "publishedAt": "2026-12-07T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
       "id": "devto-5206085",
@@ -406,6 +393,19 @@
       "reactions": 19
     },
     {
+      "id": "devto-5201380",
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "summary": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-07T02:16:13Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
+      "readTime": "8 min read",
+      "reactions": 26
+    },
+    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -416,7 +416,7 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 80
+      "reactions": 85
     },
     {
       "id": "devto-5192639",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-12-05T18:13:52Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
       "readTime": "17 min read",
-      "reactions": 36
+      "reactions": 39
     },
     {
       "id": "devto-5096677",
@@ -445,6 +445,19 @@
       "reactions": 22
     },
     {
+      "id": "hn-50773150",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "summary": "Discussion with 80 upvotes and 55 comments on Hacker News.",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-05T13:10:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
+    },
+    {
       "id": "devto-5190773",
       "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
       "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
@@ -455,20 +468,20 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 120
+      "reactions": 122
     },
     {
-      "id": "hn-50765356",
-      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "summary": "Discussion with 42 upvotes and 6 comments on Hacker News.",
-      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "id": "hn-50765947",
+      "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+      "summary": "Discussion with 10 upvotes and 0 comments on Hacker News.",
+      "url": "https://melmagazine.com/en-us/story/mudflap-girl",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-04T19:08:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "category": "dev",
+      "publishedAt": "2026-12-04T19:53:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 42
+      "reactions": 10
     },
     {
       "id": "devto-5153374",
@@ -494,7 +507,7 @@
       "publishedAt": "2026-12-04T17:14:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
       "readTime": "2 min read",
-      "reactions": 90
+      "reactions": 91
     },
     {
       "id": "devto-5176526",
@@ -507,7 +520,7 @@
       "publishedAt": "2026-12-04T15:17:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
       "readTime": "3 min read",
-      "reactions": 33
+      "reactions": 34
     },
     {
       "id": "devto-5183219",
@@ -533,7 +546,7 @@
       "publishedAt": "2026-12-04T11:36:26Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
       "readTime": "3 min read",
-      "reactions": 133
+      "reactions": 134
     },
     {
       "id": "devto-5177845",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-12-03T17:45:24Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fphstkgjya57kdbmjv3vg.png",
       "readTime": "2 min read",
-      "reactions": 38
+      "reactions": 39
     },
     {
       "id": "devto-5176728",
@@ -572,7 +585,7 @@
       "publishedAt": "2026-12-03T01:28:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png",
       "readTime": "6 min read",
-      "reactions": 42
+      "reactions": 43
     },
     {
       "id": "devto-5170921",
@@ -676,7 +689,7 @@
       "publishedAt": "2026-11-30T11:16:16Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcelwui8jb14rwgeqhuf.jpg",
       "readTime": "6 min read",
-      "reactions": 104
+      "reactions": 105
     },
     {
       "id": "devto-5147322",
@@ -689,33 +702,20 @@
       "publishedAt": "2026-11-29T23:45:29Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fwebmcp-mvp%2Fmain%2Fdocs%2Fwebmcp-mvp%2Fdevto-cover.4a61f78a.jpg",
       "readTime": "11 min read",
-      "reactions": 35
+      "reactions": 36
     },
     {
-      "id": "devto-5134132",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "summary": "Introduction   With the advent of AI, documentation has taken a more important place than...",
-      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "id": "devto-5144496",
+      "title": "I Want to Become a Google Developer Expert. Here's My Plan.",
+      "summary": "Hi dev.to! I'm Sergi Olives, a problem solver who uses software development to make the world a bit...",
+      "url": "https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4",
       "source": "Dev Community",
       "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-11-28T19:36:20Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83jhyx2ehfjtwx3nw75v.jpg",
-      "readTime": "7 min read",
-      "reactions": 26
-    },
-    {
-      "id": "devto-5140828",
-      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "summary": "Math says always. Code says until it doesn't.   TL;DR: I read a WIRED story about using math to prove...",
-      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-28T19:08:58Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg",
-      "readTime": "8 min read",
-      "reactions": 77
+      "publishedAt": "2026-11-29T17:26:19Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fztl6k3ri0zmxm9b6s51j.jpg",
+      "readTime": "4 min read",
+      "reactions": 12
     }
   ]
 }
