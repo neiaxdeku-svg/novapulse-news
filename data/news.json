@@ -1,7 +1,189 @@
 {
-  "updatedAt": "2026-12-10T13:30:29.617Z",
+  "updatedAt": "2026-12-10T19:08:31.143Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions....",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T18:49:39.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50842243",
+      "title": "CSS Wrapped 2026",
+      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T18:42:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
+      "id": "hn-50842022",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "summary": "Discussion with 162 upvotes and 97 comments on Hacker News.",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T18:25:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 162
+    },
+    {
+      "id": "hn-50841671",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "summary": "Discussion with 58 upvotes and 20 comments on Hacker News.",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T18:03:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 58
+    },
+    {
+      "id": "hn-50841026",
+      "title": "Gemini Transcribe 1",
+      "summary": "Discussion with 189 upvotes and 79 comments on Hacker News.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T17:17:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 189
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps....",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download....",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T16:39:55.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50840177",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "summary": "Discussion with 90 upvotes and 76 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T16:14:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 90
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage....",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk....",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice....",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T15:20:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic....",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-10T14:58:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50838361",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "Discussion with 196 upvotes and 24 comments on Hacker News.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T14:04:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 196
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power...",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
@@ -29,22 +211,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Uber launches EV charging features to get more drivers to go electric",
-      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app....",
-      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "hn-50837516",
       "title": "Qwen-SVG",
-      "summary": "Discussion with 69 upvotes and 13 comments on Hacker News.",
+      "summary": "Discussion with 464 upvotes and 72 comments on Hacker News.",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,20 +221,7 @@
       "publishedAt": "2026-12-10T12:50:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 69
-    },
-    {
-      "id": "hn-50837498",
-      "title": "Programming Vehicles in Games",
-      "summary": "Discussion with 14 upvotes and 0 comments on Hacker News.",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T12:48:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 14
+      "reactions": 464
     },
     {
       "id": "devto-5206200",
@@ -78,12 +234,12 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 4
+      "reactions": 23
     },
     {
       "id": "hn-50837118",
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "summary": "Discussion with 556 upvotes and 80 comments on Hacker News.",
+      "summary": "Discussion with 2548 upvotes and 644 comments on Hacker News.",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,12 +247,12 @@
       "publishedAt": "2026-12-10T12:11:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 556
+      "reactions": 2548
     },
     {
       "id": "hn-50836606",
       "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "summary": "Discussion with 280 upvotes and 138 comments on Hacker News.",
+      "summary": "Discussion with 716 upvotes and 327 comments on Hacker News.",
       "url": "https://maccus.fr/en/theta-danish-social-network/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,12 +260,12 @@
       "publishedAt": "2026-12-10T11:14:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 280
+      "reactions": 716
     },
     {
       "id": "hn-50836021",
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "summary": "Discussion with 461 upvotes and 283 comments on Hacker News.",
+      "summary": "Discussion with 881 upvotes and 545 comments on Hacker News.",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,46 +273,7 @@
       "publishedAt": "2026-12-10T10:10:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 461
-    },
-    {
-      "id": "hn-50835970",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "summary": "Discussion with 35 upvotes and 11 comments on Hacker News.",
-      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T10:04:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 35
-    },
-    {
-      "id": "hn-50835942",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "summary": "Discussion with 102 upvotes and 63 comments on Hacker News.",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-10T10:00:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 102
-    },
-    {
-      "id": "hn-50835779",
-      "title": "Stolen ebike recovery, the FLIT way",
-      "summary": "Discussion with 86 upvotes and 50 comments on Hacker News.",
-      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T09:37:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 86
+      "reactions": 881
     },
     {
       "id": "devto-5230058",
@@ -169,20 +286,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 78
-    },
-    {
-      "id": "hn-50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "summary": "Discussion with 86 upvotes and 28 comments on Hacker News.",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-10T08:34:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 86
+      "reactions": 91
     },
     {
       "id": "devto-5207716",
@@ -195,12 +299,12 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 48
+      "reactions": 60
     },
     {
       "id": "hn-50833569",
       "title": "Run iOS 27 as an App on Android",
-      "summary": "Discussion with 365 upvotes and 132 comments on Hacker News.",
+      "summary": "Discussion with 472 upvotes and 162 comments on Hacker News.",
       "url": "https://github.com/tiann/iDroid",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,124 +312,7 @@
       "publishedAt": "2026-12-10T04:39:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 365
-    },
-    {
-      "id": "hn-50832741",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "summary": "Discussion with 269 upvotes and 160 comments on Hacker News.",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-10T02:39:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 269
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster....",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles....",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life....",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-09T22:26:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion....",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T22:19:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year....",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-09T21:48:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-      "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if nece...",
-      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T21:43:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world....",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T21:17:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50826306",
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "summary": "Discussion with 1178 upvotes and 457 comments on Hacker News.",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T18:16:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1178
+      "reactions": 472
     },
     {
       "id": "devto-5178639",
@@ -338,7 +325,20 @@
       "publishedAt": "2026-12-09T14:57:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
       "readTime": "4 min read",
-      "reactions": 24
+      "reactions": 26
+    },
+    {
+      "id": "hn-50821619",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "summary": "Discussion with 156 upvotes and 69 comments on Hacker News.",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T12:09:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 156
     },
     {
       "id": "devto-5218398",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-09T09:06:38Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
       "readTime": "5 min read",
-      "reactions": 53
+      "reactions": 54
     },
     {
       "id": "devto-5218418",
@@ -364,33 +364,7 @@
       "publishedAt": "2026-12-09T01:44:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
       "readTime": "9 min read",
-      "reactions": 21
-    },
-    {
-      "id": "hn-50817238",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "summary": "Discussion with 139 upvotes and 62 comments on Hacker News.",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T01:34:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 139
-    },
-    {
-      "id": "hn-50807851",
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "summary": "Discussion with 220 upvotes and 76 comments on Hacker News.",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T13:18:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 220
+      "reactions": 22
     },
     {
       "id": "devto-5214815",
@@ -403,7 +377,7 @@
       "publishedAt": "2026-12-08T13:11:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz8uzu3xxeb8jryzgslln.png",
       "readTime": "2 min read",
-      "reactions": 19
+      "reactions": 20
     },
     {
       "id": "devto-5214375",
@@ -416,7 +390,7 @@
       "publishedAt": "2026-12-08T12:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
-      "reactions": 43
+      "reactions": 44
     },
     {
       "id": "devto-5213376",
@@ -442,7 +416,20 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 141
+      "reactions": 144
+    },
+    {
+      "id": "devto-5210564",
+      "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+      "summary": "Hybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it.",
+      "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T03:53:27Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fjeethk%2Fhybrid-assist%2Fmain%2Fdocs%2Fimages%2Farticle%2Farticle-cover-1000x420.png%3Fv%3D2",
+      "readTime": "8 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5208629",
@@ -460,7 +447,7 @@
     {
       "id": "hn-50798046",
       "title": "Raspberry Pi 5 sees suspend to RAM support",
-      "summary": "Discussion with 20 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 191 upvotes and 78 comments on Hacker News.",
       "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -468,7 +455,20 @@
       "publishedAt": "2026-12-07T17:43:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 20
+      "reactions": 191
+    },
+    {
+      "id": "hn-50797314",
+      "title": "C# NATS: C# AI and distributed computing",
+      "summary": "Discussion with 53 upvotes and 15 comments on Hacker News.",
+      "url": "https://github.com/nats-io/nats.net",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T16:44:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 53
     },
     {
       "id": "devto-5096683",
@@ -481,7 +481,20 @@
       "publishedAt": "2026-12-07T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
-      "reactions": 30
+      "reactions": 31
+    },
+    {
+      "id": "hn-50792353",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "summary": "Discussion with 28 upvotes and 4 comments on Hacker News.",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-07T07:42:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
     },
     {
       "id": "devto-5199518",
@@ -507,7 +520,7 @@
       "publishedAt": "2026-12-05T18:13:52Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
       "readTime": "17 min read",
-      "reactions": 51
+      "reactions": 52
     },
     {
       "id": "devto-5096677",
@@ -676,7 +689,7 @@
       "publishedAt": "2026-12-02T13:12:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
-      "reactions": 69
+      "reactions": 74
     },
     {
       "id": "devto-5166354",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg",
       "readTime": "4 min read",
       "reactions": 69
-    },
-    {
-      "id": "devto-5153559",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-11-30T18:12:02Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg",
-      "readTime": "10 min read",
-      "reactions": 113
     }
   ]
 }
