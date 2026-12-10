@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-10T01:18:48.951Z",
+  "updatedAt": "2026-12-10T07:39:44.568Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50833907",
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "summary": "Discussion with 18 upvotes and 8 comments on Hacker News.",
+      "url": "https://awill.co/uwb-pt1",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T05:26:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 18
+    },
+    {
+      "id": "hn-50833569",
+      "title": "Run iOS 27 as an App on Android",
+      "summary": "Discussion with 140 upvotes and 39 comments on Hacker News.",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T04:39:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 140
+    },
+    {
+      "id": "hn-50833479",
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "summary": "Discussion with 243 upvotes and 156 comments on Hacker News.",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T04:24:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 243
+    },
+    {
+      "id": "hn-50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "summary": "Discussion with 187 upvotes and 106 comments on Hacker News.",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T02:39:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 187
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster....",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50831882",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "summary": "Discussion with 142 upvotes and 30 comments on Hacker News.",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T01:10:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 142
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -18,7 +96,7 @@
     {
       "id": "hn-50831338",
       "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "summary": "Discussion with 38 upvotes and 9 comments on Hacker News.",
+      "summary": "Discussion with 161 upvotes and 66 comments on Hacker News.",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,7 +104,7 @@
       "publishedAt": "2026-12-10T00:10:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 38
+      "reactions": 161
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -53,32 +131,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50829555",
-      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
-      "summary": "Discussion with 31 upvotes and 34 comments on Hacker News.",
-      "url": "https://nearauth.ai/continuous-authentication",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-09T21:57:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 31
-    },
-    {
-      "id": "hn-50829443",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "summary": "Discussion with 24 upvotes and 8 comments on Hacker News.",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T21:50:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 24
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +161,7 @@
     {
       "id": "hn-50829167",
       "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "summary": "Discussion with 195 upvotes and 115 comments on Hacker News.",
+      "summary": "Discussion with 362 upvotes and 177 comments on Hacker News.",
       "url": "https://olo-desktop.com/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,7 +169,7 @@
       "publishedAt": "2026-12-09T21:29:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 195
+      "reactions": 362
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -135,7 +187,7 @@
     {
       "id": "hn-50828982",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "summary": "Discussion with 323 upvotes and 176 comments on Hacker News.",
+      "summary": "Discussion with 553 upvotes and 267 comments on Hacker News.",
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,25 +195,12 @@
       "publishedAt": "2026-12-09T21:16:45.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 323
-    },
-    {
-      "id": "hn-50828924",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "summary": "Discussion with 149 upvotes and 38 comments on Hacker News.",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T21:12:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 149
+      "reactions": 553
     },
     {
       "id": "hn-50828804",
       "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "summary": "Discussion with 78 upvotes and 28 comments on Hacker News.",
+      "summary": "Discussion with 209 upvotes and 83 comments on Hacker News.",
       "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,7 +208,7 @@
       "publishedAt": "2026-12-09T21:03:04.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 78
+      "reactions": 209
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -183,19 +222,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50828344",
-      "title": "Plants That Live Off Fungi",
-      "summary": "Discussion with 57 upvotes and 3 comments on Hacker News.",
-      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T20:29:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 57
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -224,74 +250,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50827884",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "summary": "Discussion with 384 upvotes and 119 comments on Hacker News.",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T19:55:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 384
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's missi...",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-09T19:11:23.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50827147",
-      "title": "GPUI Has Its Own Repository",
-      "summary": "Discussion with 139 upvotes and 33 comments on Hacker News.",
-      "url": "https://zed.dev/blog/gpui-own-repository",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T19:05:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 139
-    },
-    {
-      "id": "hn-50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "summary": "Discussion with 605 upvotes and 282 comments on Hacker News.",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T18:43:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 605
-    },
-    {
-      "id": "hn-50826406",
-      "title": "Proofs for Free",
-      "summary": "Discussion with 165 upvotes and 43 comments on Hacker News.",
-      "url": "https://elm-lang.org/news/proofs-for-free",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T18:22:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 165
-    },
-    {
       "id": "hn-50826306",
       "title": "The internet needs new locks. Don't let NSA pick them",
-      "summary": "Discussion with 708 upvotes and 243 comments on Hacker News.",
+      "summary": "Discussion with 979 upvotes and 390 comments on Hacker News.",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,25 +260,12 @@
       "publishedAt": "2026-12-09T18:16:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 708
-    },
-    {
-      "id": "hn-50825254",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "summary": "Discussion with 394 upvotes and 139 comments on Hacker News.",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T17:01:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 394
+      "reactions": 979
     },
     {
       "id": "hn-50823377",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "Discussion with 478 upvotes and 160 comments on Hacker News.",
+      "summary": "Discussion with 534 upvotes and 176 comments on Hacker News.",
       "url": "https://weightspacelabs.ai/theta/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +273,7 @@
       "publishedAt": "2026-12-09T14:59:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 478
+      "reactions": 534
     },
     {
       "id": "devto-5178639",
@@ -338,7 +286,7 @@
       "publishedAt": "2026-12-09T14:57:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
       "readTime": "4 min read",
-      "reactions": 16
+      "reactions": 17
     },
     {
       "id": "devto-5218398",
@@ -351,7 +299,46 @@
       "publishedAt": "2026-12-09T09:06:38Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
       "readTime": "5 min read",
-      "reactions": 44
+      "reactions": 51
+    },
+    {
+      "id": "devto-5218418",
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "summary": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
+      "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-09T01:44:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
+      "readTime": "9 min read",
+      "reactions": 19
+    },
+    {
+      "id": "hn-50817238",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "summary": "Discussion with 18 upvotes and 7 comments on Hacker News.",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-09T01:34:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 18
+    },
+    {
+      "id": "hn-50807851",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "summary": "Discussion with 96 upvotes and 16 comments on Hacker News.",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T13:18:55.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 96
     },
     {
       "id": "devto-5214815",
@@ -364,7 +351,7 @@
       "publishedAt": "2026-12-08T13:11:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz8uzu3xxeb8jryzgslln.png",
       "readTime": "2 min read",
-      "reactions": 16
+      "reactions": 18
     },
     {
       "id": "devto-5214375",
@@ -390,7 +377,7 @@
       "publishedAt": "2026-12-08T10:07:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
       "readTime": "5 min read",
-      "reactions": 67
+      "reactions": 68
     },
     {
       "id": "devto-5211477",
@@ -403,7 +390,7 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 131
+      "reactions": 136
     },
     {
       "id": "devto-5210564",
@@ -417,6 +404,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fjeethk%2Fhybrid-assist%2Fmain%2Fdocs%2Fimages%2Farticle%2Farticle-cover-1000x420.png%3Fv%3D2",
       "readTime": "8 min read",
       "reactions": 14
+    },
+    {
+      "id": "hn-50804005",
+      "title": "Toaster – turns whatever's playing into live Strudel code",
+      "summary": "Discussion with 62 upvotes and 10 comments on Hacker News.",
+      "url": "https://toaster.locust.lol",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T03:48:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 62
     },
     {
       "id": "devto-5208629",
@@ -445,19 +445,6 @@
       "reactions": 30
     },
     {
-      "id": "devto-5206085",
-      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
-      "summary": "So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read...",
-      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T13:05:47Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
-      "readTime": "4 min read",
-      "reactions": 46
-    },
-    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -468,7 +455,20 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 98
+      "reactions": 101
+    },
+    {
+      "id": "hn-50784972",
+      "title": "Ancient islanders ferried wallabies across the open sea",
+      "summary": "Discussion with 44 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T16:16:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 44
     },
     {
       "id": "devto-5192639",
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-05T18:13:52Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg",
       "readTime": "17 min read",
-      "reactions": 48
+      "reactions": 49
     },
     {
       "id": "devto-5096677",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-05T14:54:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg",
       "readTime": "4 min read",
-      "reactions": 24
+      "reactions": 25
     },
     {
       "id": "devto-5190773",
@@ -507,7 +507,7 @@
       "publishedAt": "2026-12-05T12:22:36Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
-      "reactions": 140
+      "reactions": 144
     },
     {
       "id": "devto-5153374",
@@ -702,7 +702,7 @@
       "publishedAt": "2026-11-30T13:26:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Feliasecchig.github.io%2F_astro%2Fbrain-hands-hero.EGw_BVWQ_Z26m7Ty.webp",
       "readTime": "13 min read",
-      "reactions": 19
+      "reactions": 20
     },
     {
       "id": "devto-5151123",
