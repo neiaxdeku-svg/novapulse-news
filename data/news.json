@@ -1,11 +1,128 @@
 {
-  "updatedAt": "2026-12-11T07:33:11.369Z",
+  "updatedAt": "2026-12-11T13:17:37.825Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "devto-5231665",
+      "title": "Developer tool discovery is happening inside the agent",
+      "summary": "How is agentic coding changing how developers discover tools?",
+      "url": "https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-11T12:40:05Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvddskadexbabcdmgid73.png",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
+      "id": "hn-50852005",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "summary": "Discussion with 115 upvotes and 37 comments on Hacker News.",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 115
+    },
+    {
+      "id": "hn-50851912",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "summary": "Discussion with 45 upvotes and 5 comments on Hacker News.",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T12:16:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 45
+    },
+    {
+      "id": "hn-50850750",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "summary": "Discussion with 124 upvotes and 57 comments on Hacker News.",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T09:42:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 124
+    },
+    {
+      "id": "hn-50850547",
+      "title": "Anthropic claims that their internal model can improve itself",
+      "summary": "Discussion with 58 upvotes and 34 comments on Hacker News.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T09:13:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 58
+    },
+    {
+      "id": "devto-5236300",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-11T08:58:12Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg",
+      "readTime": "4 min read",
+      "reactions": 31
+    },
+    {
+      "id": "hn-50850418",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "summary": "Discussion with 69 upvotes and 17 comments on Hacker News.",
+      "url": "https://openface.co/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 69
+    },
+    {
+      "id": "hn-50850084",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "summary": "Discussion with 152 upvotes and 33 comments on Hacker News.",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T08:17:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 152
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too....",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
       "id": "hn-50849320",
       "title": "How to Make Real Pixel Art Games with AI",
-      "summary": "Discussion with 20 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 186 upvotes and 95 comments on Hacker News.",
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,7 +130,7 @@
       "publishedAt": "2026-12-11T06:19:26.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 20
+      "reactions": 186
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -31,7 +148,7 @@
     {
       "id": "hn-50848787",
       "title": "Is your son an open source AI hacker?",
-      "summary": "Discussion with 227 upvotes and 39 comments on Hacker News.",
+      "summary": "Discussion with 649 upvotes and 128 comments on Hacker News.",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,25 +156,12 @@
       "publishedAt": "2026-12-11T05:00:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 227
-    },
-    {
-      "id": "hn-50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "summary": "Discussion with 468 upvotes and 232 comments on Hacker News.",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-11T02:39:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 468
+      "reactions": 649
     },
     {
       "id": "hn-50847550",
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "Discussion with 107 upvotes and 79 comments on Hacker News.",
+      "summary": "Discussion with 306 upvotes and 183 comments on Hacker News.",
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,20 +169,7 @@
       "publishedAt": "2026-12-11T01:58:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 107
-    },
-    {
-      "id": "hn-50847451",
-      "title": "Pretraining data can play a large role in misalignment",
-      "summary": "Discussion with 139 upvotes and 107 comments on Hacker News.",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-11T01:42:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 139
+      "reactions": 306
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -92,32 +183,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50846892",
-      "title": "Artex: AI autonomous penetration testing system",
-      "summary": "Discussion with 106 upvotes and 37 comments on Hacker News.",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-11T00:31:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 106
-    },
-    {
-      "id": "hn-50846306",
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "summary": "Discussion with 141 upvotes and 58 comments on Hacker News.",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T23:32:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 141
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -211,22 +276,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year....",
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-10T21:09:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "hn-50844197",
       "title": "Bring back netbooks please",
-      "summary": "Discussion with 347 upvotes and 357 comments on Hacker News.",
+      "summary": "Discussion with 476 upvotes and 454 comments on Hacker News.",
       "url": "https://jetgirl.art/bring-back-netbooks-please/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,25 +286,12 @@
       "publishedAt": "2026-12-10T20:48:43.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 347
-    },
-    {
-      "id": "hn-50843876",
-      "title": "Visualizing code helps a lot",
-      "summary": "Discussion with 222 upvotes and 85 comments on Hacker News.",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T20:24:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 222
+      "reactions": 476
     },
     {
       "id": "hn-50843712",
       "title": "GitLab pushes a prompt injection to every instance",
-      "summary": "Discussion with 578 upvotes and 308 comments on Hacker News.",
+      "summary": "Discussion with 690 upvotes and 374 comments on Hacker News.",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,20 +299,7 @@
       "publishedAt": "2026-12-10T20:13:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 578
-    },
-    {
-      "id": "hn-50843521",
-      "title": "Attention really is all you need",
-      "summary": "Discussion with 520 upvotes and 183 comments on Hacker News.",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T20:01:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 520
+      "reactions": 690
     },
     {
       "id": "devto-5233223",
@@ -286,25 +312,12 @@
       "publishedAt": "2026-12-10T19:42:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
-      "reactions": 43
-    },
-    {
-      "id": "hn-50843120",
-      "title": "Grafana introduces open-weight models for Observability",
-      "summary": "Discussion with 254 upvotes and 15 comments on Hacker News.",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T19:37:37.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 254
+      "reactions": 53
     },
     {
       "id": "hn-50842081",
       "title": "Evangelion UI",
-      "summary": "Discussion with 602 upvotes and 113 comments on Hacker News.",
+      "summary": "Discussion with 852 upvotes and 150 comments on Hacker News.",
       "url": "https://www.ff.bio/ui/evangelion",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,20 +325,7 @@
       "publishedAt": "2026-12-10T18:28:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 602
-    },
-    {
-      "id": "hn-50841026",
-      "title": "Gemini Transcribe 1",
-      "summary": "Discussion with 492 upvotes and 262 comments on Hacker News.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T17:17:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 492
+      "reactions": 852
     },
     {
       "id": "devto-5206200",
@@ -338,7 +338,20 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 42
+      "reactions": 44
+    },
+    {
+      "id": "hn-50836838",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "summary": "Discussion with 200 upvotes and 323 comments on Hacker News.",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "startups",
+      "publishedAt": "2026-12-10T11:40:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 200
     },
     {
       "id": "devto-5230058",
@@ -351,7 +364,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 106
     },
     {
       "id": "devto-5207716",
@@ -364,7 +377,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 74
+      "reactions": 83
     },
     {
       "id": "devto-5178639",
@@ -377,20 +390,7 @@
       "publishedAt": "2026-12-09T14:57:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
       "readTime": "4 min read",
-      "reactions": 26
-    },
-    {
-      "id": "hn-50823234",
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "summary": "Discussion with 208 upvotes and 104 comments on Hacker News.",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-09T14:48:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 208
+      "reactions": 27
     },
     {
       "id": "devto-5218398",
@@ -406,19 +406,6 @@
       "reactions": 56
     },
     {
-      "id": "devto-5218418",
-      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
-      "summary": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
-      "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-09T01:44:41Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
-      "readTime": "9 min read",
-      "reactions": 23
-    },
-    {
       "id": "devto-5214815",
       "title": "Do Hackathons Still Make Sense in the AI Era?",
       "summary": "A reflection on how AI is changing hackathons, what competitions should reward, and whether their...",
@@ -429,7 +416,7 @@
       "publishedAt": "2026-12-08T13:11:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz8uzu3xxeb8jryzgslln.png",
       "readTime": "2 min read",
-      "reactions": 20
+      "reactions": 21
     },
     {
       "id": "devto-5214375",
@@ -442,7 +429,7 @@
       "publishedAt": "2026-12-08T12:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
-      "reactions": 45
+      "reactions": 46
     },
     {
       "id": "devto-5213376",
@@ -468,7 +455,7 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 151
+      "reactions": 157
     },
     {
       "id": "devto-5208629",
@@ -481,7 +468,20 @@
       "publishedAt": "2026-12-07T20:52:40Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
       "readTime": "8 min read",
-      "reactions": 51
+      "reactions": 52
+    },
+    {
+      "id": "hn-50799027",
+      "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "summary": "Discussion with 34 upvotes and 11 comments on Hacker News.",
+      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-07T19:03:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 34
     },
     {
       "id": "devto-5096683",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-07T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
-      "reactions": 31
+      "reactions": 34
     },
     {
       "id": "devto-5199518",
@@ -508,6 +508,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
       "reactions": 102
+    },
+    {
+      "id": "hn-50784322",
+      "title": "QuePaxa: Escaping the Tyranny of Timeouts in Consensus",
+      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
+      "url": "https://dl.acm.org/doi/10.1145/3600006.3613150",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-06T15:00:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
     },
     {
       "id": "devto-5192639",
@@ -637,7 +650,7 @@
       "publishedAt": "2026-12-03T15:40:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png",
       "readTime": "3 min read",
-      "reactions": 51
+      "reactions": 52
     },
     {
       "id": "devto-5171506",
@@ -664,19 +677,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20uztefe7u9j21tqymtm.jpg",
       "readTime": "18 min read",
       "reactions": 30
-    },
-    {
-      "id": "devto-5152984",
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "summary": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this card, serve the 12B with its drafter.",
-      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-02T15:36:37Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-agent-e2b-e4b-12b-3050%2Fdevto-cover.366a9111.jpg",
-      "readTime": "12 min read",
-      "reactions": 27
     },
     {
       "id": "devto-5115160",
