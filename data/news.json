@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-11T01:11:47.374Z",
+  "updatedAt": "2026-12-11T07:33:11.369Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50849320",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "summary": "Discussion with 20 upvotes and 4 comments on Hacker News.",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T06:19:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 20
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up....",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T06:13:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50848787",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "Discussion with 227 upvotes and 39 comments on Hacker News.",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 227
+    },
+    {
+      "id": "hn-50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summary": "Discussion with 468 upvotes and 232 comments on Hacker News.",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 468
+    },
+    {
+      "id": "hn-50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "Discussion with 107 upvotes and 79 comments on Hacker News.",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T01:58:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 107
+    },
+    {
+      "id": "hn-50847451",
+      "title": "Pretraining data can play a large role in misalignment",
+      "summary": "Discussion with 139 upvotes and 107 comments on Hacker News.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-11T01:42:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 139
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -18,7 +96,7 @@
     {
       "id": "hn-50846892",
       "title": "Artex: AI autonomous penetration testing system",
-      "summary": "Discussion with 6 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 106 upvotes and 37 comments on Hacker News.",
       "url": "https://github.com/BaaRai/ARTEX",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,12 +104,12 @@
       "publishedAt": "2026-12-11T00:31:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 6
+      "reactions": 106
     },
     {
       "id": "hn-50846306",
       "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "summary": "Discussion with 38 upvotes and 12 comments on Hacker News.",
+      "summary": "Discussion with 141 upvotes and 58 comments on Hacker News.",
       "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +117,12 @@
       "publishedAt": "2026-12-10T23:32:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 38
+      "reactions": 141
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "summary": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences. It really should not be so easy to fabricate a panic like this....",
+      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this....",
       "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -82,7 +160,7 @@
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
       "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own....",
       "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
       "source": "TechCrunch",
@@ -105,19 +183,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50844617",
-      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T21:16:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -161,7 +226,7 @@
     {
       "id": "hn-50844197",
       "title": "Bring back netbooks please",
-      "summary": "Discussion with 160 upvotes and 193 comments on Hacker News.",
+      "summary": "Discussion with 347 upvotes and 357 comments on Hacker News.",
       "url": "https://jetgirl.art/bring-back-netbooks-please/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,12 +234,12 @@
       "publishedAt": "2026-12-10T20:48:43.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 160
+      "reactions": 347
     },
     {
       "id": "hn-50843876",
       "title": "Visualizing code helps a lot",
-      "summary": "Discussion with 136 upvotes and 56 comments on Hacker News.",
+      "summary": "Discussion with 222 upvotes and 85 comments on Hacker News.",
       "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,12 +247,12 @@
       "publishedAt": "2026-12-10T20:24:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 136
+      "reactions": 222
     },
     {
       "id": "hn-50843712",
       "title": "GitLab pushes a prompt injection to every instance",
-      "summary": "Discussion with 375 upvotes and 221 comments on Hacker News.",
+      "summary": "Discussion with 578 upvotes and 308 comments on Hacker News.",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,38 +260,12 @@
       "publishedAt": "2026-12-10T20:13:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 375
-    },
-    {
-      "id": "hn-50843623",
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "summary": "Discussion with 85 upvotes and 21 comments on Hacker News.",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T20:06:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 85
-    },
-    {
-      "id": "hn-50843600",
-      "title": "German restaurant serves up the full grandma experience",
-      "summary": "Discussion with 91 upvotes and 54 comments on Hacker News.",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T20:05:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 91
+      "reactions": 578
     },
     {
       "id": "hn-50843521",
       "title": "Attention really is all you need",
-      "summary": "Discussion with 314 upvotes and 126 comments on Hacker News.",
+      "summary": "Discussion with 520 upvotes and 183 comments on Hacker News.",
       "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,7 +273,7 @@
       "publishedAt": "2026-12-10T20:01:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 314
+      "reactions": 520
     },
     {
       "id": "devto-5233223",
@@ -247,25 +286,12 @@
       "publishedAt": "2026-12-10T19:42:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
-      "reactions": 23
-    },
-    {
-      "id": "hn-50843159",
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "summary": "Discussion with 83 upvotes and 14 comments on Hacker News.",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T19:39:30.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 83
+      "reactions": 43
     },
     {
       "id": "hn-50843120",
       "title": "Grafana introduces open-weight models for Observability",
-      "summary": "Discussion with 150 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 254 upvotes and 15 comments on Hacker News.",
       "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,25 +299,12 @@
       "publishedAt": "2026-12-10T19:37:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 150
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted....",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-10T19:18:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 254
     },
     {
       "id": "hn-50842081",
       "title": "Evangelion UI",
-      "summary": "Discussion with 255 upvotes and 50 comments on Hacker News.",
+      "summary": "Discussion with 602 upvotes and 113 comments on Hacker News.",
       "url": "https://www.ff.bio/ui/evangelion",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,12 +312,12 @@
       "publishedAt": "2026-12-10T18:28:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 255
+      "reactions": 602
     },
     {
       "id": "hn-50841026",
       "title": "Gemini Transcribe 1",
-      "summary": "Discussion with 408 upvotes and 230 comments on Hacker News.",
+      "summary": "Discussion with 492 upvotes and 262 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,20 +325,7 @@
       "publishedAt": "2026-12-10T17:17:34.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 408
-    },
-    {
-      "id": "hn-50837516",
-      "title": "Qwen-SVG",
-      "summary": "Discussion with 643 upvotes and 91 comments on Hacker News.",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T12:50:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 643
+      "reactions": 492
     },
     {
       "id": "devto-5206200",
@@ -338,7 +338,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 29
+      "reactions": 42
     },
     {
       "id": "devto-5230058",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 93
+      "reactions": 100
     },
     {
       "id": "devto-5207716",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 66
+      "reactions": 74
     },
     {
       "id": "devto-5178639",
@@ -382,7 +382,7 @@
     {
       "id": "hn-50823234",
       "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "summary": "Discussion with 90 upvotes and 42 comments on Hacker News.",
+      "summary": "Discussion with 208 upvotes and 104 comments on Hacker News.",
       "url": "https://thanosapollo.org/posts/romacs-intro/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -390,7 +390,7 @@
       "publishedAt": "2026-12-09T14:48:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 90
+      "reactions": 208
     },
     {
       "id": "devto-5218398",
@@ -403,7 +403,7 @@
       "publishedAt": "2026-12-09T09:06:38Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
       "readTime": "5 min read",
-      "reactions": 54
+      "reactions": 56
     },
     {
       "id": "devto-5218418",
@@ -416,7 +416,7 @@
       "publishedAt": "2026-12-09T01:44:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
       "readTime": "9 min read",
-      "reactions": 22
+      "reactions": 23
     },
     {
       "id": "devto-5214815",
@@ -442,7 +442,7 @@
       "publishedAt": "2026-12-08T12:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
-      "reactions": 44
+      "reactions": 45
     },
     {
       "id": "devto-5213376",
@@ -468,7 +468,7 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 146
+      "reactions": 151
     },
     {
       "id": "devto-5208629",
