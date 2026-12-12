@@ -1,11 +1,63 @@
 {
-  "updatedAt": "2026-12-12T07:15:40.825Z",
+  "updatedAt": "2026-12-12T12:58:30.738Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50864434",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "summary": "Discussion with 29 upvotes and 16 comments on Hacker News.",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
+    },
+    {
+      "id": "hn-50864368",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "summary": "Discussion with 21 upvotes and 10 comments on Hacker News.",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-12T10:20:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-50864336",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "summary": "Discussion with 33 upvotes and 22 comments on Hacker News.",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-12T10:14:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 33
+    },
+    {
+      "id": "hn-50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Discussion with 240 upvotes and 67 comments on Hacker News.",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 240
+    },
+    {
       "id": "hn-50862859",
       "title": "Notes on the TRACE Act",
-      "summary": "Discussion with 37 upvotes and 12 comments on Hacker News.",
+      "summary": "Discussion with 176 upvotes and 56 comments on Hacker News.",
       "url": "https://neilmacintyre.com/posts/trace-act/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,25 +65,12 @@
       "publishedAt": "2026-12-12T05:16:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 37
-    },
-    {
-      "id": "hn-50861666",
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "summary": "Discussion with 49 upvotes and 19 comments on Hacker News.",
-      "url": "https://eraofai.org/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-12T01:34:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
+      "reactions": 176
     },
     {
       "id": "hn-50861500",
       "title": "How Diplomats See the World",
-      "summary": "Discussion with 159 upvotes and 40 comments on Hacker News.",
+      "summary": "Discussion with 332 upvotes and 72 comments on Hacker News.",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,7 +78,7 @@
       "publishedAt": "2026-12-12T01:09:04.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 159
+      "reactions": 332
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -56,21 +95,21 @@
     },
     {
       "id": "hn-50860741",
-      "title": "TensorFlow Enters Maintenance Mode",
-      "summary": "Discussion with 81 upvotes and 18 comments on Hacker News.",
+      "title": "What's new in TensorFlow 2.22",
+      "summary": "Discussion with 147 upvotes and 37 comments on Hacker News.",
       "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
+      "category": "dev",
       "publishedAt": "2026-12-11T23:26:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 81
+      "reactions": 147
     },
     {
       "id": "hn-50860580",
       "title": "Cosmopolitan v5.0",
-      "summary": "Discussion with 244 upvotes and 53 comments on Hacker News.",
+      "summary": "Discussion with 327 upvotes and 79 comments on Hacker News.",
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,12 +117,12 @@
       "publishedAt": "2026-12-11T23:10:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 244
+      "reactions": 327
     },
     {
       "id": "hn-50859662",
       "title": "Detecting unreported random number generation in scientific papers",
-      "summary": "Discussion with 263 upvotes and 45 comments on Hacker News.",
+      "summary": "Discussion with 366 upvotes and 93 comments on Hacker News.",
       "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,12 +130,12 @@
       "publishedAt": "2026-12-11T21:40:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 263
+      "reactions": 366
     },
     {
       "id": "hn-50859578",
       "title": "Portable Markdown – A PDF Alternative",
-      "summary": "Discussion with 342 upvotes and 148 comments on Hacker News.",
+      "summary": "Discussion with 451 upvotes and 203 comments on Hacker News.",
       "url": "https://portablemarkdown.com",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,20 +143,7 @@
       "publishedAt": "2026-12-11T21:32:56.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 342
-    },
-    {
-      "id": "hn-50859459",
-      "title": "A kind thing more people should do",
-      "summary": "Discussion with 175 upvotes and 46 comments on Hacker News.",
-      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T21:23:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 175
+      "reactions": 451
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -135,7 +161,7 @@
     {
       "id": "hn-50857431",
       "title": "GPT-6.3 Astra",
-      "summary": "Discussion with 1339 upvotes and 744 comments on Hacker News.",
+      "summary": "Discussion with 1523 upvotes and 839 comments on Hacker News.",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,12 +169,12 @@
       "publishedAt": "2026-12-11T18:57:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1339
+      "reactions": 1523
     },
     {
       "id": "hn-50857365",
       "title": "Jank is being renamed to ClojureNative",
-      "summary": "Discussion with 354 upvotes and 68 comments on Hacker News.",
+      "summary": "Discussion with 396 upvotes and 76 comments on Hacker News.",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +182,7 @@
       "publishedAt": "2026-12-11T18:53:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 354
+      "reactions": 396
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -170,19 +196,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50856699",
-      "title": "Crush v1.0",
-      "summary": "Discussion with 216 upvotes and 129 comments on Hacker News.",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T18:05:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 216
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,19 +250,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50852427",
-      "title": "A Statement from Cryptography Researchers",
-      "summary": "Discussion with 407 upvotes and 121 comments on Hacker News.",
-      "url": "https://cryptography-letter.ai",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T13:13:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 407
-    },
-    {
       "id": "devto-5236300",
       "title": "Losing a Hackathon Is Cheap: Study the Winners",
       "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
@@ -260,7 +260,7 @@
       "publishedAt": "2026-12-11T08:58:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg",
       "readTime": "4 min read",
-      "reactions": 43
+      "reactions": 45
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -312,12 +312,12 @@
       "publishedAt": "2026-12-10T19:42:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
-      "reactions": 58
+      "reactions": 59
     },
     {
       "id": "hn-50838363",
       "title": "Show HN: I built a retro game console for my kids",
-      "summary": "Discussion with 206 upvotes and 49 comments on Hacker News.",
+      "summary": "Discussion with 294 upvotes and 68 comments on Hacker News.",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +325,7 @@
       "publishedAt": "2026-12-10T14:04:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 206
+      "reactions": 294
     },
     {
       "id": "devto-5206200",
@@ -338,7 +338,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 46
+      "reactions": 47
     },
     {
       "id": "devto-5230058",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 107
+      "reactions": 114
     },
     {
       "id": "devto-5207716",
@@ -364,12 +364,25 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 97
+      "reactions": 103
+    },
+    {
+      "id": "hn-50829379",
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "summary": "Discussion with 51 upvotes and 27 comments on Hacker News.",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T21:45:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 51
     },
     {
       "id": "hn-50825488",
       "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "summary": "Discussion with 61 upvotes and 62 comments on Hacker News.",
+      "summary": "Discussion with 147 upvotes and 143 comments on Hacker News.",
       "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -377,7 +390,7 @@
       "publishedAt": "2026-12-09T17:17:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 61
+      "reactions": 147
     },
     {
       "id": "devto-5178639",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-12-09T14:57:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
       "readTime": "4 min read",
-      "reactions": 27
+      "reactions": 28
     },
     {
       "id": "devto-5218398",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-09T01:44:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
       "readTime": "9 min read",
-      "reactions": 24
+      "reactions": 29
     },
     {
       "id": "devto-5214815",
@@ -468,7 +481,20 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 169
+      "reactions": 175
+    },
+    {
+      "id": "devto-5210564",
+      "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+      "summary": "Hybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it.",
+      "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-08T03:53:27Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fjeethk%2Fhybrid-assist%2Fmain%2Fdocs%2Fimages%2Farticle%2Farticle-cover-1000x420.png%3Fv%3D2",
+      "readTime": "8 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5208629",
@@ -497,19 +523,6 @@
       "reactions": 34
     },
     {
-      "id": "hn-50788801",
-      "title": "My bike was stolen. I tracked it down and got it back",
-      "summary": "Discussion with 182 upvotes and 186 comments on Hacker News.",
-      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-06T22:56:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 182
-    },
-    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -520,7 +533,7 @@
       "publishedAt": "2026-12-06T18:28:42Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa5se0i2yrhqc0sybg8b0.jpg",
       "readTime": "8 min read",
-      "reactions": 106
+      "reactions": 107
     },
     {
       "id": "devto-5192639",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2F38a21f0%2Fdocs%2Fgithub-cover.png",
       "readTime": "7 min read",
       "reactions": 74
-    },
-    {
-      "id": "devto-5166354",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "summary": "We're a small team with four products. A Discord bot, a recovery app, a decision-making app, and a quest system for communities. People keep asking us the same question: how?",
-      "url": "https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-02T10:20:23Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz2je3c75xolllkqbtyva.png",
-      "readTime": "4 min read",
-      "reactions": 20
     }
   ]
 }
