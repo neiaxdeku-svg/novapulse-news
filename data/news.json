@@ -1,24 +1,50 @@
 {
-  "updatedAt": "2026-12-13T07:47:02.110Z",
+  "updatedAt": "2026-12-13T12:59:55.204Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50873458",
-      "title": "Oxford Handbooks – OUP",
-      "summary": "Discussion with 8 upvotes and 1 comments on Hacker News.",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "id": "hn-50875205",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "summary": "Discussion with 19 upvotes and 9 comments on Hacker News.",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-13T06:54:47.000Z",
+      "publishedAt": "2026-12-13T11:30:43.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 8
+      "reactions": 19
+    },
+    {
+      "id": "hn-50874752",
+      "title": "Disappearing White Christmas",
+      "summary": "Discussion with 47 upvotes and 27 comments on Hacker News.",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T10:33:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 47
+    },
+    {
+      "id": "devto-5252799",
+      "title": "The Keynote Had Me at Hello",
+      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest...",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-13T06:51:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
+      "readTime": "9 min read",
+      "reactions": 27
     },
     {
       "id": "hn-50873078",
       "title": "Memory safe C and C++, checked at compile time",
-      "summary": "Discussion with 69 upvotes and 20 comments on Hacker News.",
+      "summary": "Discussion with 215 upvotes and 115 comments on Hacker News.",
       "url": "https://safe-c-project.github.io/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,25 +52,25 @@
       "publishedAt": "2026-12-13T05:21:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 69
+      "reactions": 215
     },
     {
-      "id": "hn-50873021",
-      "title": "OriDomi – fold the DOM like paper",
-      "summary": "Discussion with 21 upvotes and 1 comments on Hacker News.",
-      "url": "https://oridomi.dmotz.net/",
+      "id": "hn-50872936",
+      "title": "RScode: A VSCode Clone in Rust",
+      "summary": "Discussion with 93 upvotes and 61 comments on Hacker News.",
+      "url": "https://github.com/rokartur/rscode",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-13T05:05:25.000Z",
+      "publishedAt": "2026-12-13T04:45:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 93
     },
     {
       "id": "hn-50872883",
       "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "summary": "Discussion with 54 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 121 upvotes and 11 comments on Hacker News.",
       "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,51 +78,38 @@
       "publishedAt": "2026-12-13T04:34:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 54
+      "reactions": 121
     },
     {
-      "id": "hn-50872758",
-      "title": "An Agreement with André, and What's Next",
-      "summary": "Discussion with 22 upvotes and 2 comments on Hacker News.",
-      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "id": "hn-50872798",
+      "title": "Ask HN: What are you optimistic about?",
+      "summary": "Discussion with 243 upvotes and 490 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50872798",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-13T04:10:39.000Z",
+      "publishedAt": "2026-12-13T04:16:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 22
+      "reactions": 243
     },
     {
-      "id": "hn-50872481",
-      "title": "SSH-only operating system for the Macintosh SE",
-      "summary": "Discussion with 32 upvotes and 5 comments on Hacker News.",
-      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T03:11:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 32
-    },
-    {
-      "id": "hn-50872367",
-      "title": "Where does P-256 live in a passport?",
-      "summary": "Discussion with 46 upvotes and 12 comments on Hacker News.",
-      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T02:51:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 46
+      "id": "devto-5249689",
+      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+      "summary": "NeurIPS turned 40 this year, and it celebrated by getting bigger than ever. The 2026 edition ran...",
+      "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-13T02:08:18Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
+      "readTime": "13 min read",
+      "reactions": 26
     },
     {
       "id": "hn-50871717",
       "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "summary": "Discussion with 69 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 101 upvotes and 14 comments on Hacker News.",
       "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,12 +117,12 @@
       "publishedAt": "2026-12-13T01:03:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 69
+      "reactions": 101
     },
     {
       "id": "hn-50871407",
       "title": "Installing PWA just became way easier",
-      "summary": "Discussion with 154 upvotes and 54 comments on Hacker News.",
+      "summary": "Discussion with 223 upvotes and 94 comments on Hacker News.",
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,20 +130,20 @@
       "publishedAt": "2026-12-13T00:21:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 154
+      "reactions": 223
     },
     {
       "id": "hn-50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary": "Discussion with 327 upvotes and 173 comments on Hacker News.",
+      "title": "The extended Riemann hypothesis",
+      "summary": "Discussion with 400 upvotes and 220 comments on Hacker News.",
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
+      "category": "dev",
       "publishedAt": "2026-12-12T22:48:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 327
+      "reactions": 400
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -148,7 +161,7 @@
     {
       "id": "hn-50870018",
       "title": "I found re-used images in Alzheimer's papers",
-      "summary": "Discussion with 477 upvotes and 222 comments on Hacker News.",
+      "summary": "Discussion with 579 upvotes and 264 comments on Hacker News.",
       "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +169,7 @@
       "publishedAt": "2026-12-12T21:44:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 477
+      "reactions": 579
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +187,7 @@
     {
       "id": "hn-50869171",
       "title": "Cat Petting Simulator",
-      "summary": "Discussion with 250 upvotes and 81 comments on Hacker News.",
+      "summary": "Discussion with 347 upvotes and 111 comments on Hacker News.",
       "url": "https://pet-the-cat.pages.dev/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,7 +195,7 @@
       "publishedAt": "2026-12-12T20:19:27.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 250
+      "reactions": 347
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -200,7 +213,7 @@
     {
       "id": "hn-50867875",
       "title": "The abc conjecture [pdf]",
-      "summary": "Discussion with 540 upvotes and 513 comments on Hacker News.",
+      "summary": "Discussion with 577 upvotes and 534 comments on Hacker News.",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,7 +221,7 @@
       "publishedAt": "2026-12-12T18:11:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 540
+      "reactions": 577
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,19 +250,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "summary": "Discussion with 328 upvotes and 95 comments on Hacker News.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T17:42:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 328
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "OpenAI reportedly sees major revenue slowdown",
       "summary": "OpenAI reportedly missed most of its revenue targets in November....",
@@ -261,19 +261,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "summary": "Discussion with 327 upvotes and 62 comments on Hacker News.",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T17:02:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 327
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -315,6 +302,19 @@
       "reactions": 100
     },
     {
+      "id": "hn-50859485",
+      "title": "Periodic Table of Endangered Elements",
+      "summary": "Discussion with 4 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T21:26:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 4
+    },
+    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?...",
@@ -354,6 +354,19 @@
       "reactions": 46
     },
     {
+      "id": "hn-50846639",
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "summary": "Discussion with 9 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T00:06:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
       "id": "devto-5233223",
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
       "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
@@ -377,7 +390,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 49
+      "reactions": 51
     },
     {
       "id": "devto-5230058",
@@ -403,7 +416,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 110
+      "reactions": 117
     },
     {
       "id": "devto-5178639",
@@ -484,6 +497,19 @@
       "reactions": 72
     },
     {
+      "id": "hn-50805616",
+      "title": "The CertiRocq Verified Compiler",
+      "summary": "Discussion with 28 upvotes and 2 comments on Hacker News.",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T08:16:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
       "id": "devto-5211477",
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
       "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
@@ -549,19 +575,6 @@
       "reactions": 47
     },
     {
-      "id": "devto-5203334",
-      "title": "Technical Certifications or Management Ones. Which Way Would You Bet?",
-      "summary": "With AI reshaping what developers actually do, is deep technical certification still the safer bet, or should we be preparing to manage AI agents instead?",
-      "url": "https://dev.to/josaphatstar/technical-certifications-or-management-ones-which-way-would-you-bet-1im0",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T07:31:37Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffg54psnctcemtvbv37ka.jpg",
-      "readTime": "1 min read",
-      "reactions": 9
-    },
-    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -612,19 +625,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
       "reactions": 145
-    },
-    {
-      "id": "devto-5187337",
-      "title": "AI and post-quantum cryptography: don't panic, but take inventory",
-      "summary": "Introduction   Early December 2026, an announcement was enough to raise an eyebrow: an AI...",
-      "url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-05T01:54:09Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblc1y548lz4y57a2oh1y.jpg",
-      "readTime": "4 min read",
-      "reactions": 37
     },
     {
       "id": "devto-5153374",
