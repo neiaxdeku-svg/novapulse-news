@@ -1,76 +1,102 @@
 {
-  "updatedAt": "2026-12-14T07:59:34.053Z",
-  "totalArticles": 45,
+  "updatedAt": "2026-12-14T13:40:51.547Z",
+  "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-50886001",
-      "title": "Instagram, WhatsApp, Muse, and other Meta products down",
-      "summary": "Discussion with 62 upvotes and 6 comments on Hacker News.",
-      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "id": "hn-50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "Discussion with 302 upvotes and 118 comments on Hacker News.",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-14T06:06:12.000Z",
+      "publishedAt": "2026-12-14T12:40:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 62
+      "reactions": 302
     },
     {
-      "id": "hn-50885734",
-      "title": "High Disruption WhatsApp Business API",
-      "summary": "Discussion with 39 upvotes and 17 comments on Hacker News.",
-      "url": "https://metastatus.com/whatsapp-business-api",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T05:34:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 39
-    },
-    {
-      "id": "hn-50883914",
-      "title": "Young viewers are losing interest in AI-made content",
-      "summary": "Discussion with 451 upvotes and 522 comments on Hacker News.",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "id": "hn-50888828",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "summary": "Discussion with 12 upvotes and 11 comments on Hacker News.",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-14T01:37:28.000Z",
+      "publishedAt": "2026-12-14T12:20:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 451
+      "reactions": 12
     },
     {
-      "id": "hn-50883499",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "summary": "Discussion with 73 upvotes and 11 comments on Hacker News.",
-      "url": "https://colo.to/vtv.html",
+      "id": "hn-50888820",
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "summary": "Discussion with 16 upvotes and 6 comments on Hacker News.",
+      "url": "https://clackety.hunvreus.workers.dev/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-14T00:45:48.000Z",
+      "publishedAt": "2026-12-14T12:19:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 73
+      "reactions": 16
     },
     {
-      "id": "hn-50883369",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "summary": "Discussion with 262 upvotes and 89 comments on Hacker News.",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "id": "hn-50888574",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "summary": "Discussion with 509 upvotes and 61 comments on Hacker News.",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "publishedAt": "2026-12-14T11:52:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 262
+      "reactions": 509
+    },
+    {
+      "id": "hn-50888384",
+      "title": "Advent of NT4",
+      "summary": "Discussion with 50 upvotes and 10 comments on Hacker News.",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T11:23:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "devto-5261657",
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-14T11:19:51Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
+      "readTime": "8 min read",
+      "reactions": 41
+    },
+    {
+      "id": "hn-50888073",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "summary": "Discussion with 141 upvotes and 72 comments on Hacker News.",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T10:40:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 141
     },
     {
       "id": "hn-50882876",
       "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "summary": "Discussion with 317 upvotes and 74 comments on Hacker News.",
+      "summary": "Discussion with 529 upvotes and 136 comments on Hacker News.",
       "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,12 +104,38 @@
       "publishedAt": "2026-12-13T23:31:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 317
+      "reactions": 529
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products....",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The best apps to make new friends right now",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft....",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
       "id": "hn-50880426",
       "title": "Ask HN: What are you working on? (December 2026)",
-      "summary": "Discussion with 250 upvotes and 805 comments on Hacker News.",
+      "summary": "Discussion with 329 upvotes and 1079 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,12 +143,12 @@
       "publishedAt": "2026-12-13T19:58:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 250
+      "reactions": 329
     },
     {
       "id": "hn-50880229",
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "summary": "Discussion with 488 upvotes and 210 comments on Hacker News.",
+      "summary": "Discussion with 616 upvotes and 295 comments on Hacker News.",
       "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,20 +156,72 @@
       "publishedAt": "2026-12-13T19:39:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 488
+      "reactions": 616
     },
     {
-      "id": "hn-50876802",
-      "title": "First steps on a new server",
-      "summary": "Discussion with 490 upvotes and 233 comments on Hacker News.",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T14:28:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 490
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company....",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate....",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-13T18:46:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T17:05:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements....",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks....",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
       "id": "devto-5254987",
@@ -130,7 +234,7 @@
       "publishedAt": "2026-12-13T14:02:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
       "readTime": "13 min read",
-      "reactions": 43
+      "reactions": 46
     },
     {
       "id": "devto-5252799",
@@ -143,7 +247,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 39
+      "reactions": 47
     },
     {
       "id": "devto-5249689",
@@ -156,7 +260,46 @@
       "publishedAt": "2026-12-13T02:08:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
       "readTime": "13 min read",
-      "reactions": 29
+      "reactions": 30
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir....",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-12T22:10:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China....",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out....",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-12T20:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
       "id": "devto-5242813",
@@ -172,56 +315,30 @@
       "reactions": 16
     },
     {
-      "id": "hn-50854905",
-      "title": "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
-      "summary": "Discussion with 9 upvotes and 1 comments on Hacker News.",
-      "url": "https://github.com/Generated-Computers/GCPU",
+      "id": "hn-50853562",
+      "title": "Loading the Dice in SQLite",
+      "summary": "Discussion with 44 upvotes and 4 comments on Hacker News.",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-11T16:02:49.000Z",
+      "publishedAt": "2026-12-11T14:27:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 9
+      "reactions": 44
     },
     {
-      "id": "hn-50854572",
-      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-      "summary": "Discussion with 58 upvotes and 26 comments on Hacker News.",
-      "url": "https://lasergrid.app/?from=rd-hn2",
+      "id": "hn-50852820",
+      "title": "Soddy's Hexlet",
+      "summary": "Discussion with 31 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-11T15:41:03.000Z",
+      "publishedAt": "2026-12-11T13:40:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 58
-    },
-    {
-      "id": "hn-50853857",
-      "title": "An Interactive HDD Simulator",
-      "summary": "Discussion with 25 upvotes and 11 comments on Hacker News.",
-      "url": "https://bitrotlab.com/hdd-simulator/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T14:52:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 25
-    },
-    {
-      "id": "hn-50851402",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "summary": "Discussion with 153 upvotes and 75 comments on Hacker News.",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T11:08:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 153
+      "reactions": 31
     },
     {
       "id": "devto-5236300",
@@ -247,12 +364,25 @@
       "publishedAt": "2026-12-10T19:42:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
-      "reactions": 59
+      "reactions": 60
+    },
+    {
+      "id": "hn-50843049",
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "summary": "Discussion with 73 upvotes and 24 comments on Hacker News.",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-10T19:32:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 73
     },
     {
       "id": "hn-50839932",
       "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "summary": "Discussion with 325 upvotes and 140 comments on Hacker News.",
+      "summary": "Discussion with 399 upvotes and 176 comments on Hacker News.",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,7 +390,7 @@
       "publishedAt": "2026-12-10T15:54:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 325
+      "reactions": 399
     },
     {
       "id": "devto-5206200",
@@ -273,7 +403,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 52
+      "reactions": 54
     },
     {
       "id": "devto-5230058",
@@ -299,7 +429,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 126
+      "reactions": 127
     },
     {
       "id": "devto-5178639",
@@ -367,6 +497,19 @@
       "reactions": 48
     },
     {
+      "id": "hn-50806872",
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "summary": "Discussion with 13 upvotes and 3 comments on Hacker News.",
+      "url": "https://xyflow.com/strudel-flow",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-08T11:23:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 13
+    },
+    {
       "id": "devto-5213376",
       "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
       "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
@@ -416,7 +559,7 @@
       "publishedAt": "2026-12-07T20:52:40Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
       "readTime": "8 min read",
-      "reactions": 52
+      "reactions": 53
     },
     {
       "id": "devto-5096683",
@@ -447,7 +590,7 @@
     {
       "id": "hn-50788156",
       "title": "Slatedb, Etcd in Rust",
-      "summary": "Discussion with 46 upvotes and 9 comments on Hacker News.",
+      "summary": "Discussion with 93 upvotes and 19 comments on Hacker News.",
       "url": "https://github.com/slatedb/slatedb",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -455,7 +598,7 @@
       "publishedAt": "2026-12-06T21:47:15.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 46
+      "reactions": 93
     },
     {
       "id": "devto-5199518",
@@ -573,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
       "readTime": "3 min read",
       "reactions": 28
-    },
-    {
-      "id": "devto-5160772",
-      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-      "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
-      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-04T11:36:26Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0o53jeeqee788anhqy9.png",
-      "readTime": "3 min read",
-      "reactions": 136
     }
   ]
 }
