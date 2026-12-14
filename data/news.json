@@ -1,7 +1,163 @@
 {
-  "updatedAt": "2026-12-13T18:57:58.081Z",
+  "updatedAt": "2026-12-14T01:15:42.943Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50883369",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "summary": "Discussion with 19 upvotes and 1 comments on Hacker News.",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 19
+    },
+    {
+      "id": "hn-50883325",
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "summary": "Discussion with 9 upvotes and 1 comments on Hacker News.",
+      "url": "https://stass.github.io/webcadr/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T00:25:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
+      "id": "hn-50882876",
+      "title": "Why I Am Leaving Canonical",
+      "summary": "Discussion with 89 upvotes and 14 comments on Hacker News.",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T23:31:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 89
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products....",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50881180",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "summary": "Discussion with 98 upvotes and 41 comments on Hacker News.",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T21:00:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 98
+    },
+    {
+      "id": "hn-50881178",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T21:00:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 1
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The best apps to make new friends right now",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft....",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50880426",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "summary": "Discussion with 146 upvotes and 521 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T19:58:37.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 146
+    },
+    {
+      "id": "hn-50880229",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "summary": "Discussion with 347 upvotes and 154 comments on Hacker News.",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T19:39:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 347
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company....",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50879862",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "Discussion with 328 upvotes and 228 comments on Hacker News.",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 328
+    },
+    {
+      "id": "hn-50879762",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "summary": "Discussion with 167 upvotes and 120 comments on Hacker News.",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-13T18:56:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 167
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
@@ -42,19 +198,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50877748",
-      "title": "Rust Needs to Decentralize",
-      "summary": "Discussion with 25 upvotes and 6 comments on Hacker News.",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T15:46:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 25
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks....",
@@ -69,8 +212,8 @@
     },
     {
       "id": "hn-50876802",
-      "title": "First Steps on a New Server",
-      "summary": "Discussion with 214 upvotes and 116 comments on Hacker News.",
+      "title": "First steps on a new server",
+      "summary": "Discussion with 395 upvotes and 191 comments on Hacker News.",
       "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,85 +221,7 @@
       "publishedAt": "2026-12-13T14:28:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 214
-    },
-    {
-      "id": "hn-50876782",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "summary": "Discussion with 125 upvotes and 25 comments on Hacker News.",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T14:26:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 125
-    },
-    {
-      "id": "hn-50876644",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "summary": "Discussion with 191 upvotes and 98 comments on Hacker News.",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T14:14:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 191
-    },
-    {
-      "id": "hn-50876124",
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "summary": "Discussion with 50 upvotes and 74 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T13:22:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 50
-    },
-    {
-      "id": "hn-50875702",
-      "title": "Apple's password reset is offline with error 503",
-      "summary": "Discussion with 300 upvotes and 157 comments on Hacker News.",
-      "url": "https://iforgot.apple.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-13T12:37:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 300
-    },
-    {
-      "id": "hn-50875205",
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "summary": "Discussion with 177 upvotes and 71 comments on Hacker News.",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T11:30:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 177
-    },
-    {
-      "id": "hn-50874752",
-      "title": "Disappearing White Christmas",
-      "summary": "Discussion with 293 upvotes and 161 comments on Hacker News.",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T10:33:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 293
+      "reactions": 395
     },
     {
       "id": "devto-5252799",
@@ -169,20 +234,20 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 31
+      "reactions": 38
     },
     {
-      "id": "hn-50872798",
-      "title": "Ask HN: What are you optimistic about?",
-      "summary": "Discussion with 492 upvotes and 936 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50872798",
+      "id": "hn-50872748",
+      "title": "A guide through civil court for people who show up alone",
+      "summary": "Discussion with 87 upvotes and 17 comments on Hacker News.",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-13T04:16:47.000Z",
+      "publishedAt": "2026-12-13T04:08:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 492
+      "reactions": 87
     },
     {
       "id": "devto-5249689",
@@ -195,20 +260,7 @@
       "publishedAt": "2026-12-13T02:08:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
       "readTime": "13 min read",
-      "reactions": 28
-    },
-    {
-      "id": "hn-50870672",
-      "title": "The extended Riemann hypothesis",
-      "summary": "Discussion with 451 upvotes and 264 comments on Hacker News.",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T22:48:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 451
+      "reactions": 29
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -224,17 +276,17 @@
       "reactions": 100
     },
     {
-      "id": "hn-50870018",
-      "title": "I found re-used images in Alzheimer's papers",
-      "summary": "Discussion with 667 upvotes and 304 comments on Hacker News.",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "id": "hn-50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "Discussion with 400 upvotes and 136 comments on Hacker News.",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T21:44:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 667
+      "reactions": 400
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -263,45 +315,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve....",
-      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T18:06:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined...",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November....",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5242813",
       "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
       "summary": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions...",
@@ -313,6 +326,32 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgo6r8c75d7ui09zzg50b.png",
       "readTime": "7 min read",
       "reactions": 15
+    },
+    {
+      "id": "hn-50853917",
+      "title": "The first week of 23/5 overnight trading",
+      "summary": "Discussion with 41 upvotes and 32 comments on Hacker News.",
+      "url": "https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T14:56:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 41
+    },
+    {
+      "id": "hn-50851402",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "summary": "Discussion with 78 upvotes and 20 comments on Hacker News.",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T11:08:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 78
     },
     {
       "id": "devto-5236300",
@@ -328,19 +367,6 @@
       "reactions": 46
     },
     {
-      "id": "hn-50845823",
-      "title": "The history–and pleasures–of traveling and reading",
-      "summary": "Discussion with 23 upvotes and 5 comments on Hacker News.",
-      "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T22:45:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 23
-    },
-    {
       "id": "devto-5233223",
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
       "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
@@ -354,17 +380,17 @@
       "reactions": 59
     },
     {
-      "id": "hn-50839509",
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "summary": "Discussion with 36 upvotes and 7 comments on Hacker News.",
-      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "id": "hn-50839932",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "summary": "Discussion with 220 upvotes and 105 comments on Hacker News.",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-10T15:28:41.000Z",
+      "publishedAt": "2026-12-10T15:54:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 36
+      "reactions": 220
     },
     {
       "id": "devto-5206200",
@@ -390,7 +416,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 115
+      "reactions": 116
     },
     {
       "id": "devto-5207716",
@@ -403,7 +429,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 119
+      "reactions": 123
     },
     {
       "id": "devto-5178639",
@@ -443,32 +469,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fad939518-c78a-4df3-9cdb-022f5f355bf5%2Fpublic",
       "readTime": "9 min read",
       "reactions": 29
-    },
-    {
-      "id": "hn-50812187",
-      "title": "An FSK radio on a tiny open-source chip",
-      "summary": "Discussion with 14 upvotes and 0 comments on Hacker News.",
-      "url": "https://zerotoasiccourse.com/fsk-radio/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-08T18:20:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 14
-    },
-    {
-      "id": "hn-50809004",
-      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "summary": "Discussion with 77 upvotes and 24 comments on Hacker News.",
-      "url": "https://garo-lang.interjectedfuture.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T14:44:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 77
     },
     {
       "id": "devto-5214815",
