@@ -1,11 +1,245 @@
 {
-  "updatedAt": "2026-12-14T13:40:51.547Z",
+  "updatedAt": "2026-12-14T19:13:45.475Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50895017",
+      "title": "OpenAI Skydive",
+      "summary": "Discussion with 41 upvotes and 10 comments on Hacker News.",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T19:02:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 41
+    },
+    {
+      "id": "hn-50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "summary": "Discussion with 246 upvotes and 20 comments on Hacker News.",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T18:28:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 246
+    },
+    {
+      "id": "hn-50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "summary": "Discussion with 25 upvotes and 32 comments on Hacker News.",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T18:25:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 25
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "summary": "The partnership kicks off with fan videos about Avengers: Doomsday; select creators will also be invited to Disney’s Creator Ambassador Program....",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T18:17:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50894248",
+      "title": "No Home.",
+      "summary": "Discussion with 45 upvotes and 7 comments on Hacker News.",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T18:15:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 45
+    },
+    {
+      "id": "hn-50893962",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "summary": "Discussion with 48 upvotes and 11 comments on Hacker News.",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T18:00:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 48
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services....",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T17:49:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50893491",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "summary": "Discussion with 100 upvotes and 7 comments on Hacker News.",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-14T17:30:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "summary": "Discussion with 60 upvotes and 7 comments on Hacker News.",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 60
+    },
+    {
+      "id": "hn-50893169",
+      "title": "Gemini Agent",
+      "summary": "Discussion with 107 upvotes and 79 comments on Hacker News.",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 107
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way ...",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea....",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50892628",
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "summary": "Discussion with 51 upvotes and 32 comments on Hacker News.",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T16:45:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 51
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin....",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-14T16:42:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds...",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-14T16:38:52.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface....",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-14T16:21:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50891222",
+      "title": "Service Degradation on Microsoft 365",
+      "summary": "Discussion with 186 upvotes and 78 comments on Hacker News.",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T15:21:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 186
+    },
+    {
+      "id": "hn-50889233",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "summary": "Discussion with 386 upvotes and 231 comments on Hacker News.",
+      "url": "https://status.hashicorp.com",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T12:58:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 386
+    },
+    {
       "id": "hn-50889013",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "Discussion with 302 upvotes and 118 comments on Hacker News.",
+      "summary": "Discussion with 1423 upvotes and 647 comments on Hacker News.",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,59 +247,7 @@
       "publishedAt": "2026-12-14T12:40:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 302
-    },
-    {
-      "id": "hn-50888828",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "summary": "Discussion with 12 upvotes and 11 comments on Hacker News.",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-14T12:20:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 12
-    },
-    {
-      "id": "hn-50888820",
-      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-      "summary": "Discussion with 16 upvotes and 6 comments on Hacker News.",
-      "url": "https://clackety.hunvreus.workers.dev/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T12:19:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 16
-    },
-    {
-      "id": "hn-50888574",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "summary": "Discussion with 509 upvotes and 61 comments on Hacker News.",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T11:52:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 509
-    },
-    {
-      "id": "hn-50888384",
-      "title": "Advent of NT4",
-      "summary": "Discussion with 50 upvotes and 10 comments on Hacker News.",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T11:23:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 50
+      "reactions": 1423
     },
     {
       "id": "devto-5261657",
@@ -78,12 +260,12 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 41
+      "reactions": 80
     },
     {
       "id": "hn-50888073",
       "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "summary": "Discussion with 141 upvotes and 72 comments on Hacker News.",
+      "summary": "Discussion with 397 upvotes and 167 comments on Hacker News.",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,20 +273,20 @@
       "publishedAt": "2026-12-14T10:40:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 141
+      "reactions": 397
     },
     {
-      "id": "hn-50882876",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "summary": "Discussion with 529 upvotes and 136 comments on Hacker News.",
-      "url": "https://vurt.org/articles/leaving-canonical/",
+      "id": "hn-50886353",
+      "title": "WSJ: How AI is impacting Math 55 at Harvard",
+      "summary": "Discussion with 34 upvotes and 12 comments on Hacker News.",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T23:31:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-14T06:52:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 529
+      "reactions": 34
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -133,32 +315,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-50880426",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "summary": "Discussion with 329 upvotes and 1079 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T19:58:37.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 329
-    },
-    {
-      "id": "hn-50880229",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "summary": "Discussion with 616 upvotes and 295 comments on Hacker News.",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-13T19:39:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 616
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Claude users’ biggest request is AI safety",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company....",
@@ -167,58 +323,6 @@
       "sourceUrl": "https://techcrunch.com",
       "category": "ai",
       "publishedAt": "2026-12-13T19:33:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate....",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-13T18:46:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-13T17:05:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements....",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks....",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
@@ -234,7 +338,7 @@
       "publishedAt": "2026-12-13T14:02:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
       "readTime": "13 min read",
-      "reactions": 46
+      "reactions": 51
     },
     {
       "id": "devto-5252799",
@@ -247,7 +351,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 47
+      "reactions": 50
     },
     {
       "id": "devto-5249689",
@@ -263,45 +367,6 @@
       "reactions": 30
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir....",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T22:10:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China....",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out....",
-      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T20:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5242813",
       "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
       "summary": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions...",
@@ -313,32 +378,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgo6r8c75d7ui09zzg50b.png",
       "readTime": "7 min read",
       "reactions": 16
-    },
-    {
-      "id": "hn-50853562",
-      "title": "Loading the Dice in SQLite",
-      "summary": "Discussion with 44 upvotes and 4 comments on Hacker News.",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T14:27:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 44
-    },
-    {
-      "id": "hn-50852820",
-      "title": "Soddy's Hexlet",
-      "summary": "Discussion with 31 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-11T13:40:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 31
     },
     {
       "id": "devto-5236300",
@@ -354,6 +393,19 @@
       "reactions": 46
     },
     {
+      "id": "devto-5234514",
+      "title": "MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)",
+      "summary": "This is Part 2 of the MCP Best Practices series based on my \"AgntCon + MCP Japan talk on MCP tool...",
+      "url": "https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-10T22:25:58Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg6bjzyqf8wq6rks9p9cv.png",
+      "readTime": "7 min read",
+      "reactions": 14
+    },
+    {
       "id": "devto-5233223",
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
       "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
@@ -367,32 +419,6 @@
       "reactions": 60
     },
     {
-      "id": "hn-50843049",
-      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-      "summary": "Discussion with 73 upvotes and 24 comments on Hacker News.",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T19:32:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 73
-    },
-    {
-      "id": "hn-50839932",
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "summary": "Discussion with 399 upvotes and 176 comments on Hacker News.",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-10T15:54:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 399
-    },
-    {
       "id": "devto-5206200",
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
       "summary": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
@@ -403,7 +429,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 54
+      "reactions": 59
     },
     {
       "id": "devto-5230058",
@@ -429,7 +455,20 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 127
+      "reactions": 137
+    },
+    {
+      "id": "hn-50830528",
+      "title": "The Strange 18-Century Moral Panic over Reading Novels",
+      "summary": "Discussion with 25 upvotes and 12 comments on Hacker News.",
+      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-09T23:06:52.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 25
     },
     {
       "id": "devto-5178639",
@@ -455,7 +494,7 @@
       "publishedAt": "2026-12-09T09:06:38Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
       "readTime": "5 min read",
-      "reactions": 58
+      "reactions": 59
     },
     {
       "id": "devto-5218418",
@@ -497,19 +536,6 @@
       "reactions": 48
     },
     {
-      "id": "hn-50806872",
-      "title": "Strudel Flow: a flow-based musical sequencer",
-      "summary": "Discussion with 13 upvotes and 3 comments on Hacker News.",
-      "url": "https://xyflow.com/strudel-flow",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-08T11:23:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 13
-    },
-    {
       "id": "devto-5213376",
       "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
       "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
@@ -533,7 +559,7 @@
       "publishedAt": "2026-12-08T06:24:53Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
       "readTime": "3 min read",
-      "reactions": 189
+      "reactions": 191
     },
     {
       "id": "devto-5210564",
@@ -588,17 +614,43 @@
       "reactions": 47
     },
     {
-      "id": "hn-50788156",
-      "title": "Slatedb, Etcd in Rust",
-      "summary": "Discussion with 93 upvotes and 19 comments on Hacker News.",
-      "url": "https://github.com/slatedb/slatedb",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-06T21:47:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 93
+      "id": "devto-5203251",
+      "title": "Testing bug reports that never touched a SQLite database",
+      "summary": "I had a fresh AI instance read SQLite's own documentation and write seven bug reports without running any code, then checked each one against real SQLite: three held up, two were false alarms, and two turned out to be wording problems rather than bugs.",
+      "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-07T11:00:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk0yqvf5vx80koxlroon4.png",
+      "readTime": "8 min read",
+      "reactions": 19
+    },
+    {
+      "id": "devto-5203334",
+      "title": "Technical Certifications or Management Ones. Which Way Would You Bet?",
+      "summary": "With AI reshaping what developers actually do, is deep technical certification still the safer bet, or should we be preparing to manage AI agents instead?",
+      "url": "https://dev.to/josaphatstar/technical-certifications-or-management-ones-which-way-would-you-bet-1im0",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-07T07:31:37Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffg54psnctcemtvbv37ka.jpg",
+      "readTime": "1 min read",
+      "reactions": 9
+    },
+    {
+      "id": "devto-5201380",
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "summary": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-07T02:16:13Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
+      "readTime": "8 min read",
+      "reactions": 27
     },
     {
       "id": "devto-5199518",
@@ -664,58 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblc1y548lz4y57a2oh1y.jpg",
       "readTime": "4 min read",
       "reactions": 37
-    },
-    {
-      "id": "devto-5153374",
-      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it.",
-      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-04T17:57:43Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-e2b-long-context-1650ti%2Fdevto-cover.404916a0.jpg",
-      "readTime": "10 min read",
-      "reactions": 27
-    },
-    {
-      "id": "devto-5185286",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-04T17:14:11Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
-      "readTime": "2 min read",
-      "reactions": 92
-    },
-    {
-      "id": "devto-5176526",
-      "title": "Do I need a laptop with a lot of RAM in 2026?",
-      "summary": "Right now, I am on an 11th Gen Intel i5 Dell laptop with Intel Iris Xe graphics and 16GB of RAM. I...",
-      "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-04T15:17:26Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfk5id03cshvu148w458.jpg",
-      "readTime": "3 min read",
-      "reactions": 34
-    },
-    {
-      "id": "devto-5183219",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "summary": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-04T14:10:23Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
-      "readTime": "3 min read",
-      "reactions": 28
     }
   ]
 }
