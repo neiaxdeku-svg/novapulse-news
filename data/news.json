@@ -1,11 +1,76 @@
 {
-  "updatedAt": "2026-12-15T07:38:33.470Z",
+  "updatedAt": "2026-12-15T13:22:24.731Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues...",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T12:41:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store....",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T12:24:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power....",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50903585",
+      "title": "Principles of Loop Engineering",
+      "summary": "Discussion with 109 upvotes and 49 comments on Hacker News.",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 109
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway....",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
       "id": "hn-50899866",
       "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "summary": "Discussion with 79 upvotes and 33 comments on Hacker News.",
+      "summary": "Discussion with 150 upvotes and 67 comments on Hacker News.",
       "url": "https://taggart-tech.com/edge/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,20 +78,7 @@
       "publishedAt": "2026-12-15T01:44:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 79
-    },
-    {
-      "id": "hn-50899849",
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "summary": "Discussion with 65 upvotes and 29 comments on Hacker News.",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T01:41:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 65
+      "reactions": 150
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -57,7 +109,7 @@
     {
       "id": "hn-50899404",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "Discussion with 498 upvotes and 216 comments on Hacker News.",
+      "summary": "Discussion with 720 upvotes and 326 comments on Hacker News.",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,20 +117,7 @@
       "publishedAt": "2026-12-15T00:41:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 498
-    },
-    {
-      "id": "hn-50899093",
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "summary": "Discussion with 93 upvotes and 66 comments on Hacker News.",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T00:05:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 93
+      "reactions": 720
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +135,7 @@
     {
       "id": "hn-50897197",
       "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "summary": "Discussion with 202 upvotes and 52 comments on Hacker News.",
+      "summary": "Discussion with 262 upvotes and 62 comments on Hacker News.",
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,12 +143,12 @@
       "publishedAt": "2026-12-14T21:12:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 202
+      "reactions": 262
     },
     {
       "id": "hn-50896804",
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "summary": "Discussion with 293 upvotes and 81 comments on Hacker News.",
+      "summary": "Discussion with 374 upvotes and 118 comments on Hacker News.",
       "url": "https://github.com/ds-kimi/keytremor",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,7 +156,7 @@
       "publishedAt": "2026-12-14T20:43:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 293
+      "reactions": 374
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -161,7 +200,7 @@
     {
       "id": "hn-50895419",
       "title": "Technical Review at Oxide",
-      "summary": "Discussion with 341 upvotes and 100 comments on Hacker News.",
+      "summary": "Discussion with 419 upvotes and 132 comments on Hacker News.",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,51 +208,12 @@
       "publishedAt": "2026-12-14T19:25:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 341
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year....",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-14T19:20:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50895210",
-      "title": "I got hacked and now treat local security with more care",
-      "summary": "Discussion with 270 upvotes and 89 comments on Hacker News.",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-14T19:14:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 270
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military....",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-14T19:13:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 419
     },
     {
       "id": "hn-50895017",
       "title": "Skydive",
-      "summary": "Discussion with 1332 upvotes and 1150 comments on Hacker News.",
+      "summary": "Discussion with 1510 upvotes and 1272 comments on Hacker News.",
       "url": "https://openai.com/index/meet-skydive/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,25 +221,12 @@
       "publishedAt": "2026-12-14T19:02:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1332
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Disney+ will soon include TikTok videos from fans and creators",
-      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program....",
-      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T18:17:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 1510
     },
     {
       "id": "hn-50894248",
       "title": "No home",
-      "summary": "Discussion with 419 upvotes and 143 comments on Hacker News.",
+      "summary": "Discussion with 478 upvotes and 186 comments on Hacker News.",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,25 +234,12 @@
       "publishedAt": "2026-12-14T18:15:13.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 419
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services....",
-      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T17:49:03.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 478
     },
     {
       "id": "hn-50893169",
       "title": "Gemini Agent",
-      "summary": "Discussion with 504 upvotes and 249 comments on Hacker News.",
+      "summary": "Discussion with 572 upvotes and 274 comments on Hacker News.",
       "url": "https://gemini.google/overview/agent/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,12 +247,12 @@
       "publishedAt": "2026-12-14T17:12:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 504
+      "reactions": 572
     },
     {
       "id": "hn-50889233",
       "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "summary": "Discussion with 612 upvotes and 382 comments on Hacker News.",
+      "summary": "Discussion with 664 upvotes and 411 comments on Hacker News.",
       "url": "https://status.hashicorp.com",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,7 +260,7 @@
       "publishedAt": "2026-12-14T12:58:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 612
+      "reactions": 664
     },
     {
       "id": "devto-5262767",
@@ -304,7 +278,7 @@
     {
       "id": "hn-50889013",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "Discussion with 2087 upvotes and 883 comments on Hacker News.",
+      "summary": "Discussion with 2240 upvotes and 942 comments on Hacker News.",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,7 +286,7 @@
       "publishedAt": "2026-12-14T12:40:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 2087
+      "reactions": 2240
     },
     {
       "id": "devto-5261657",
@@ -325,7 +299,20 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 88
+      "reactions": 92
+    },
+    {
+      "id": "hn-50888309",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "summary": "Discussion with 24 upvotes and 5 comments on Hacker News.",
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-14T11:12:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
     },
     {
       "id": "devto-5254987",
@@ -351,20 +338,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 57
-    },
-    {
-      "id": "hn-50872804",
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "summary": "Discussion with 41 upvotes and 12 comments on Hacker News.",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-13T04:18:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 41
+      "reactions": 65
     },
     {
       "id": "devto-5249689",
@@ -378,6 +352,32 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
       "readTime": "13 min read",
       "reactions": 32
+    },
+    {
+      "id": "hn-50870037",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "summary": "Discussion with 24 upvotes and 4 comments on Hacker News.",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-12T21:46:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50865952",
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "summary": "Discussion with 73 upvotes and 22 comments on Hacker News.",
+      "url": "https://google.github.io/mecari/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-12T14:41:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 73
     },
     {
       "id": "devto-5242813",
@@ -395,7 +395,7 @@
     {
       "id": "hn-50854178",
       "title": "How to get P-384 certificates from Let's Encrypt",
-      "summary": "Discussion with 110 upvotes and 35 comments on Hacker News.",
+      "summary": "Discussion with 186 upvotes and 73 comments on Hacker News.",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -403,7 +403,7 @@
       "publishedAt": "2026-12-11T15:14:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 110
+      "reactions": 186
     },
     {
       "id": "devto-5236300",
@@ -416,7 +416,7 @@
       "publishedAt": "2026-12-11T08:58:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg",
       "readTime": "4 min read",
-      "reactions": 49
+      "reactions": 52
     },
     {
       "id": "devto-5234514",
@@ -468,7 +468,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 117
+      "reactions": 118
     },
     {
       "id": "devto-5207716",
@@ -666,6 +666,19 @@
       "reactions": 9
     },
     {
+      "id": "devto-5201380",
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "summary": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-07T02:16:13Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcodcgt1p2m2wj380kep.png",
+      "readTime": "8 min read",
+      "reactions": 27
+    },
+    {
       "id": "devto-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg",
       "readTime": "4 min read",
       "reactions": 25
-    },
-    {
-      "id": "devto-5190773",
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-05T12:22:36Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
-      "readTime": "5 min read",
-      "reactions": 145
     }
   ]
 }
