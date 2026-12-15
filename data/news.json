@@ -1,7 +1,33 @@
 {
-  "updatedAt": "2026-12-15T01:16:23.805Z",
+  "updatedAt": "2026-12-15T07:38:33.470Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50899866",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "summary": "Discussion with 79 upvotes and 33 comments on Hacker News.",
+      "url": "https://taggart-tech.com/edge/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T01:44:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 79
+    },
+    {
+      "id": "hn-50899849",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "summary": "Discussion with 65 upvotes and 29 comments on Hacker News.",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T01:41:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 65
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
@@ -17,7 +43,7 @@
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue....",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "source": "TechCrunch",
@@ -31,7 +57,7 @@
     {
       "id": "hn-50899404",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "Discussion with 11 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 498 upvotes and 216 comments on Hacker News.",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +65,12 @@
       "publishedAt": "2026-12-15T00:41:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 11
+      "reactions": 498
     },
     {
       "id": "hn-50899093",
       "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "summary": "Discussion with 22 upvotes and 13 comments on Hacker News.",
+      "summary": "Discussion with 93 upvotes and 66 comments on Hacker News.",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,7 +78,7 @@
       "publishedAt": "2026-12-15T00:05:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 22
+      "reactions": 93
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -70,7 +96,7 @@
     {
       "id": "hn-50897197",
       "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "summary": "Discussion with 115 upvotes and 21 comments on Hacker News.",
+      "summary": "Discussion with 202 upvotes and 52 comments on Hacker News.",
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,12 +104,12 @@
       "publishedAt": "2026-12-14T21:12:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 115
+      "reactions": 202
     },
     {
       "id": "hn-50896804",
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "summary": "Discussion with 168 upvotes and 57 comments on Hacker News.",
+      "summary": "Discussion with 293 upvotes and 81 comments on Hacker News.",
       "url": "https://github.com/ds-kimi/keytremor",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,7 +117,7 @@
       "publishedAt": "2026-12-14T20:43:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 168
+      "reactions": 293
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -135,7 +161,7 @@
     {
       "id": "hn-50895419",
       "title": "Technical Review at Oxide",
-      "summary": "Discussion with 162 upvotes and 45 comments on Hacker News.",
+      "summary": "Discussion with 341 upvotes and 100 comments on Hacker News.",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,7 +169,7 @@
       "publishedAt": "2026-12-14T19:25:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 162
+      "reactions": 341
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -161,7 +187,7 @@
     {
       "id": "hn-50895210",
       "title": "I got hacked and now treat local security with more care",
-      "summary": "Discussion with 162 upvotes and 58 comments on Hacker News.",
+      "summary": "Discussion with 270 upvotes and 89 comments on Hacker News.",
       "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,7 +195,7 @@
       "publishedAt": "2026-12-14T19:14:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 162
+      "reactions": 270
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +213,7 @@
     {
       "id": "hn-50895017",
       "title": "Skydive",
-      "summary": "Discussion with 1018 upvotes and 958 comments on Hacker News.",
+      "summary": "Discussion with 1332 upvotes and 1150 comments on Hacker News.",
       "url": "https://openai.com/index/meet-skydive/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,20 +221,7 @@
       "publishedAt": "2026-12-14T19:02:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1018
-    },
-    {
-      "id": "hn-50894458",
-      "title": "Permission received from Arm to keep running this site",
-      "summary": "Discussion with 675 upvotes and 80 comments on Hacker News.",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T18:28:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 675
+      "reactions": 1332
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -226,7 +239,7 @@
     {
       "id": "hn-50894248",
       "title": "No home",
-      "summary": "Discussion with 308 upvotes and 119 comments on Hacker News.",
+      "summary": "Discussion with 419 upvotes and 143 comments on Hacker News.",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,20 +247,7 @@
       "publishedAt": "2026-12-14T18:15:13.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 308
-    },
-    {
-      "id": "hn-50893962",
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "summary": "Discussion with 260 upvotes and 105 comments on Hacker News.",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-14T18:00:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 260
+      "reactions": 419
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -263,22 +263,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50893491",
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "summary": "Discussion with 208 upvotes and 21 comments on Hacker News.",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-14T17:30:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 208
-    },
-    {
       "id": "hn-50893169",
       "title": "Gemini Agent",
-      "summary": "Discussion with 400 upvotes and 205 comments on Hacker News.",
+      "summary": "Discussion with 504 upvotes and 249 comments on Hacker News.",
       "url": "https://gemini.google/overview/agent/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,25 +273,12 @@
       "publishedAt": "2026-12-14T17:12:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 400
-    },
-    {
-      "id": "hn-50891904",
-      "title": "LLM Memory Calculator",
-      "summary": "Discussion with 33 upvotes and 6 comments on Hacker News.",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-14T16:01:18.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 33
+      "reactions": 504
     },
     {
       "id": "hn-50889233",
       "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "summary": "Discussion with 548 upvotes and 333 comments on Hacker News.",
+      "summary": "Discussion with 612 upvotes and 382 comments on Hacker News.",
       "url": "https://status.hashicorp.com",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,12 +286,25 @@
       "publishedAt": "2026-12-14T12:58:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 548
+      "reactions": 612
+    },
+    {
+      "id": "devto-5262767",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "summary": "I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a...",
+      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-14T12:55:19Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflxxmuen0l3lj0w32ntp.png",
+      "readTime": "6 min read",
+      "reactions": 16
     },
     {
       "id": "hn-50889013",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "Discussion with 1867 upvotes and 804 comments on Hacker News.",
+      "summary": "Discussion with 2087 upvotes and 883 comments on Hacker News.",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +312,7 @@
       "publishedAt": "2026-12-14T12:40:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1867
+      "reactions": 2087
     },
     {
       "id": "devto-5261657",
@@ -338,7 +325,7 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 84
+      "reactions": 88
     },
     {
       "id": "devto-5254987",
@@ -351,7 +338,7 @@
       "publishedAt": "2026-12-13T14:02:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
       "readTime": "13 min read",
-      "reactions": 53
+      "reactions": 55
     },
     {
       "id": "devto-5252799",
@@ -364,7 +351,20 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 52
+      "reactions": 57
+    },
+    {
+      "id": "hn-50872804",
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "summary": "Discussion with 41 upvotes and 12 comments on Hacker News.",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-13T04:18:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 41
     },
     {
       "id": "devto-5249689",
@@ -377,7 +377,7 @@
       "publishedAt": "2026-12-13T02:08:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
       "readTime": "13 min read",
-      "reactions": 30
+      "reactions": 32
     },
     {
       "id": "devto-5242813",
@@ -393,6 +393,19 @@
       "reactions": 16
     },
     {
+      "id": "hn-50854178",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "summary": "Discussion with 110 upvotes and 35 comments on Hacker News.",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-11T15:14:40.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 110
+    },
+    {
       "id": "devto-5236300",
       "title": "Losing a Hackathon Is Cheap: Study the Winners",
       "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
@@ -403,7 +416,7 @@
       "publishedAt": "2026-12-11T08:58:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg",
       "readTime": "4 min read",
-      "reactions": 47
+      "reactions": 49
     },
     {
       "id": "devto-5234514",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-12-10T19:42:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
-      "reactions": 60
+      "reactions": 61
     },
     {
       "id": "devto-5206200",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-12-10T08:02:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png",
       "readTime": "8 min read",
-      "reactions": 144
+      "reactions": 149
     },
     {
       "id": "devto-5178639",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-12-08T12:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
       "readTime": "4 min read",
-      "reactions": 48
+      "reactions": 49
     },
     {
       "id": "devto-5213376",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png",
       "readTime": "5 min read",
       "reactions": 145
-    },
-    {
-      "id": "devto-5187337",
-      "title": "AI and post-quantum cryptography: don't panic, but take inventory",
-      "summary": "Introduction   Early December 2026, an announcement was enough to raise an eyebrow: an AI...",
-      "url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-05T01:54:09Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblc1y548lz4y57a2oh1y.jpg",
-      "readTime": "4 min read",
-      "reactions": 37
     }
   ]
 }
