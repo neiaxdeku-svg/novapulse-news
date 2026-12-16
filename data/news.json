@@ -1,7 +1,202 @@
 {
-  "updatedAt": "2026-12-15T19:08:51.824Z",
+  "updatedAt": "2026-12-16T00:56:27.245Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50913048",
+      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+      "summary": "Discussion with 29 upvotes and 2 comments on Hacker News.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million....",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-16T00:30:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow....",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T00:28:40.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50912948",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "summary": "Discussion with 34 upvotes and 9 comments on Hacker News.",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 34
+    },
+    {
+      "id": "hn-50912733",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "summary": "Discussion with 12 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T00:03:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 12
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact....",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates....",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50911482",
+      "title": "Gemini Decision 2",
+      "summary": "Discussion with 133 upvotes and 53 comments on Hacker News.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 133
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model....",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50910904",
+      "title": "Statement on Blacklight Findings",
+      "summary": "Discussion with 56 upvotes and 10 comments on Hacker News.",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T21:21:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 56
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session....",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50910525",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "summary": "Discussion with 314 upvotes and 96 comments on Hacker News.",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 314
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator....",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T20:28:45.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done....",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-15T19:48:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50909348",
+      "title": "OpenPilot 1.0",
+      "summary": "Discussion with 555 upvotes and 207 comments on Hacker News.",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 555
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
@@ -29,9 +224,22 @@
       "reactions": 100
     },
     {
+      "id": "hn-50908326",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "summary": "Discussion with 217 upvotes and 206 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T18:02:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 217
+    },
+    {
       "id": "hn-50907779",
       "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "summary": "Discussion with 64 upvotes and 17 comments on Hacker News.",
+      "summary": "Discussion with 141 upvotes and 40 comments on Hacker News.",
       "url": "https://github.com/rfgplk/fibmalloc",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,64 +247,12 @@
       "publishedAt": "2026-12-15T17:26:23.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 64
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Tesla gets green light to sell its assisted driving software across the EU",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package....",
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T17:25:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50907564",
-      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-      "summary": "Discussion with 17 upvotes and 11 comments on Hacker News.",
-      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T17:11:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 17
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra....",
-      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T16:50:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50906969",
-      "title": "Sprites 2",
-      "summary": "Discussion with 49 upvotes and 21 comments on Hacker News.",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T16:32:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
+      "reactions": 141
     },
     {
       "id": "hn-50906767",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "Discussion with 79 upvotes and 23 comments on Hacker News.",
+      "summary": "Discussion with 160 upvotes and 100 comments on Hacker News.",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,25 +260,12 @@
       "publishedAt": "2026-12-15T16:19:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 79
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers....",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-15T16:07:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 160
     },
     {
       "id": "hn-50906571",
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "summary": "Discussion with 898 upvotes and 430 comments on Hacker News.",
+      "summary": "Discussion with 1742 upvotes and 885 comments on Hacker News.",
       "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,90 +273,25 @@
       "publishedAt": "2026-12-15T16:03:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 898
+      "reactions": 1742
     },
     {
-      "id": "hn-50906148",
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "summary": "Discussion with 94 upvotes and 12 comments on Hacker News.",
-      "url": "https://github.com/tenderlove/zruby",
+      "id": "hn-50905886",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "summary": "Discussion with 86 upvotes and 43 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50905886",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "publishedAt": "2026-12-15T15:10:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 94
-    },
-    {
-      "id": "hn-50906074",
-      "title": "Ask HN: How do I stop getting dumber",
-      "summary": "Discussion with 303 upvotes and 250 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T15:26:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 303
-    },
-    {
-      "id": "hn-50905922",
-      "title": "Perplexity: The Browser in the Agent API",
-      "summary": "Discussion with 66 upvotes and 35 comments on Hacker News.",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T15:13:59.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 66
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws....",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes....",
-      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T15:02:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50905672",
-      "title": "This Weight Does Not Spark Joy",
-      "summary": "Discussion with 71 upvotes and 7 comments on Hacker News.",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T14:54:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 71
+      "reactions": 86
     },
     {
       "id": "hn-50905666",
       "title": "Go Contributions in the LLM Era",
-      "summary": "Discussion with 137 upvotes and 22 comments on Hacker News.",
+      "summary": "Discussion with 317 upvotes and 103 comments on Hacker News.",
       "url": "https://go.dev/blog/llm-era",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,33 +299,20 @@
       "publishedAt": "2026-12-15T14:53:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 137
+      "reactions": 317
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "MetLife confirms data breach after November cyberattack",
-      "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked....",
-      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-15T14:28:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate....",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "devto-5272684",
+      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
+      "summary": "It was another \"today I relearned\" moment when I rediscovered what I should have known already, and...",
+      "url": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "publishedAt": "2026-12-15T14:00:48Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fohxs9590gmfdiq805t1h.png",
       "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 24
     },
     {
       "id": "devto-5182455",
@@ -260,25 +325,12 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 18
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues....",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T12:41:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 23
     },
     {
       "id": "hn-50903585",
       "title": "Principles of Loop Engineering",
-      "summary": "Discussion with 432 upvotes and 283 comments on Hacker News.",
+      "summary": "Discussion with 516 upvotes and 333 comments on Hacker News.",
       "url": "https://jonathannen.com/principles-of-loop-engineering/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,20 +338,7 @@
       "publishedAt": "2026-12-15T11:35:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 432
-    },
-    {
-      "id": "hn-50899404",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "Discussion with 875 upvotes and 407 comments on Hacker News.",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T00:41:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 875
+      "reactions": 516
     },
     {
       "id": "devto-5262767",
@@ -325,7 +364,7 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 94
+      "reactions": 95
     },
     {
       "id": "devto-5254987",
@@ -367,43 +406,17 @@
       "reactions": 32
     },
     {
-      "id": "hn-50872035",
-      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-      "summary": "Discussion with 89 upvotes and 67 comments on Hacker News.",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "id": "hn-50870960",
+      "title": "Historic England's Vanishing Archive",
+      "summary": "Discussion with 38 upvotes and 6 comments on Hacker News.",
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-13T01:53:21.000Z",
+      "publishedAt": "2026-12-12T23:22:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 89
-    },
-    {
-      "id": "hn-50870561",
-      "title": "SoundSource 6.3 and New macOS Permissions",
-      "summary": "Discussion with 23 upvotes and 13 comments on Hacker News.",
-      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T22:37:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 23
-    },
-    {
-      "id": "hn-50867706",
-      "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
-      "summary": "Discussion with 32 upvotes and 4 comments on Hacker News.",
-      "url": "https://threedollarqrcode.com/qr-print-lab/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-12T17:53:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 32
+      "reactions": 38
     },
     {
       "id": "devto-5242813",
@@ -417,19 +430,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgo6r8c75d7ui09zzg50b.png",
       "readTime": "7 min read",
       "reactions": 16
-    },
-    {
-      "id": "devto-5240765",
-      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
-      "summary": "👋 Hey Necoz!  This is my first post here, and I’m really happy to join you 💚   LLMs can generate...",
-      "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-11T16:20:24Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.pkazantsev.com%2Fwriting%2Fai-research-engine-architecture%2Farchitecture-cover.png",
-      "readTime": "5 min read",
-      "reactions": 44
     },
     {
       "id": "devto-5236300",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 118
+      "reactions": 119
     },
     {
       "id": "devto-5207716",
@@ -559,7 +559,7 @@
       "publishedAt": "2026-12-08T23:42:46Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhdndcegif1pe64vbtg31.jpg",
       "readTime": "9 min read",
-      "reactions": 78
+      "reactions": 93
     },
     {
       "id": "devto-5214815",
@@ -637,7 +637,7 @@
       "publishedAt": "2026-12-07T20:52:40Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhlpawwbotmb5qhjdqyuu.png",
       "readTime": "8 min read",
-      "reactions": 88
+      "reactions": 98
     },
     {
       "id": "devto-5096683",
