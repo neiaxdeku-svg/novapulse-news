@@ -1,11 +1,89 @@
 {
-  "updatedAt": "2026-12-16T00:56:27.245Z",
+  "updatedAt": "2026-12-16T06:42:07.076Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50915069",
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "summary": "Discussion with 69 upvotes and 33 comments on Hacker News.",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 69
+    },
+    {
+      "id": "hn-50914988",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "summary": "Discussion with 21 upvotes and 6 comments on Hacker News.",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T04:43:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-50914594",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "summary": "Discussion with 34 upvotes and 11 comments on Hacker News.",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T03:48:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 34
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch...",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "summary": "Discussion with 119 upvotes and 74 comments on Hacker News.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 119
+    },
+    {
+      "id": "hn-50913660",
+      "title": "Way faster lossless compression with LLMs",
+      "summary": "Discussion with 97 upvotes and 34 comments on Hacker News.",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 97
+    },
+    {
       "id": "hn-50913048",
-      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
-      "summary": "Discussion with 29 upvotes and 2 comments on Hacker News.",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary": "Discussion with 640 upvotes and 240 comments on Hacker News.",
       "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,7 +91,7 @@
       "publishedAt": "2026-12-16T00:36:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 640
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -44,7 +122,7 @@
     {
       "id": "hn-50912948",
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "summary": "Discussion with 34 upvotes and 9 comments on Hacker News.",
+      "summary": "Discussion with 489 upvotes and 99 comments on Hacker News.",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +130,12 @@
       "publishedAt": "2026-12-16T00:26:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 34
+      "reactions": 489
     },
     {
       "id": "hn-50912733",
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "summary": "Discussion with 12 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 90 upvotes and 69 comments on Hacker News.",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,7 +143,7 @@
       "publishedAt": "2026-12-16T00:03:43.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 12
+      "reactions": 90
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -82,8 +160,8 @@
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates....",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates....",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -96,7 +174,7 @@
     {
       "id": "hn-50911482",
       "title": "Gemini Decision 2",
-      "summary": "Discussion with 133 upvotes and 53 comments on Hacker News.",
+      "summary": "Discussion with 340 upvotes and 97 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,7 +182,7 @@
       "publishedAt": "2026-12-15T22:07:20.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 133
+      "reactions": 340
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,22 +198,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50910904",
-      "title": "Statement on Blacklight Findings",
-      "summary": "Discussion with 56 upvotes and 10 comments on Hacker News.",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T21:21:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 56
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session....",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session....",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -147,16 +212,16 @@
     },
     {
       "id": "hn-50910525",
-      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-      "summary": "Discussion with 314 upvotes and 96 comments on Hacker News.",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "summary": "Discussion with 363 upvotes and 103 comments on Hacker News.",
       "url": "https://www.health100.com/phr_privacy_policy",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
+      "category": "cybersecurity",
       "publishedAt": "2026-12-15T20:48:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 314
+      "reactions": 363
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +252,7 @@
     {
       "id": "hn-50909348",
       "title": "OpenPilot 1.0",
-      "summary": "Discussion with 555 upvotes and 207 comments on Hacker News.",
+      "summary": "Discussion with 751 upvotes and 286 comments on Hacker News.",
       "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,7 +260,7 @@
       "publishedAt": "2026-12-15T19:14:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 555
+      "reactions": 751
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -211,61 +276,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "summary": "The fund will value Stripe at $159 billion....",
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:44:04.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50908326",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "summary": "Discussion with 217 upvotes and 206 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T18:02:09.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 217
-    },
-    {
-      "id": "hn-50907779",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "summary": "Discussion with 141 upvotes and 40 comments on Hacker News.",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T17:26:23.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 141
-    },
-    {
-      "id": "hn-50906767",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "Discussion with 160 upvotes and 100 comments on Hacker News.",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-15T16:19:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 160
-    },
-    {
       "id": "hn-50906571",
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "summary": "Discussion with 1742 upvotes and 885 comments on Hacker News.",
+      "summary": "Discussion with 2023 upvotes and 1043 comments on Hacker News.",
       "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,25 +286,12 @@
       "publishedAt": "2026-12-15T16:03:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1742
-    },
-    {
-      "id": "hn-50905886",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "summary": "Discussion with 86 upvotes and 43 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T15:10:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 86
+      "reactions": 2023
     },
     {
       "id": "hn-50905666",
       "title": "Go Contributions in the LLM Era",
-      "summary": "Discussion with 317 upvotes and 103 comments on Hacker News.",
+      "summary": "Discussion with 391 upvotes and 135 comments on Hacker News.",
       "url": "https://go.dev/blog/llm-era",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,7 +299,7 @@
       "publishedAt": "2026-12-15T14:53:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 317
+      "reactions": 391
     },
     {
       "id": "devto-5272684",
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-15T14:00:48Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fohxs9590gmfdiq805t1h.png",
       "readTime": "5 min read",
-      "reactions": 24
+      "reactions": 31
     },
     {
       "id": "devto-5182455",
@@ -325,20 +325,20 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 23
+      "reactions": 27
     },
     {
-      "id": "hn-50903585",
-      "title": "Principles of Loop Engineering",
-      "summary": "Discussion with 516 upvotes and 333 comments on Hacker News.",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "id": "hn-50900295",
+      "title": "The 'magical' Shell history: Atuin",
+      "summary": "Discussion with 26 upvotes and 5 comments on Hacker News.",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "publishedAt": "2026-12-15T02:48:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 516
+      "reactions": 26
     },
     {
       "id": "devto-5262767",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 95
+      "reactions": 97
     },
     {
       "id": "devto-5254987",
@@ -390,7 +390,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 67
+      "reactions": 68
     },
     {
       "id": "devto-5249689",
@@ -406,17 +406,17 @@
       "reactions": 32
     },
     {
-      "id": "hn-50870960",
-      "title": "Historic England's Vanishing Archive",
-      "summary": "Discussion with 38 upvotes and 6 comments on Hacker News.",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "id": "hn-50869955",
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "summary": "Discussion with 19 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-12T23:22:19.000Z",
+      "publishedAt": "2026-12-12T21:38:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 38
+      "reactions": 19
     },
     {
       "id": "devto-5242813",
