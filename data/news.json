@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-17T00:39:59.689Z",
+  "updatedAt": "2026-12-17T06:42:37.254Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "devto-5288180",
+      "title": "The Third Cup: Less Is More",
+      "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-17T06:00:57Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jr6nhr4ttq4ksllbx0t.png",
+      "readTime": "11 min read",
+      "reactions": 33
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors....",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50930674",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "Discussion with 163 upvotes and 119 comments on Hacker News.",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T04:20:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 163
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro....",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-17T01:25:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50928992",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "summary": "Discussion with 124 upvotes and 20 comments on Hacker News.",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 124
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps....",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -16,9 +94,22 @@
       "reactions": 100
     },
     {
+      "id": "hn-50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "summary": "Discussion with 293 upvotes and 106 comments on Hacker News.",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T00:04:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 293
+    },
+    {
       "id": "hn-50927980",
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-      "summary": "Discussion with 37 upvotes and 8 comments on Hacker News.",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "summary": "Discussion with 1108 upvotes and 441 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50927980",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,25 +117,12 @@
       "publishedAt": "2026-12-16T23:44:46.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 37
-    },
-    {
-      "id": "hn-50927814",
-      "title": "I don't want your goddamn Claude output",
-      "summary": "Discussion with 432 upvotes and 163 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-16T23:28:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 432
+      "reactions": 1108
     },
     {
       "id": "hn-50927560",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "Discussion with 52 upvotes and 8 comments on Hacker News.",
+      "summary": "Discussion with 239 upvotes and 51 comments on Hacker News.",
       "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,11 +130,11 @@
       "publishedAt": "2026-12-16T23:02:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 52
+      "reactions": 239
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target....",
       "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "source": "TechCrunch",
@@ -66,6 +144,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "devto-5234584",
+      "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+      "summary": "A pixel-art dungeon, an autonomous AI agent, and a 30,000-token budget. How Sentry helped me uncover a hidden memory problem, reduce token usage by 31.6%, and discover an unexpected prompt-caching tradeoff.",
+      "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-16T22:33:43Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjye3b8ilwql3ht94ss0t.jpg",
+      "readTime": "12 min read",
+      "reactions": 16
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -79,6 +170,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "summary": "Discussion with 298 upvotes and 41 comments on Hacker News.",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 298
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +213,7 @@
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for la...",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for l...",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -133,61 +237,9 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement....",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-16T20:40:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word....",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-16T20:38:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50925648",
-      "title": "Muse Ember 1.1",
-      "summary": "Discussion with 110 upvotes and 41 comments on Hacker News.",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-16T20:31:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 110
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again....",
-      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-16T20:22:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "hn-50925298",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Discussion with 214 upvotes and 88 comments on Hacker News.",
+      "summary": "Discussion with 283 upvotes and 111 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,12 +247,12 @@
       "publishedAt": "2026-12-16T20:07:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 214
+      "reactions": 283
     },
     {
       "id": "hn-50925154",
-      "title": "Own Your Phone Initiative",
-      "summary": "Discussion with 625 upvotes and 207 comments on Hacker News.",
+      "title": "Own Your Phone",
+      "summary": "Discussion with 970 upvotes and 273 comments on Hacker News.",
       "url": "https://www.ownyourphone.org/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,12 +260,12 @@
       "publishedAt": "2026-12-16T19:58:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 625
+      "reactions": 970
     },
     {
       "id": "hn-50925121",
       "title": "Upcoming Critical PHP Security Release",
-      "summary": "Discussion with 69 upvotes and 32 comments on Hacker News.",
+      "summary": "Discussion with 208 upvotes and 126 comments on Hacker News.",
       "url": "https://www.php.net/archive/2026.php",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,25 +273,12 @@
       "publishedAt": "2026-12-16T19:56:01.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 69
-    },
-    {
-      "id": "hn-50925118",
-      "title": "Xorg-Server 26.1.0",
-      "summary": "Discussion with 133 upvotes and 47 comments on Hacker News.",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-16T19:55:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 133
+      "reactions": 208
     },
     {
       "id": "hn-50924548",
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "summary": "Discussion with 305 upvotes and 88 comments on Hacker News.",
+      "summary": "Discussion with 406 upvotes and 117 comments on Hacker News.",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,25 +286,12 @@
       "publishedAt": "2026-12-16T19:19:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 305
-    },
-    {
-      "id": "hn-50924467",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "summary": "Discussion with 125 upvotes and 78 comments on Hacker News.",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-16T19:15:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 125
+      "reactions": 406
     },
     {
       "id": "hn-50924202",
       "title": "The end of Anna's Archive",
-      "summary": "Discussion with 2171 upvotes and 501 comments on Hacker News.",
+      "summary": "Discussion with 2824 upvotes and 687 comments on Hacker News.",
       "url": "https://annas-archive.gl/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,12 +299,12 @@
       "publishedAt": "2026-12-16T18:58:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 2171
+      "reactions": 2824
     },
     {
       "id": "hn-50923985",
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "summary": "Discussion with 241 upvotes and 71 comments on Hacker News.",
+      "summary": "Discussion with 326 upvotes and 85 comments on Hacker News.",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,12 +312,12 @@
       "publishedAt": "2026-12-16T18:45:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 241
+      "reactions": 326
     },
     {
       "id": "hn-50921804",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Discussion with 358 upvotes and 159 comments on Hacker News.",
+      "summary": "Discussion with 450 upvotes and 196 comments on Hacker News.",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,25 +325,12 @@
       "publishedAt": "2026-12-16T16:23:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 358
-    },
-    {
-      "id": "hn-50920909",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary": "Discussion with 424 upvotes and 108 comments on Hacker News.",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-16T15:19:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 424
+      "reactions": 450
     },
     {
       "id": "hn-50920167",
       "title": "Micron and Apple expand partnership with American-made memory",
-      "summary": "Discussion with 416 upvotes and 188 comments on Hacker News.",
+      "summary": "Discussion with 461 upvotes and 215 comments on Hacker News.",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +338,7 @@
       "publishedAt": "2026-12-16T14:29:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 416
+      "reactions": 461
     },
     {
       "id": "devto-5276404",
@@ -338,7 +351,7 @@
       "publishedAt": "2026-12-16T08:37:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
-      "reactions": 92
+      "reactions": 97
     },
     {
       "id": "devto-5280028",
@@ -351,7 +364,7 @@
       "publishedAt": "2026-12-16T06:52:14Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F79ch97ccupw7jb4gax53.png",
       "readTime": "78 min read",
-      "reactions": 15
+      "reactions": 16
     },
     {
       "id": "devto-5274406",
@@ -364,7 +377,7 @@
       "publishedAt": "2026-12-15T16:50:31Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png",
       "readTime": "9 min read",
-      "reactions": 25
+      "reactions": 26
     },
     {
       "id": "devto-5272684",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 41
+      "reactions": 48
     },
     {
       "id": "devto-5229743",
@@ -404,6 +417,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ah94m5asjz9bvhkyf0n.gif",
       "readTime": "8 min read",
       "reactions": 68
+    },
+    {
+      "id": "hn-50900902",
+      "title": "FreeBSD 15.2 Release",
+      "summary": "Discussion with 27 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-15T04:20:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 27
     },
     {
       "id": "devto-5262767",
@@ -429,7 +455,7 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 99
+      "reactions": 101
     },
     {
       "id": "devto-5254987",
@@ -455,7 +481,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 70
+      "reactions": 74
     },
     {
       "id": "devto-5249689",
@@ -468,7 +494,7 @@
       "publishedAt": "2026-12-13T02:08:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
       "readTime": "13 min read",
-      "reactions": 32
+      "reactions": 33
     },
     {
       "id": "devto-5242813",
@@ -520,7 +546,7 @@
       "publishedAt": "2026-12-10T12:21:02Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
       "readTime": "4 min read",
-      "reactions": 63
+      "reactions": 65
     },
     {
       "id": "devto-5230058",
@@ -533,7 +559,7 @@
       "publishedAt": "2026-12-10T09:36:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F35jc5iz0ivsghnnp5roh.png",
       "readTime": "5 min read",
-      "reactions": 119
+      "reactions": 120
     },
     {
       "id": "devto-5207716",
@@ -690,32 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
       "readTime": "4 min read",
       "reactions": 35
-    },
-    {
-      "id": "devto-5206085",
-      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
-      "summary": "So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read...",
-      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T13:05:47Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4y06l0y87xb2o2v9uq.jpg",
-      "readTime": "4 min read",
-      "reactions": 47
-    },
-    {
-      "id": "devto-5203334",
-      "title": "Technical Certifications or Management Ones. Which Way Would You Bet?",
-      "summary": "With AI reshaping what developers actually do, is deep technical certification still the safer bet, or should we be preparing to manage AI agents instead?",
-      "url": "https://dev.to/josaphatstar/technical-certifications-or-management-ones-which-way-would-you-bet-1im0",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-07T07:31:37Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffg54psnctcemtvbv37ka.jpg",
-      "readTime": "1 min read",
-      "reactions": 9
     }
   ]
 }
