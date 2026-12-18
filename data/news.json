@@ -1,11 +1,63 @@
 {
-  "updatedAt": "2026-12-18T06:41:24.198Z",
+  "updatedAt": "2026-12-18T12:37:50.545Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-50950255",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T12:01:11.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 1
+    },
+    {
+      "id": "hn-50950000",
+      "title": "IP address retention by ISPs approved in Germany",
+      "summary": "Discussion with 130 upvotes and 75 comments on Hacker News.",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T11:30:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 130
+    },
+    {
+      "id": "hn-50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "Discussion with 144 upvotes and 49 comments on Hacker News.",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 144
+    },
+    {
+      "id": "hn-50947421",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "summary": "Discussion with 335 upvotes and 88 comments on Hacker News.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 335
+    },
+    {
       "id": "hn-50947359",
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "summary": "Discussion with 28 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 157 upvotes and 75 comments on Hacker News.",
       "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,12 +65,12 @@
       "publishedAt": "2026-12-18T05:30:04.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 28
+      "reactions": 157
     },
     {
       "id": "hn-50947153",
       "title": "The Hacker News community in your city",
-      "summary": "Discussion with 129 upvotes and 32 comments on Hacker News.",
+      "summary": "Discussion with 514 upvotes and 179 comments on Hacker News.",
       "url": "https://meet.hn",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,25 +78,25 @@
       "publishedAt": "2026-12-18T04:55:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 129
+      "reactions": 514
     },
     {
-      "id": "hn-50946994",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "summary": "Discussion with 18 upvotes and 7 comments on Hacker News.",
-      "url": "https://www.gr.inc/releases/relic",
+      "id": "hn-50946561",
+      "title": "My first hardware project in Shenzhen",
+      "summary": "Discussion with 123 upvotes and 57 comments on Hacker News.",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-18T04:32:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "category": "gadgets",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 18
+      "reactions": 123
     },
     {
       "id": "hn-50946331",
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "summary": "Discussion with 50 upvotes and 15 comments on Hacker News.",
+      "summary": "Discussion with 130 upvotes and 28 comments on Hacker News.",
       "url": "https://arxiv.org/abs/2612.26424",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,11 +104,11 @@
       "publishedAt": "2026-12-18T02:53:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 50
+      "reactions": 130
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming....",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
@@ -79,19 +131,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50945279",
-      "title": "Mathocalypse Tracker",
-      "summary": "Discussion with 123 upvotes and 89 comments on Hacker News.",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-18T00:33:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 123
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -130,7 +169,7 @@
       "publishedAt": "2026-12-17T21:24:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png",
       "readTime": "7 min read",
-      "reactions": 16
+      "reactions": 22
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +213,7 @@
     {
       "id": "hn-50942394",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "summary": "Discussion with 334 upvotes and 100 comments on Hacker News.",
+      "summary": "Discussion with 397 upvotes and 125 comments on Hacker News.",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,12 +221,12 @@
       "publishedAt": "2026-12-17T20:44:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 334
+      "reactions": 397
     },
     {
       "id": "hn-50942178",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Discussion with 246 upvotes and 37 comments on Hacker News.",
+      "summary": "Discussion with 402 upvotes and 50 comments on Hacker News.",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,7 +234,7 @@
       "publishedAt": "2026-12-17T20:30:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 246
+      "reactions": 402
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -239,7 +278,7 @@
     {
       "id": "hn-50940325",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "Discussion with 1201 upvotes and 318 comments on Hacker News.",
+      "summary": "Discussion with 1451 upvotes and 356 comments on Hacker News.",
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,38 +286,12 @@
       "publishedAt": "2026-12-17T18:33:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1201
-    },
-    {
-      "id": "hn-50939439",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "Discussion with 421 upvotes and 208 comments on Hacker News.",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T17:43:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 421
-    },
-    {
-      "id": "hn-50938868",
-      "title": "Claude Conjectures",
-      "summary": "Discussion with 558 upvotes and 327 comments on Hacker News.",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T17:05:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 558
+      "reactions": 1451
     },
     {
       "id": "hn-50936753",
       "title": "Goodbye Electron: Native desktop and web on Rune",
-      "summary": "Discussion with 890 upvotes and 517 comments on Hacker News.",
+      "summary": "Discussion with 960 upvotes and 556 comments on Hacker News.",
       "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -286,7 +299,7 @@
       "publishedAt": "2026-12-17T15:01:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 890
+      "reactions": 960
     },
     {
       "id": "devto-5178814",
@@ -299,12 +312,12 @@
       "publishedAt": "2026-12-17T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28inyymyo8ghr35xcggo.jpg",
       "readTime": "4 min read",
-      "reactions": 24
+      "reactions": 26
     },
     {
       "id": "hn-50936183",
       "title": "Bill C-22's passage is a generational mistake",
-      "summary": "Discussion with 1418 upvotes and 394 comments on Hacker News.",
+      "summary": "Discussion with 1537 upvotes and 425 comments on Hacker News.",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -312,7 +325,7 @@
       "publishedAt": "2026-12-17T14:24:52.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1418
+      "reactions": 1537
     },
     {
       "id": "devto-5242894",
@@ -325,7 +338,7 @@
       "publishedAt": "2026-12-17T14:07:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
       "readTime": "10 min read",
-      "reactions": 17
+      "reactions": 21
     },
     {
       "id": "devto-5290999",
@@ -338,12 +351,12 @@
       "publishedAt": "2026-12-17T07:47:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FRobinaMirbahar%2Fincidentlens-sentry-agent%2Fmain%2Fassets%2Fincidentlens_visual_guide_banner.jpg",
       "readTime": "7 min read",
-      "reactions": 14
+      "reactions": 15
     },
     {
       "id": "hn-50931799",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "summary": "Discussion with 210 upvotes and 93 comments on Hacker News.",
+      "summary": "Discussion with 353 upvotes and 146 comments on Hacker News.",
       "url": "https://support.google.com/mail/answer/17101213?hl=en",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -351,7 +364,7 @@
       "publishedAt": "2026-12-17T06:42:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 210
+      "reactions": 353
     },
     {
       "id": "devto-5288180",
@@ -369,7 +382,7 @@
     {
       "id": "hn-50930817",
       "title": "Unshredding the Epstein Files",
-      "summary": "Discussion with 570 upvotes and 223 comments on Hacker News.",
+      "summary": "Discussion with 741 upvotes and 265 comments on Hacker News.",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -377,7 +390,7 @@
       "publishedAt": "2026-12-17T04:44:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 570
+      "reactions": 741
     },
     {
       "id": "devto-5273986",
@@ -393,17 +406,17 @@
       "reactions": 58
     },
     {
-      "id": "hn-50924121",
-      "title": "Internet Friends",
-      "summary": "Discussion with 2457 upvotes and 504 comments on Hacker News.",
-      "url": "https://xkcd.com/3338/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-16T18:53:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 2457
+      "id": "devto-5287441",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-16T22:04:09Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fdecisions-api%2Fmain%2Fdocs%2Fdecision-2%2Fdevto-cover.1ef7a70b.jpg",
+      "readTime": "9 min read",
+      "reactions": 31
     },
     {
       "id": "devto-5284660",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-16T16:06:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6mv3pu2dl5hzh9n28f4g.png",
       "readTime": "5 min read",
-      "reactions": 17
+      "reactions": 23
     },
     {
       "id": "devto-5178772",
@@ -429,7 +442,7 @@
       "publishedAt": "2026-12-16T14:54:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzhpwkfgfik15v8cr671.jpg",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 30
     },
     {
       "id": "devto-5282269",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-16T08:37:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
-      "reactions": 122
+      "reactions": 142
     },
     {
       "id": "devto-5274406",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-12-15T16:50:31Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png",
       "readTime": "9 min read",
-      "reactions": 33
+      "reactions": 34
     },
     {
       "id": "devto-5182455",
@@ -481,7 +494,7 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 66
+      "reactions": 71
     },
     {
       "id": "devto-5229743",
@@ -497,6 +510,19 @@
       "reactions": 71
     },
     {
+      "id": "devto-5262767",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "summary": "I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a...",
+      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-14T12:55:19Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflxxmuen0l3lj0w32ntp.png",
+      "readTime": "6 min read",
+      "reactions": 21
+    },
+    {
       "id": "devto-5261657",
       "title": "I Just Wanted a Browser Translator That Felt Right ☕",
       "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
@@ -507,7 +533,7 @@
       "publishedAt": "2026-12-14T11:19:51Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
-      "reactions": 101
+      "reactions": 102
     },
     {
       "id": "devto-5254987",
@@ -690,32 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz8uzu3xxeb8jryzgslln.png",
       "readTime": "2 min read",
       "reactions": 21
-    },
-    {
-      "id": "devto-5214375",
-      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
-      "summary": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's...",
-      "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-08T12:07:35Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png",
-      "readTime": "4 min read",
-      "reactions": 49
-    },
-    {
-      "id": "devto-5213376",
-      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-08T10:07:41Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
-      "readTime": "5 min read",
-      "reactions": 72
     }
   ]
 }
