@@ -1,7 +1,98 @@
 {
-  "updatedAt": "2026-12-18T00:38:13.571Z",
+  "updatedAt": "2026-12-18T06:41:24.198Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50947359",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "Discussion with 28 upvotes and 10 comments on Hacker News.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
+      "id": "hn-50947153",
+      "title": "The Hacker News community in your city",
+      "summary": "Discussion with 129 upvotes and 32 comments on Hacker News.",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-18T04:55:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 129
+    },
+    {
+      "id": "hn-50946994",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "summary": "Discussion with 18 upvotes and 7 comments on Hacker News.",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-18T04:32:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 18
+    },
+    {
+      "id": "hn-50946331",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Discussion with 50 upvotes and 15 comments on Hacker News.",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming....",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026....",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50945279",
+      "title": "Mathocalypse Tracker",
+      "summary": "Discussion with 123 upvotes and 89 comments on Hacker News.",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 123
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -14,19 +105,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50944081",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "summary": "Discussion with 28 upvotes and 6 comments on Hacker News.",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-17T22:46:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 28
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -52,7 +130,7 @@
       "publishedAt": "2026-12-17T21:24:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png",
       "readTime": "7 min read",
-      "reactions": 8
+      "reactions": 16
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -66,19 +144,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-50942629",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.workatastartup.com/jobs/131519",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T21:00:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +174,7 @@
     {
       "id": "hn-50942394",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "summary": "Discussion with 249 upvotes and 55 comments on Hacker News.",
+      "summary": "Discussion with 334 upvotes and 100 comments on Hacker News.",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,12 +182,12 @@
       "publishedAt": "2026-12-17T20:44:55.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 249
+      "reactions": 334
     },
     {
       "id": "hn-50942178",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Discussion with 127 upvotes and 12 comments on Hacker News.",
+      "summary": "Discussion with 246 upvotes and 37 comments on Hacker News.",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,7 +195,7 @@
       "publishedAt": "2026-12-17T20:30:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 127
+      "reactions": 246
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -174,7 +239,7 @@
     {
       "id": "hn-50940325",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "Discussion with 889 upvotes and 242 comments on Hacker News.",
+      "summary": "Discussion with 1201 upvotes and 318 comments on Hacker News.",
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,38 +247,12 @@
       "publishedAt": "2026-12-17T18:33:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 889
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading...",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores....",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "reactions": 1201
     },
     {
       "id": "hn-50939439",
       "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "Discussion with 291 upvotes and 147 comments on Hacker News.",
+      "summary": "Discussion with 421 upvotes and 208 comments on Hacker News.",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,12 +260,12 @@
       "publishedAt": "2026-12-17T17:43:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 291
+      "reactions": 421
     },
     {
       "id": "hn-50938868",
       "title": "Claude Conjectures",
-      "summary": "Discussion with 456 upvotes and 264 comments on Hacker News.",
+      "summary": "Discussion with 558 upvotes and 327 comments on Hacker News.",
       "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,12 +273,12 @@
       "publishedAt": "2026-12-17T17:05:34.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 456
+      "reactions": 558
     },
     {
       "id": "hn-50936753",
       "title": "Goodbye Electron: Native desktop and web on Rune",
-      "summary": "Discussion with 790 upvotes and 453 comments on Hacker News.",
+      "summary": "Discussion with 890 upvotes and 517 comments on Hacker News.",
       "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,7 +286,7 @@
       "publishedAt": "2026-12-17T15:01:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 790
+      "reactions": 890
     },
     {
       "id": "devto-5178814",
@@ -260,12 +299,12 @@
       "publishedAt": "2026-12-17T14:55:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28inyymyo8ghr35xcggo.jpg",
       "readTime": "4 min read",
-      "reactions": 21
+      "reactions": 24
     },
     {
       "id": "hn-50936183",
       "title": "Bill C-22's passage is a generational mistake",
-      "summary": "Discussion with 1222 upvotes and 345 comments on Hacker News.",
+      "summary": "Discussion with 1418 upvotes and 394 comments on Hacker News.",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,20 +312,7 @@
       "publishedAt": "2026-12-17T14:24:52.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1222
-    },
-    {
-      "id": "hn-50936177",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "Discussion with 618 upvotes and 235 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-17T14:24:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 618
+      "reactions": 1418
     },
     {
       "id": "devto-5242894",
@@ -299,33 +325,7 @@
       "publishedAt": "2026-12-17T14:07:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
       "readTime": "10 min read",
-      "reactions": 14
-    },
-    {
-      "id": "hn-50935913",
-      "title": "BX3D Engine for NES",
-      "summary": "Discussion with 89 upvotes and 15 comments on Hacker News.",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-17T14:05:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 89
-    },
-    {
-      "id": "hn-50934614",
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "summary": "Discussion with 247 upvotes and 256 comments on Hacker News.",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-17T12:12:01.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 247
+      "reactions": 17
     },
     {
       "id": "devto-5290999",
@@ -341,6 +341,19 @@
       "reactions": 14
     },
     {
+      "id": "hn-50931799",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary": "Discussion with 210 upvotes and 93 comments on Hacker News.",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-17T06:42:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 210
+    },
+    {
       "id": "devto-5288180",
       "title": "The Third Cup: Less Is More",
       "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
@@ -351,12 +364,12 @@
       "publishedAt": "2026-12-17T06:00:57Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jr6nhr4ttq4ksllbx0t.png",
       "readTime": "11 min read",
-      "reactions": 96
+      "reactions": 98
     },
     {
       "id": "hn-50930817",
       "title": "Unshredding the Epstein Files",
-      "summary": "Discussion with 376 upvotes and 125 comments on Hacker News.",
+      "summary": "Discussion with 570 upvotes and 223 comments on Hacker News.",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -364,7 +377,7 @@
       "publishedAt": "2026-12-17T04:44:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 376
+      "reactions": 570
     },
     {
       "id": "devto-5273986",
@@ -380,22 +393,9 @@
       "reactions": 58
     },
     {
-      "id": "hn-50928360",
-      "title": "Google Search now forcing login after 30 results",
-      "summary": "Discussion with 340 upvotes and 200 comments on Hacker News.",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-17T00:17:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 340
-    },
-    {
       "id": "hn-50924121",
       "title": "Internet Friends",
-      "summary": "Discussion with 1732 upvotes and 346 comments on Hacker News.",
+      "summary": "Discussion with 2457 upvotes and 504 comments on Hacker News.",
       "url": "https://xkcd.com/3338/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -403,7 +403,7 @@
       "publishedAt": "2026-12-16T18:53:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1732
+      "reactions": 2457
     },
     {
       "id": "devto-5284660",
@@ -416,7 +416,7 @@
       "publishedAt": "2026-12-16T16:06:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6mv3pu2dl5hzh9n28f4g.png",
       "readTime": "5 min read",
-      "reactions": 16
+      "reactions": 17
     },
     {
       "id": "devto-5178772",
@@ -429,7 +429,20 @@
       "publishedAt": "2026-12-16T14:54:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzhpwkfgfik15v8cr671.jpg",
       "readTime": "3 min read",
-      "reactions": 28
+      "reactions": 29
+    },
+    {
+      "id": "devto-5282269",
+      "title": "Summarizing 200 Discord Messages into One TL;DR: What Actually Works",
+      "summary": "You step away for lunch and come back to a wall of messages. Here's how Volvox.Bot's /tldr turns a busy channel into something you can read in 30 seconds, and what we've learned about summarizing chat with AI.",
+      "url": "https://dev.to/eleftheriabatsou/summarizing-200-discord-messages-into-one-tldr-what-actually-works-3050",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-16T11:04:37Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj9865akl9kcbm9w94l1x.png",
+      "readTime": "5 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5276404",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-16T08:37:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
-      "reactions": 110
+      "reactions": 122
     },
     {
       "id": "devto-5274406",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 62
+      "reactions": 66
     },
     {
       "id": "devto-5229743",
@@ -481,7 +494,7 @@
       "publishedAt": "2026-12-15T10:40:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ah94m5asjz9bvhkyf0n.gif",
       "readTime": "8 min read",
-      "reactions": 70
+      "reactions": 71
     },
     {
       "id": "devto-5261657",
@@ -507,7 +520,7 @@
       "publishedAt": "2026-12-13T14:02:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
       "readTime": "13 min read",
-      "reactions": 55
+      "reactions": 56
     },
     {
       "id": "devto-5252799",
@@ -520,7 +533,7 @@
       "publishedAt": "2026-12-13T06:51:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
-      "reactions": 80
+      "reactions": 81
     },
     {
       "id": "devto-5249689",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg",
       "readTime": "5 min read",
       "reactions": 72
-    },
-    {
-      "id": "devto-5211477",
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
-      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-08T06:24:53Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbandpc7nmlah5k2g8oc.jpg",
-      "readTime": "3 min read",
-      "reactions": 191
     }
   ]
 }
