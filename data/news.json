@@ -1,11 +1,89 @@
 {
-  "updatedAt": "2026-12-20T11:38:22.433Z",
+  "updatedAt": "2026-12-20T16:49:30.121Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\"...",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-20T16:10:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-50977830",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "summary": "Discussion with 12 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-20T15:23:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 12
+    },
+    {
+      "id": "devto-5310272",
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-20T13:51:21Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
+      "readTime": "4 min read",
+      "reactions": 56
+    },
+    {
+      "id": "hn-50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "Discussion with 888 upvotes and 389 comments on Hacker News.",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 888
+    },
+    {
+      "id": "hn-50975635",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "Discussion with 382 upvotes and 210 comments on Hacker News.",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T11:13:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 382
+    },
+    {
+      "id": "hn-50975293",
+      "title": "40C3 – Schedule Calendar",
+      "summary": "Discussion with 122 upvotes and 10 comments on Hacker News.",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T10:20:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 122
+    },
+    {
       "id": "hn-50975131",
       "title": "Show HN: A web browser for going down rabbit holes",
-      "summary": "Discussion with 62 upvotes and 33 comments on Hacker News.",
+      "summary": "Discussion with 242 upvotes and 125 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50975131",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,12 +91,12 @@
       "publishedAt": "2026-12-20T09:50:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 62
+      "reactions": 242
     },
     {
       "id": "hn-50974454",
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "Discussion with 198 upvotes and 43 comments on Hacker News.",
+      "summary": "Discussion with 387 upvotes and 99 comments on Hacker News.",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,46 +104,7 @@
       "publishedAt": "2026-12-20T07:48:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 198
-    },
-    {
-      "id": "hn-50973175",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "summary": "Discussion with 70 upvotes and 13 comments on Hacker News.",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-20T03:36:13.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 70
-    },
-    {
-      "id": "hn-50972876",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "Discussion with 443 upvotes and 200 comments on Hacker News.",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-20T02:44:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 443
-    },
-    {
-      "id": "hn-50972864",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "summary": "Discussion with 103 upvotes and 30 comments on Hacker News.",
-      "url": "https://github.com/gianklug/esp-dect",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-20T02:43:03.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 103
+      "reactions": 387
     },
     {
       "id": "devto-5315636",
@@ -78,33 +117,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 31
-    },
-    {
-      "id": "hn-50972208",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "Discussion with 278 upvotes and 225 comments on Hacker News.",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-20T00:59:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 278
-    },
-    {
-      "id": "hn-50971112",
-      "title": "Don't pay Claude API rates",
-      "summary": "Discussion with 807 upvotes and 371 comments on Hacker News.",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-19T22:47:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 807
+      "reactions": 38
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -148,7 +161,7 @@
     {
       "id": "hn-50968353",
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "Discussion with 1515 upvotes and 473 comments on Hacker News.",
+      "summary": "Discussion with 1705 upvotes and 509 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +169,7 @@
       "publishedAt": "2026-12-19T18:29:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1515
+      "reactions": 1705
     },
     {
       "id": "devto-5314049",
@@ -169,7 +182,7 @@
       "publishedAt": "2026-12-19T18:19:54Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
-      "reactions": 59
+      "reactions": 70
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -208,33 +221,20 @@
       "publishedAt": "2026-12-19T16:13:11Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffd7g707wy5238h1413wd.png",
       "readTime": "5 min read",
-      "reactions": 13
+      "reactions": 18
     },
     {
-      "id": "hn-50965110",
-      "title": "What code looks like when you're blind",
-      "summary": "Discussion with 392 upvotes and 44 comments on Hacker News.",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "id": "hn-50965179",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "summary": "Discussion with 58 upvotes and 6 comments on Hacker News.",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "publishedAt": "2026-12-19T14:15:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 392
-    },
-    {
-      "id": "hn-50961166",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "summary": "Discussion with 357 upvotes and 180 comments on Hacker News.",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-19T03:48:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 357
+      "reactions": 58
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -289,32 +289,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing....",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-18T22:19:44.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-50955613",
-      "title": "City Wikis could make the internet kinda fun again",
-      "summary": "Discussion with 295 upvotes and 104 comments on Hacker News.",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-18T18:47:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 295
-    },
-    {
       "id": "devto-5301674",
       "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
       "summary": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
@@ -325,20 +299,20 @@
       "publishedAt": "2026-12-18T15:17:01Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
       "readTime": "7 min read",
-      "reactions": 93
+      "reactions": 96
     },
     {
-      "id": "hn-50950997",
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "summary": "Discussion with 44 upvotes and 14 comments on Hacker News.",
-      "url": "https://github.com/jordanful/supergif",
+      "id": "hn-50950128",
+      "title": "Great Stalacpipe Organ",
+      "summary": "Discussion with 66 upvotes and 16 comments on Hacker News.",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-18T13:13:40.000Z",
+      "publishedAt": "2026-12-18T11:46:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 44
+      "reactions": 66
     },
     {
       "id": "devto-5302440",
@@ -380,9 +354,22 @@
       "reactions": 22
     },
     {
+      "id": "hn-50945998",
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "summary": "Discussion with 25 upvotes and 5 comments on Hacker News.",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T02:05:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 25
+    },
+    {
       "id": "hn-50945257",
       "title": "We Still Need to Memorise",
-      "summary": "Discussion with 34 upvotes and 11 comments on Hacker News.",
+      "summary": "Discussion with 178 upvotes and 72 comments on Hacker News.",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -390,7 +377,7 @@
       "publishedAt": "2026-12-18T00:31:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 34
+      "reactions": 178
     },
     {
       "id": "devto-5296922",
@@ -406,9 +393,22 @@
       "reactions": 42
     },
     {
+      "id": "hn-50940676",
+      "title": "What if the genie helped us experience beauty in code?",
+      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T18:56:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
       "id": "hn-50939404",
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "summary": "Discussion with 9 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 121 upvotes and 28 comments on Hacker News.",
       "url": "https://mightycamera.com/pro",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -416,7 +416,20 @@
       "publishedAt": "2026-12-17T17:41:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 9
+      "reactions": 121
+    },
+    {
+      "id": "hn-50937697",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "summary": "Discussion with 93 upvotes and 13 comments on Hacker News.",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T15:51:17.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 93
     },
     {
       "id": "devto-5178814",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-17T14:07:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
       "readTime": "10 min read",
-      "reactions": 35
+      "reactions": 36
     },
     {
       "id": "devto-5290999",
@@ -486,7 +499,7 @@
     {
       "id": "hn-50929628",
       "title": "The reconstructed Simula 1986 standard is now available",
-      "summary": "Discussion with 82 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 125 upvotes and 15 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50929628",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -494,7 +507,7 @@
       "publishedAt": "2026-12-17T02:15:52.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 82
+      "reactions": 125
     },
     {
       "id": "devto-5287441",
@@ -559,7 +572,7 @@
       "publishedAt": "2026-12-16T08:37:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
-      "reactions": 171
+      "reactions": 177
     },
     {
       "id": "devto-5274406",
@@ -585,7 +598,7 @@
       "publishedAt": "2026-12-15T16:03:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmbg5umxt4jvqrdnn04l.png",
       "readTime": "6 min read",
-      "reactions": 80
+      "reactions": 84
     },
     {
       "id": "devto-5182455",
@@ -598,7 +611,7 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 95
+      "reactions": 94
     },
     {
       "id": "devto-5229743",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
       "readTime": "5 min read",
       "reactions": 62
-    },
-    {
-      "id": "devto-5206200",
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "summary": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-10T12:21:02Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png",
-      "readTime": "4 min read",
-      "reactions": 65
     }
   ]
 }
