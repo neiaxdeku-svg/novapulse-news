@@ -1,7 +1,72 @@
 {
-  "updatedAt": "2026-12-19T20:53:05.263Z",
+  "updatedAt": "2026-12-20T03:39:46.867Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-50972876",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "summary": "Discussion with 21 upvotes and 7 comments on Hacker News.",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-50972693",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "summary": "Discussion with 125 upvotes and 22 comments on Hacker News.",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 125
+    },
+    {
+      "id": "hn-50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "summary": "Discussion with 93 upvotes and 51 comments on Hacker News.",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 93
+    },
+    {
+      "id": "hn-50971112",
+      "title": "Don't pay Claude API rates",
+      "summary": "Discussion with 520 upvotes and 244 comments on Hacker News.",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 520
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "NYC passed a separate ban on December 12....",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-19T21:26:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -29,35 +94,22 @@
       "reactions": 100
     },
     {
-      "id": "hn-50969015",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "summary": "Discussion with 56 upvotes and 11 comments on Hacker News.",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "id": "hn-50969462",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "Discussion with 81 upvotes and 6 comments on Hacker News.",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-19T19:26:41.000Z",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 56
-    },
-    {
-      "id": "hn-50968901",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "summary": "Discussion with 104 upvotes and 17 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-19T19:18:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 104
+      "reactions": 81
     },
     {
       "id": "hn-50968353",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "summary": "Discussion with 468 upvotes and 191 comments on Hacker News.",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "Discussion with 1184 upvotes and 392 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,7 +117,7 @@
       "publishedAt": "2026-12-19T18:29:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 468
+      "reactions": 1184
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -82,8 +134,8 @@
     },
     {
       "id": "hn-50967977",
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "summary": "Discussion with 77 upvotes and 10 comments on Hacker News.",
+      "title": "Brilliant computer chip Diné weaving",
+      "summary": "Discussion with 144 upvotes and 19 comments on Hacker News.",
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,20 +143,7 @@
       "publishedAt": "2026-12-19T17:58:06.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 77
-    },
-    {
-      "id": "hn-50967788",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "summary": "Discussion with 39 upvotes and 3 comments on Hacker News.",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-19T17:41:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 39
+      "reactions": 144
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,61 +159,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-50966622",
-      "title": "Low Tech Webring Directory",
-      "summary": "Discussion with 70 upvotes and 22 comments on Hacker News.",
-      "url": "https://emreed.net/LowTech_Directory",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-19T16:16:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 70
-    },
-    {
-      "id": "hn-50966598",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "Discussion with 1270 upvotes and 344 comments on Hacker News.",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-19T16:14:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1270
-    },
-    {
-      "id": "hn-50966333",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "summary": "Discussion with 227 upvotes and 65 comments on Hacker News.",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-19T15:58:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 227
-    },
-    {
-      "id": "hn-50965782",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "summary": "Discussion with 137 upvotes and 133 comments on Hacker News.",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-19T15:15:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 137
-    },
-    {
       "id": "hn-50965110",
       "title": "What code looks like when you're blind",
-      "summary": "Discussion with 9 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 254 upvotes and 38 comments on Hacker News.",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,12 +169,12 @@
       "publishedAt": "2026-12-19T14:10:05.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 9
+      "reactions": 254
     },
     {
       "id": "hn-50965083",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "Discussion with 1456 upvotes and 576 comments on Hacker News.",
+      "summary": "Discussion with 2128 upvotes and 746 comments on Hacker News.",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,33 +182,20 @@
       "publishedAt": "2026-12-19T14:06:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1456
+      "reactions": 2128
     },
     {
-      "id": "hn-50964485",
-      "title": "Pwning the Wii: Contentbomb",
-      "summary": "Discussion with 20 upvotes and 2 comments on Hacker News.",
-      "url": "https://layle.me/posts/contentbomb/",
+      "id": "hn-50961166",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "summary": "Discussion with 224 upvotes and 119 comments on Hacker News.",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-19T12:47:13.000Z",
+      "publishedAt": "2026-12-19T03:48:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 20
-    },
-    {
-      "id": "hn-50962809",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "summary": "Discussion with 951 upvotes and 287 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-19T08:04:59.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 951
+      "reactions": 224
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -289,17 +263,30 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasin...",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "hn-50958100",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "summary": "Discussion with 24 upvotes and 10 comments on Hacker News.",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T22:15:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "hn-50955613",
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "Discussion with 206 upvotes and 61 comments on Hacker News.",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "readTime": "3 min read",
+      "reactions": 206
     },
     {
       "id": "devto-5301674",
@@ -312,20 +299,20 @@
       "publishedAt": "2026-12-18T15:17:01Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
       "readTime": "7 min read",
-      "reactions": 76
+      "reactions": 80
     },
     {
-      "id": "hn-50952429",
-      "title": "Lisperati 1000 DIY handheld computer (2021)",
-      "summary": "Discussion with 95 upvotes and 14 comments on Hacker News.",
-      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "id": "hn-50951469",
+      "title": "Notes from atop the A.I. summit",
+      "summary": "Discussion with 181 upvotes and 100 comments on Hacker News.",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-18T15:05:23.000Z",
+      "publishedAt": "2026-12-18T13:52:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 95
+      "reactions": 181
     },
     {
       "id": "devto-5302440",
@@ -351,7 +338,7 @@
       "publishedAt": "2026-12-18T07:59:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyd4qvefyy5uuguolaznf.png",
       "readTime": "14 min read",
-      "reactions": 14
+      "reactions": 15
     },
     {
       "id": "devto-5300108",
@@ -365,6 +352,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1feom3maaetslmylsui.png",
       "readTime": "8 min read",
       "reactions": 22
+    },
+    {
+      "id": "hn-50945868",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "summary": "Discussion with 144 upvotes and 55 comments on Hacker News.",
+      "url": "https://github.com/marcoarment/flame",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-18T01:47:45.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 144
     },
     {
       "id": "devto-5296922",
@@ -404,6 +404,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
       "readTime": "10 min read",
       "reactions": 34
+    },
+    {
+      "id": "hn-50935372",
+      "title": "The idea was so cool I just had to try it",
+      "summary": "Discussion with 14 upvotes and 0 comments on Hacker News.",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-17T13:20:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5290999",
@@ -507,20 +520,7 @@
       "publishedAt": "2026-12-16T08:37:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
-      "reactions": 167
-    },
-    {
-      "id": "hn-50908720",
-      "title": "The Law of Leaky Abstractions (2002)",
-      "summary": "Discussion with 49 upvotes and 10 comments on Hacker News.",
-      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-15T18:30:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
+      "reactions": 168
     },
     {
       "id": "devto-5274406",
@@ -546,7 +546,7 @@
       "publishedAt": "2026-12-15T16:03:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmbg5umxt4jvqrdnn04l.png",
       "readTime": "6 min read",
-      "reactions": 77
+      "reactions": 79
     },
     {
       "id": "devto-5182455",
@@ -559,7 +559,7 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 81
+      "reactions": 86
     },
     {
       "id": "devto-5229743",
