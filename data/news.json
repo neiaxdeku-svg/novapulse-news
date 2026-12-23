@@ -1,32 +1,97 @@
 {
-  "updatedAt": "2026-12-22T22:44:16.237Z",
+  "updatedAt": "2026-12-23T04:47:36.453Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51014014",
-      "title": "The NSF wants to fast-track PhDs",
-      "summary": "Discussion with 32 upvotes and 8 comments on Hacker News.",
-      "url": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-22T21:34:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 32
-    },
-    {
-      "id": "hn-51013783",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "summary": "Discussion with 33 upvotes and 2 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.32595",
+      "id": "hn-51018215",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "summary": "Discussion with 10 upvotes and 0 comments on Hacker News.",
+      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-22T21:20:14.000Z",
+      "publishedAt": "2026-12-23T04:04:57.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 33
+      "reactions": 10
+    },
+    {
+      "id": "hn-51017091",
+      "title": "Clint Eastwood Dead at 96",
+      "summary": "Discussion with 365 upvotes and 92 comments on Hacker News.",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T01:42:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 365
+    },
+    {
+      "id": "hn-51016989",
+      "title": "2027 will be a pivotal year for Rust",
+      "summary": "Discussion with 29 upvotes and 12 comments on Hacker News.",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T01:28:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
+    },
+    {
+      "id": "hn-51016887",
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "summary": "Discussion with 42 upvotes and 15 comments on Hacker News.",
+      "url": "https://github.com/xyproto/tinyhat",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T01:16:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 42
+    },
+    {
+      "id": "hn-51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "Discussion with 276 upvotes and 26 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 276
+    },
+    {
+      "id": "hn-51016173",
+      "title": "A woman who mapped the moon",
+      "summary": "Discussion with 77 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T00:08:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 77
+    },
+    {
+      "id": "hn-51014479",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "Discussion with 212 upvotes and 46 comments on Hacker News.",
+      "url": "https://mistral.ai/pricing/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 212
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -42,22 +107,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51013474",
-      "title": "AI is worse for the climate than previously known",
-      "summary": "Discussion with 154 upvotes and 65 comments on Hacker News.",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T21:02:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 154
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise....",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise....",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "sourceUrl": "https://techcrunch.com",
@@ -69,8 +121,8 @@
     },
     {
       "id": "hn-51013015",
-      "title": "Blood – Programming Language",
-      "summary": "Discussion with 205 upvotes and 88 comments on Hacker News.",
+      "title": "The Blood programming language",
+      "summary": "Discussion with 390 upvotes and 197 comments on Hacker News.",
       "url": "https://github.com/anomalyco/blood",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,12 +130,12 @@
       "publishedAt": "2026-12-22T20:37:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 205
+      "reactions": 390
     },
     {
       "id": "hn-51012951",
       "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "summary": "Discussion with 226 upvotes and 78 comments on Hacker News.",
+      "summary": "Discussion with 404 upvotes and 182 comments on Hacker News.",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,20 +143,7 @@
       "publishedAt": "2026-12-22T20:33:31.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 226
-    },
-    {
-      "id": "hn-51012902",
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "summary": "Discussion with 52 upvotes and 4 comments on Hacker News.",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-22T20:30:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 52
+      "reactions": 404
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,22 +159,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51012335",
-      "title": "Anthropic's Crypto-Notes",
-      "summary": "Discussion with 106 upvotes and 41 comments on Hacker News.",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-22T19:56:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 106
-    },
-    {
       "id": "hn-51012173",
       "title": "Google got Gemini back to the frontier",
-      "summary": "Discussion with 126 upvotes and 45 comments on Hacker News.",
+      "summary": "Discussion with 321 upvotes and 136 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,12 +169,12 @@
       "publishedAt": "2026-12-22T19:47:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 126
+      "reactions": 321
     },
     {
       "id": "hn-51012156",
       "title": "Starship Caught",
-      "summary": "Discussion with 687 upvotes and 375 comments on Hacker News.",
+      "summary": "Discussion with 1230 upvotes and 658 comments on Hacker News.",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,20 +182,7 @@
       "publishedAt": "2026-12-22T19:46:26.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 687
-    },
-    {
-      "id": "hn-51011848",
-      "title": "I do not consent to be governed by AI corporations",
-      "summary": "Discussion with 146 upvotes and 25 comments on Hacker News.",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T19:28:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 146
+      "reactions": 1230
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -213,7 +226,7 @@
     {
       "id": "hn-51008888",
       "title": "Tell HN: Upvote interesting stories on /newest",
-      "summary": "Discussion with 245 upvotes and 31 comments on Hacker News.",
+      "summary": "Discussion with 618 upvotes and 72 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51008888",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,12 +234,12 @@
       "publishedAt": "2026-12-22T16:16:01.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 245
+      "reactions": 618
     },
     {
       "id": "hn-51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Discussion with 1149 upvotes and 234 comments on Hacker News.",
+      "summary": "Discussion with 1385 upvotes and 273 comments on Hacker News.",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,7 +247,7 @@
       "publishedAt": "2026-12-22T15:58:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1149
+      "reactions": 1385
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -265,7 +278,7 @@
     {
       "id": "hn-51006486",
       "title": "Linux on Apple Silicon M1-M6",
-      "summary": "Discussion with 681 upvotes and 582 comments on Hacker News.",
+      "summary": "Discussion with 799 upvotes and 661 comments on Hacker News.",
       "url": "https://aurorasilicon.org/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -273,7 +286,7 @@
       "publishedAt": "2026-12-22T13:38:26.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 681
+      "reactions": 799
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -289,6 +302,19 @@
       "reactions": 100
     },
     {
+      "id": "devto-5325484",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-22T13:28:59Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
+      "readTime": "11 min read",
+      "reactions": 36
+    },
+    {
       "id": "devto-5319969",
       "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
       "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
@@ -299,25 +325,12 @@
       "publishedAt": "2026-12-22T12:01:28Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvboig7ndhfznashbayxe.png",
       "readTime": "2 min read",
-      "reactions": 59
-    },
-    {
-      "id": "hn-51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "Discussion with 1220 upvotes and 500 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T07:21:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1220
+      "reactions": 61
     },
     {
       "id": "hn-50998293",
       "title": "New York governor vetoes threat to the open web",
-      "summary": "Discussion with 178 upvotes and 35 comments on Hacker News.",
+      "summary": "Discussion with 369 upvotes and 97 comments on Hacker News.",
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +338,7 @@
       "publishedAt": "2026-12-21T22:11:36.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 178
+      "reactions": 369
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 51
+      "reactions": 52
     },
     {
       "id": "devto-5315522",
@@ -403,7 +416,7 @@
       "publishedAt": "2026-12-20T00:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "readTime": "6 min read",
-      "reactions": 45
+      "reactions": 46
     },
     {
       "id": "devto-5314049",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-19T18:19:54Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
-      "reactions": 130
+      "reactions": 133
     },
     {
       "id": "devto-5255379",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-18T15:17:01Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
       "readTime": "7 min read",
-      "reactions": 141
+      "reactions": 148
     },
     {
       "id": "devto-5302440",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-12-18T10:45:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg",
       "readTime": "2 min read",
-      "reactions": 73
+      "reactions": 74
     },
     {
       "id": "devto-5261811",
@@ -497,17 +510,17 @@
       "reactions": 16
     },
     {
-      "id": "devto-5296922",
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "id": "devto-5300108",
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+      "summary": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
+      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
       "source": "Dev Community",
       "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-17T21:24:34Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png",
-      "readTime": "7 min read",
-      "reactions": 52
+      "publishedAt": "2026-12-18T07:08:15Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1feom3maaetslmylsui.png",
+      "readTime": "8 min read",
+      "reactions": 25
     },
     {
       "id": "devto-5178814",
@@ -585,7 +598,7 @@
       "publishedAt": "2026-12-16T16:06:12Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6mv3pu2dl5hzh9n28f4g.png",
       "readTime": "5 min read",
-      "reactions": 24
+      "reactions": 25
     },
     {
       "id": "devto-5178772",
@@ -624,7 +637,7 @@
       "publishedAt": "2026-12-15T16:50:31Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png",
       "readTime": "9 min read",
-      "reactions": 37
+      "reactions": 38
     },
     {
       "id": "devto-5274098",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif",
       "readTime": "9 min read",
       "reactions": 82
-    },
-    {
-      "id": "devto-5249689",
-      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
-      "summary": "NeurIPS turned 40 this year, and it celebrated by getting bigger than ever. The 2026 edition ran...",
-      "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-13T02:08:18Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgmhwlp9oks3fx6r6bz1.png",
-      "readTime": "13 min read",
-      "reactions": 33
     }
   ]
 }
