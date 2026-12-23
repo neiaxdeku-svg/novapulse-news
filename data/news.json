@@ -1,175 +1,266 @@
 {
-  "updatedAt": "2026-12-23T13:06:34.376Z",
+  "updatedAt": "2026-12-23T22:34:24.504Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51021826",
-      "title": "Show HN: Cubicles",
-      "summary": "Discussion with 9 upvotes and 4 comments on Hacker News.",
-      "url": "https://karimmaassen.com/cubicles/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T11:58:33.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 9
-    },
-    {
-      "id": "hn-51021542",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "summary": "Discussion with 38 upvotes and 28 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T11:29:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 38
-    },
-    {
-      "id": "hn-51021098",
-      "title": "How the Clipboard Works (2022)",
-      "summary": "Discussion with 25 upvotes and 2 comments on Hacker News.",
-      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T10:34:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 25
-    },
-    {
-      "id": "hn-51020661",
-      "title": "The PhD System in Mathematics",
-      "summary": "Discussion with 69 upvotes and 35 comments on Hacker News.",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T09:36:47.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 69
-    },
-    {
-      "id": "hn-51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "summary": "Discussion with 191 upvotes and 108 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X....",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
       "category": "ai",
-      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 191
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
-      "id": "hn-51019938",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "Discussion with 620 upvotes and 223 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T08:07:08.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 620
-    },
-    {
-      "id": "hn-51019777",
-      "title": "Microsoft's 1.4B Buildings",
-      "summary": "Discussion with 107 upvotes and 15 comments on Hacker News.",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "id": "hn-51029408",
+      "title": "Ironies of Automation [pdf]",
+      "summary": "Discussion with 13 upvotes and 1 comments on Hacker News.",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-23T07:44:01.000Z",
+      "publishedAt": "2026-12-23T21:53:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 107
+      "reactions": 13
     },
     {
-      "id": "hn-51019482",
-      "title": "Baldur's Gate II",
-      "summary": "Discussion with 143 upvotes and 60 comments on Hacker News.",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "id": "hn-51029028",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "summary": "Discussion with 15 upvotes and 3 comments on Hacker News.",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-23T07:10:24.000Z",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 143
+      "reactions": 15
     },
     {
-      "id": "hn-51019417",
-      "title": "Using GitHub from IPv6-only hosts",
-      "summary": "Discussion with 98 upvotes and 45 comments on Hacker News.",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "id": "hn-51028871",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "summary": "Discussion with 27 upvotes and 15 comments on Hacker News.",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-23T07:02:00.000Z",
+      "publishedAt": "2026-12-23T21:04:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 98
+      "reactions": 27
     },
     {
-      "id": "hn-51019176",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "Discussion with 242 upvotes and 67 comments on Hacker News.",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "id": "hn-51028780",
+      "title": "Paged Out Issue #10 [pdf]",
+      "summary": "Discussion with 67 upvotes and 5 comments on Hacker News.",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-23T06:27:34.000Z",
+      "publishedAt": "2026-12-23T20:57:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 242
+      "reactions": 67
     },
     {
-      "id": "hn-51018472",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "summary": "Discussion with 246 upvotes and 21 comments on Hacker News.",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "id": "hn-51028704",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "summary": "Discussion with 76 upvotes and 63 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T20:49:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 76
+    },
+    {
+      "id": "hn-51028661",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "summary": "Discussion with 29 upvotes and 5 comments on Hacker News.",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T20:45:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
+    },
+    {
+      "id": "hn-51028620",
+      "title": "Perplexity for Engineering",
+      "summary": "Discussion with 22 upvotes and 9 comments on Hacker News.",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T20:41:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 22
+    },
+    {
+      "id": "hn-51028154",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "summary": "Discussion with 96 upvotes and 20 comments on Hacker News.",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "gadgets",
-      "publishedAt": "2026-12-23T04:44:21.000Z",
+      "publishedAt": "2026-12-23T20:02:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 246
+      "reactions": 96
     },
     {
-      "id": "hn-51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "Discussion with 620 upvotes and 68 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "id": "hn-51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "Discussion with 74 upvotes and 39 comments on Hacker News.",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 620
+      "reactions": 74
     },
     {
-      "id": "hn-51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "summary": "Discussion with 368 upvotes and 102 comments on Hacker News.",
-      "url": "https://mistral.ai/pricing/",
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into wh...",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-23T19:27:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "summary": "Discussion with 210 upvotes and 90 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T19:26:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 210
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from indep...",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them....",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Discussion with 278 upvotes and 136 comments on Hacker News.",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 278
+    },
+    {
+      "id": "hn-51025885",
+      "title": "Shellvetica",
+      "summary": "Discussion with 776 upvotes and 115 comments on Hacker News.",
+      "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 368
+      "reactions": 776
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses....",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51025260",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "Discussion with 255 upvotes and 100 comments on Hacker News.",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 255
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro....",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T14:24:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "Discussion with 285 upvotes and 81 comments on Hacker News.",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 285
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -198,19 +289,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51012951",
-      "title": "Verified ZDR",
-      "summary": "Discussion with 498 upvotes and 217 comments on Hacker News.",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-22T20:33:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 498
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "SpaceX recovered Starship and its booster together for the first time",
       "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time....",
@@ -222,6 +300,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "devto-5322017",
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+      "summary": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
+      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-22T17:30:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3bp4g3na89nlekqmr42f.jpg",
+      "readTime": "4 min read",
+      "reactions": 34
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,71 +328,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers....",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predator...",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-22T16:36:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family....",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over...",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut....",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5325484",
       "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
       "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
@@ -312,7 +338,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 44
+      "reactions": 58
     },
     {
       "id": "devto-5319969",
@@ -325,20 +351,33 @@
       "publishedAt": "2026-12-22T12:01:28Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvboig7ndhfznashbayxe.png",
       "readTime": "2 min read",
-      "reactions": 62
+      "reactions": 65
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making....",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "devto-5336007",
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "summary": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
+      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
+      "publishedAt": "2026-12-22T07:34:50Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
+      "readTime": "9 min read",
+      "reactions": 81
+    },
+    {
+      "id": "hn-50999769",
+      "title": "We are entering the software singularity",
+      "summary": "Discussion with 126 upvotes and 158 comments on Hacker News.",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 126
     },
     {
       "id": "devto-5329643",
@@ -354,19 +393,6 @@
       "reactions": 74
     },
     {
-      "id": "hn-50990518",
-      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-      "summary": "Discussion with 27 upvotes and 2 comments on Hacker News.",
-      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-21T13:45:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 27
-    },
-    {
       "id": "devto-5325494",
       "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
       "summary": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's...",
@@ -377,7 +403,7 @@
       "publishedAt": "2026-12-21T07:37:08Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
-      "reactions": 49
+      "reactions": 52
     },
     {
       "id": "devto-5310272",
@@ -403,7 +429,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 53
+      "reactions": 55
     },
     {
       "id": "devto-5315522",
@@ -416,7 +442,7 @@
       "publishedAt": "2026-12-20T00:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "readTime": "6 min read",
-      "reactions": 51
+      "reactions": 56
     },
     {
       "id": "devto-5314049",
@@ -429,7 +455,7 @@
       "publishedAt": "2026-12-19T18:19:54Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
-      "reactions": 144
+      "reactions": 146
     },
     {
       "id": "devto-5255379",
@@ -468,7 +494,7 @@
       "publishedAt": "2026-12-18T15:17:01Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
       "readTime": "7 min read",
-      "reactions": 153
+      "reactions": 156
     },
     {
       "id": "devto-5302440",
@@ -481,7 +507,7 @@
       "publishedAt": "2026-12-18T10:45:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg",
       "readTime": "2 min read",
-      "reactions": 74
+      "reactions": 76
     },
     {
       "id": "devto-5261811",
@@ -494,7 +520,7 @@
       "publishedAt": "2026-12-18T10:18:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4amdx9oqbxbyi779vqy.jpg",
       "readTime": "13 min read",
-      "reactions": 73
+      "reactions": 75
     },
     {
       "id": "devto-5297846",
@@ -508,19 +534,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyd4qvefyy5uuguolaznf.png",
       "readTime": "14 min read",
       "reactions": 16
-    },
-    {
-      "id": "devto-5300108",
-      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
-      "summary": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
-      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-18T07:08:15Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1feom3maaetslmylsui.png",
-      "readTime": "8 min read",
-      "reactions": 25
     },
     {
       "id": "devto-5178814",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
       "readTime": "8 min read",
       "reactions": 106
-    },
-    {
-      "id": "devto-5254987",
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
-      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-13T14:02:59Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg",
-      "readTime": "13 min read",
-      "reactions": 56
     }
   ]
 }
