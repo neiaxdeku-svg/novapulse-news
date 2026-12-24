@@ -1,7 +1,98 @@
 {
-  "updatedAt": "2026-12-23T22:34:24.504Z",
+  "updatedAt": "2026-12-24T04:52:51.091Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-51032133",
+      "title": "A sonnet for another machine",
+      "summary": "Discussion with 201 upvotes and 183 comments on Hacker News.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 201
+    },
+    {
+      "id": "hn-51031812",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "summary": "Discussion with 61 upvotes and 21 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 61
+    },
+    {
+      "id": "devto-5345774",
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "summary": "Three years of trust in a working relationship between an imperfect human and AI.   Just the...",
+      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-24T00:57:41Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn8q8bqejy44h4p7ngz9b.png",
+      "readTime": "8 min read",
+      "reactions": 25
+    },
+    {
+      "id": "devto-5353164",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I built A Gitmas Carol...",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-24T00:32:37Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
+      "readTime": "10 min read",
+      "reactions": 38
+    },
+    {
+      "id": "hn-51030873",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "Discussion with 327 upvotes and 183 comments on Hacker News.",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 327
+    },
+    {
+      "id": "hn-51030851",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Discussion with 184 upvotes and 57 comments on Hacker News.",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 184
+    },
+    {
+      "id": "hn-51030446",
+      "title": "I Stand with ASML",
+      "summary": "Discussion with 153 upvotes and 109 comments on Hacker News.",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T23:10:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 153
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -16,22 +107,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51029408",
-      "title": "Ironies of Automation [pdf]",
-      "summary": "Discussion with 13 upvotes and 1 comments on Hacker News.",
-      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T21:53:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 13
-    },
-    {
       "id": "hn-51029028",
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "summary": "Discussion with 15 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 160 upvotes and 89 comments on Hacker News.",
       "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +117,12 @@
       "publishedAt": "2026-12-23T21:18:15.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 15
+      "reactions": 160
     },
     {
       "id": "hn-51028871",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "summary": "Discussion with 27 upvotes and 15 comments on Hacker News.",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "summary": "Discussion with 94 upvotes and 37 comments on Hacker News.",
       "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +130,12 @@
       "publishedAt": "2026-12-23T21:04:41.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 27
+      "reactions": 94
     },
     {
       "id": "hn-51028780",
       "title": "Paged Out Issue #10 [pdf]",
-      "summary": "Discussion with 67 upvotes and 5 comments on Hacker News.",
+      "summary": "Discussion with 178 upvotes and 13 comments on Hacker News.",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,51 +143,12 @@
       "publishedAt": "2026-12-23T20:57:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 67
-    },
-    {
-      "id": "hn-51028704",
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "summary": "Discussion with 76 upvotes and 63 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T20:49:18.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 76
-    },
-    {
-      "id": "hn-51028661",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "summary": "Discussion with 29 upvotes and 5 comments on Hacker News.",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T20:45:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 29
-    },
-    {
-      "id": "hn-51028620",
-      "title": "Perplexity for Engineering",
-      "summary": "Discussion with 22 upvotes and 9 comments on Hacker News.",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T20:41:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 22
+      "reactions": 178
     },
     {
       "id": "hn-51028154",
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "summary": "Discussion with 96 upvotes and 20 comments on Hacker News.",
+      "summary": "Discussion with 153 upvotes and 39 comments on Hacker News.",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,12 +156,12 @@
       "publishedAt": "2026-12-23T20:02:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 96
+      "reactions": 153
     },
     {
       "id": "hn-51028083",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Discussion with 74 upvotes and 39 comments on Hacker News.",
+      "summary": "Discussion with 137 upvotes and 73 comments on Hacker News.",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,7 +169,7 @@
       "publishedAt": "2026-12-23T19:56:25.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 74
+      "reactions": 137
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -144,19 +183,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51027707",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "summary": "Discussion with 210 upvotes and 90 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T19:26:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 210
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +213,7 @@
     {
       "id": "hn-51026332",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Discussion with 278 upvotes and 136 comments on Hacker News.",
+      "summary": "Discussion with 381 upvotes and 176 comments on Hacker News.",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,12 +221,12 @@
       "publishedAt": "2026-12-23T17:46:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 278
+      "reactions": 381
     },
     {
       "id": "hn-51025885",
       "title": "Shellvetica",
-      "summary": "Discussion with 776 upvotes and 115 comments on Hacker News.",
+      "summary": "Discussion with 990 upvotes and 139 comments on Hacker News.",
       "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,7 +234,7 @@
       "publishedAt": "2026-12-23T17:13:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 776
+      "reactions": 990
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -226,7 +252,7 @@
     {
       "id": "hn-51025260",
       "title": "Beating optimized CUDA with ordinary Rust",
-      "summary": "Discussion with 255 upvotes and 100 comments on Hacker News.",
+      "summary": "Discussion with 326 upvotes and 128 comments on Hacker News.",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,7 +260,7 @@
       "publishedAt": "2026-12-23T16:29:20.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 255
+      "reactions": 326
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -248,19 +274,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51022963",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "Discussion with 285 upvotes and 81 comments on Hacker News.",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T13:43:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 285
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -302,6 +315,19 @@
       "reactions": 100
     },
     {
+      "id": "hn-51010247",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "summary": "Discussion with 52 upvotes and 30 comments on Hacker News.",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-22T17:40:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 52
+    },
+    {
       "id": "devto-5322017",
       "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
       "summary": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
@@ -312,7 +338,7 @@
       "publishedAt": "2026-12-22T17:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3bp4g3na89nlekqmr42f.jpg",
       "readTime": "4 min read",
-      "reactions": 34
+      "reactions": 37
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -338,7 +364,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 58
+      "reactions": 61
     },
     {
       "id": "devto-5319969",
@@ -351,7 +377,7 @@
       "publishedAt": "2026-12-22T12:01:28Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvboig7ndhfznashbayxe.png",
       "readTime": "2 min read",
-      "reactions": 65
+      "reactions": 66
     },
     {
       "id": "devto-5336007",
@@ -364,12 +390,12 @@
       "publishedAt": "2026-12-22T07:34:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
       "readTime": "9 min read",
-      "reactions": 81
+      "reactions": 85
     },
     {
       "id": "hn-50999769",
       "title": "We are entering the software singularity",
-      "summary": "Discussion with 126 upvotes and 158 comments on Hacker News.",
+      "summary": "Discussion with 527 upvotes and 797 comments on Hacker News.",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -377,7 +403,7 @@
       "publishedAt": "2026-12-22T00:22:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 126
+      "reactions": 527
     },
     {
       "id": "devto-5329643",
@@ -403,7 +429,7 @@
       "publishedAt": "2026-12-21T07:37:08Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
-      "reactions": 52
+      "reactions": 53
     },
     {
       "id": "devto-5310272",
@@ -429,7 +455,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 55
+      "reactions": 59
     },
     {
       "id": "devto-5315522",
@@ -442,7 +468,7 @@
       "publishedAt": "2026-12-20T00:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "readTime": "6 min read",
-      "reactions": 56
+      "reactions": 57
     },
     {
       "id": "devto-5314049",
@@ -455,7 +481,7 @@
       "publishedAt": "2026-12-19T18:19:54Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
-      "reactions": 146
+      "reactions": 145
     },
     {
       "id": "devto-5255379",
@@ -666,19 +692,6 @@
       "reactions": 84
     },
     {
-      "id": "devto-5272684",
-      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
-      "summary": "It was another \"today I relearned\" moment when I rediscovered what I should have known already, and...",
-      "url": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-15T14:00:48Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fohxs9590gmfdiq805t1h.png",
-      "readTime": "5 min read",
-      "reactions": 38
-    },
-    {
       "id": "devto-5182455",
       "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
       "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
@@ -690,19 +703,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
       "reactions": 106
-    },
-    {
-      "id": "devto-5229743",
-      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
-      "summary": "Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-15T10:40:00Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ah94m5asjz9bvhkyf0n.gif",
-      "readTime": "8 min read",
-      "reactions": 72
     },
     {
       "id": "devto-5261657",
