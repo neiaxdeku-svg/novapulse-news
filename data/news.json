@@ -1,32 +1,123 @@
 {
-  "updatedAt": "2026-12-24T04:52:51.091Z",
+  "updatedAt": "2026-12-24T13:14:34.553Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51032133",
-      "title": "A sonnet for another machine",
-      "summary": "Discussion with 201 upvotes and 183 comments on Hacker News.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "id": "hn-51036267",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "summary": "Discussion with 200 upvotes and 35 comments on Hacker News.",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "publishedAt": "2026-12-24T11:45:46.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 201
+      "reactions": 200
     },
     {
-      "id": "hn-51031812",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "summary": "Discussion with 61 upvotes and 21 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51031812",
+      "id": "hn-51036197",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "summary": "Discussion with 290 upvotes and 89 comments on Hacker News.",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "publishedAt": "2026-12-24T11:35:41.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 290
+    },
+    {
+      "id": "hn-51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Discussion with 231 upvotes and 156 comments on Hacker News.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 231
+    },
+    {
+      "id": "hn-51036136",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "summary": "Discussion with 26 upvotes and 6 comments on Hacker News.",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T11:28:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
+      "id": "hn-51036098",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary": "Discussion with 126 upvotes and 69 comments on Hacker News.",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T11:23:22.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 126
+    },
+    {
+      "id": "hn-51035998",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "summary": "Discussion with 50 upvotes and 30 comments on Hacker News.",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T11:07:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "hn-51035653",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "summary": "Discussion with 61 upvotes and 33 comments on Hacker News.",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T10:20:46.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
       "reactions": 61
+    },
+    {
+      "id": "hn-51034783",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "summary": "Discussion with 115 upvotes and 36 comments on Hacker News.",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T08:12:25.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 115
+    },
+    {
+      "id": "hn-51033885",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "summary": "Discussion with 463 upvotes and 211 comments on Hacker News.",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T06:01:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 463
     },
     {
       "id": "devto-5345774",
@@ -39,7 +130,7 @@
       "publishedAt": "2026-12-24T00:57:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn8q8bqejy44h4p7ngz9b.png",
       "readTime": "8 min read",
-      "reactions": 25
+      "reactions": 44
     },
     {
       "id": "devto-5353164",
@@ -52,25 +143,12 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 38
-    },
-    {
-      "id": "hn-51030873",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "summary": "Discussion with 327 upvotes and 183 comments on Hacker News.",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T23:53:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 327
+      "reactions": 50
     },
     {
       "id": "hn-51030851",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "summary": "Discussion with 184 upvotes and 57 comments on Hacker News.",
+      "summary": "Discussion with 402 upvotes and 142 comments on Hacker News.",
       "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,20 +156,7 @@
       "publishedAt": "2026-12-23T23:51:07.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 184
-    },
-    {
-      "id": "hn-51030446",
-      "title": "I Stand with ASML",
-      "summary": "Discussion with 153 upvotes and 109 comments on Hacker News.",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T23:10:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 153
+      "reactions": 402
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -105,71 +170,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51029028",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "summary": "Discussion with 160 upvotes and 89 comments on Hacker News.",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T21:18:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 160
-    },
-    {
-      "id": "hn-51028871",
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "summary": "Discussion with 94 upvotes and 37 comments on Hacker News.",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T21:04:41.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 94
-    },
-    {
-      "id": "hn-51028780",
-      "title": "Paged Out Issue #10 [pdf]",
-      "summary": "Discussion with 178 upvotes and 13 comments on Hacker News.",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T20:57:30.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 178
-    },
-    {
-      "id": "hn-51028154",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "summary": "Discussion with 153 upvotes and 39 comments on Hacker News.",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-23T20:02:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 153
-    },
-    {
-      "id": "hn-51028083",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Discussion with 137 upvotes and 73 comments on Hacker News.",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T19:56:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 137
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -211,22 +211,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51026332",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Discussion with 381 upvotes and 176 comments on Hacker News.",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 381
-    },
-    {
       "id": "hn-51025885",
       "title": "Shellvetica",
-      "summary": "Discussion with 990 upvotes and 139 comments on Hacker News.",
+      "summary": "Discussion with 1186 upvotes and 156 comments on Hacker News.",
       "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,7 +221,7 @@
       "publishedAt": "2026-12-23T17:13:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 990
+      "reactions": 1186
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -250,19 +237,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51025260",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "summary": "Discussion with 326 upvotes and 128 comments on Hacker News.",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T16:29:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 326
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro....",
@@ -274,6 +248,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-51014394",
+      "title": "Ugly (But Fast) Dot Product",
+      "summary": "Discussion with 80 upvotes and 18 comments on Hacker News.",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-22T21:57:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -315,9 +302,22 @@
       "reactions": 100
     },
     {
+      "id": "hn-51011477",
+      "title": "New Inkling Interaction Model",
+      "summary": "Discussion with 115 upvotes and 20 comments on Hacker News.",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-22T19:03:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 115
+    },
+    {
       "id": "hn-51010247",
       "title": "The PalmPilot was a software wonderland–no app store required",
-      "summary": "Discussion with 52 upvotes and 30 comments on Hacker News.",
+      "summary": "Discussion with 195 upvotes and 137 comments on Hacker News.",
       "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -325,7 +325,7 @@
       "publishedAt": "2026-12-22T17:40:08.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 52
+      "reactions": 195
     },
     {
       "id": "devto-5322017",
@@ -338,7 +338,7 @@
       "publishedAt": "2026-12-22T17:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3bp4g3na89nlekqmr42f.jpg",
       "readTime": "4 min read",
-      "reactions": 37
+      "reactions": 39
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 61
+      "reactions": 66
     },
     {
       "id": "devto-5319969",
@@ -390,12 +390,12 @@
       "publishedAt": "2026-12-22T07:34:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
       "readTime": "9 min read",
-      "reactions": 85
+      "reactions": 86
     },
     {
       "id": "hn-50999769",
       "title": "We are entering the software singularity",
-      "summary": "Discussion with 527 upvotes and 797 comments on Hacker News.",
+      "summary": "Discussion with 775 upvotes and 1118 comments on Hacker News.",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -403,7 +403,7 @@
       "publishedAt": "2026-12-22T00:22:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 527
+      "reactions": 775
     },
     {
       "id": "devto-5329643",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-12-21T07:37:08Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
-      "reactions": 53
+      "reactions": 61
     },
     {
       "id": "devto-5310272",
@@ -455,7 +455,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 59
+      "reactions": 65
     },
     {
       "id": "devto-5315522",
@@ -468,7 +468,7 @@
       "publishedAt": "2026-12-20T00:19:07Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "readTime": "6 min read",
-      "reactions": 57
+      "reactions": 63
     },
     {
       "id": "devto-5314049",
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-19T18:19:54Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
-      "reactions": 145
+      "reactions": 143
     },
     {
       "id": "devto-5255379",
@@ -562,6 +562,19 @@
       "reactions": 16
     },
     {
+      "id": "devto-5300108",
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+      "summary": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
+      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-18T07:08:15Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1feom3maaetslmylsui.png",
+      "readTime": "8 min read",
+      "reactions": 28
+    },
+    {
       "id": "devto-5178814",
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
       "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
@@ -611,7 +624,7 @@
       "publishedAt": "2026-12-17T06:00:57Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jr6nhr4ttq4ksllbx0t.png",
       "readTime": "11 min read",
-      "reactions": 117
+      "reactions": 118
     },
     {
       "id": "devto-5273986",
@@ -702,19 +715,6 @@
       "publishedAt": "2026-12-15T13:09:15Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
       "readTime": "5 min read",
-      "reactions": 106
-    },
-    {
-      "id": "devto-5261657",
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-14T11:19:51Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png",
-      "readTime": "8 min read",
       "reactions": 106
     }
   ]
