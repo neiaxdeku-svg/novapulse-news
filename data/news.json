@@ -1,97 +1,227 @@
 {
-  "updatedAt": "2026-12-25T13:03:18.327Z",
+  "updatedAt": "2026-12-25T22:28:44.113Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51048515",
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "summary": "Discussion with 191 upvotes and 134 comments on Hacker News.",
-      "url": "https://yle.fi/a/74-20264001",
+      "id": "hn-51053961",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "summary": "Discussion with 37 upvotes and 8 comments on Hacker News.",
+      "url": "https://aaryan1524.github.io/Visualize/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-25T11:44:04.000Z",
+      "publishedAt": "2026-12-25T21:11:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 191
+      "reactions": 37
     },
     {
-      "id": "hn-51048456",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "summary": "Discussion with 21 upvotes and 10 comments on Hacker News.",
-      "url": "https://pixelart.studio/",
+      "id": "hn-51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "Discussion with 48 upvotes and 8 comments on Hacker News.",
+      "url": "https://github.com/daedlock/hyperbox",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T11:34:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 48
     },
     {
-      "id": "hn-51046821",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "summary": "Discussion with 55 upvotes and 31 comments on Hacker News.",
-      "url": "https://regolith-desktop.com/",
+      "id": "hn-51053272",
+      "title": "I Built a Ruby Compiler",
+      "summary": "Discussion with 54 upvotes and 40 comments on Hacker News.",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-25T06:44:12.000Z",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
+      "reactions": 54
+    },
+    {
+      "id": "hn-51053113",
+      "title": "Hy4.1 Flash",
+      "summary": "Discussion with 77 upvotes and 8 comments on Hacker News.",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 77
+    },
+    {
+      "id": "hn-51052363",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "Discussion with 65 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 65
+    },
+    {
+      "id": "hn-51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "summary": "Discussion with 92 upvotes and 37 comments on Hacker News.",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 92
+    },
+    {
+      "id": "hn-51052051",
+      "title": "Freenet 1.0",
+      "summary": "Discussion with 473 upvotes and 160 comments on Hacker News.",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 473
+    },
+    {
+      "id": "hn-51051998",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "summary": "Discussion with 32 upvotes and 2 comments on Hacker News.",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 32
+    },
+    {
+      "id": "hn-51051890",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "summary": "Discussion with 51 upvotes and 6 comments on Hacker News.",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T17:48:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 51
+    },
+    {
+      "id": "hn-51050669",
+      "title": "Inference Cooperative",
+      "summary": "Discussion with 237 upvotes and 92 comments on Hacker News.",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 237
+    },
+    {
+      "id": "hn-51050196",
+      "title": "Found a backdoor on my NixOS laptop",
+      "summary": "Discussion with 466 upvotes and 365 comments on Hacker News.",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2026-12-25T14:59:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 466
+    },
+    {
+      "id": "hn-51049767",
+      "title": "Post-Millennium Problem 1",
+      "summary": "Discussion with 56 upvotes and 7 comments on Hacker News.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T14:11:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 56
+    },
+    {
+      "id": "hn-51049398",
+      "title": "The Grug Brained Developer (2022)",
+      "summary": "Discussion with 537 upvotes and 179 comments on Hacker News.",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 537
+    },
+    {
+      "id": "hn-51048642",
+      "title": "The Teletext Museum",
+      "summary": "Discussion with 28 upvotes and 9 comments on Hacker News.",
+      "url": "https://teletext.mb21.co.uk/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T12:03:11.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
+      "id": "devto-5363632",
+      "title": "Replying to a comment is much harder now 😖",
+      "summary": "Previously, replying to a comment was just:   Read the comment Write the reply Press...",
+      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-25T11:50:09Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbmsrjksyaoqmbkjrelqy.jpg",
+      "readTime": "1 min read",
       "reactions": 55
     },
     {
-      "id": "hn-51046440",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "Discussion with 895 upvotes and 297 comments on Hacker News.",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "id": "hn-51046184",
+      "title": "A proposal for a new KDE design system",
+      "summary": "Discussion with 51 upvotes and 29 comments on Hacker News.",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "publishedAt": "2026-12-25T04:38:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 895
+      "reactions": 51
     },
     {
-      "id": "hn-51045657",
-      "title": "Anacron was backdoored, what now",
-      "summary": "Discussion with 122 upvotes and 83 comments on Hacker News.",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T03:05:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 122
-    },
-    {
-      "id": "hn-51045612",
-      "title": "What's New in Ruby 4.1",
-      "summary": "Discussion with 205 upvotes and 76 comments on Hacker News.",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T02:58:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 205
-    },
-    {
-      "id": "hn-51045551",
-      "title": "Zerotier Data Security Incident",
-      "summary": "Discussion with 141 upvotes and 55 comments on Hacker News.",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-25T02:49:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 141
+      "id": "devto-5362533",
+      "title": "We're Using StoreString on the Wire Here",
+      "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
+      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-25T00:17:13Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
+      "readTime": "6 min read",
+      "reactions": 12
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -105,32 +235,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51043148",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "Discussion with 362 upvotes and 107 comments on Hacker News.",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-24T21:42:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 362
-    },
-    {
-      "id": "hn-51041924",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "summary": "Discussion with 602 upvotes and 219 comments on Hacker News.",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-24T19:48:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 602
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -159,32 +263,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51039205",
-      "title": "Tell HN: Merry Christmas",
-      "summary": "Discussion with 1455 upvotes and 422 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-24T15:58:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1455
-    },
-    {
-      "id": "hn-51039008",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary": "Discussion with 512 upvotes and 233 comments on Hacker News.",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-24T15:42:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 512
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms....",
@@ -200,7 +278,7 @@
     {
       "id": "devto-5356216",
       "title": "My account got suspended, because of my own tool 😢",
-      "summary": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
+      "summary": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
       "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
       "source": "Dev Community",
       "sourceUrl": "https://dev.to",
@@ -208,7 +286,7 @@
       "publishedAt": "2026-12-24T15:38:57Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96xf8ta8t16fuj3dlpgf.png",
       "readTime": "2 min read",
-      "reactions": 83
+      "reactions": 90
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -237,19 +315,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51036098",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary": "Discussion with 897 upvotes and 1096 comments on Hacker News.",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-24T11:23:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 897
-    },
-    {
       "id": "devto-5345774",
       "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
       "summary": "Three years of trust in a working relationship between an imperfect human and AI.   Just the...",
@@ -260,7 +325,7 @@
       "publishedAt": "2026-12-24T00:57:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png",
       "readTime": "8 min read",
-      "reactions": 62
+      "reactions": 68
     },
     {
       "id": "devto-5353164",
@@ -273,7 +338,7 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 67
+      "reactions": 73
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -302,19 +367,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Discussion with 1690 upvotes and 607 comments on Hacker News.",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1690
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from indep...",
@@ -339,19 +391,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51025885",
-      "title": "Shellvetica",
-      "summary": "Discussion with 1406 upvotes and 166 comments on Hacker News.",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T17:13:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1406
     },
     {
       "id": "devto-5322017",
@@ -403,20 +442,7 @@
       "publishedAt": "2026-12-22T07:34:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
       "readTime": "9 min read",
-      "reactions": 88
-    },
-    {
-      "id": "hn-50991550",
-      "title": "Getting Started with Open Models",
-      "summary": "Discussion with 1206 upvotes and 161 comments on Hacker News.",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-21T14:59:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1206
+      "reactions": 90
     },
     {
       "id": "devto-5329643",
@@ -442,7 +468,7 @@
       "publishedAt": "2026-12-21T07:37:08Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
-      "reactions": 63
+      "reactions": 72
     },
     {
       "id": "devto-5310272",
@@ -495,6 +521,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
       "readTime": "4 min read",
       "reactions": 145
+    },
+    {
+      "id": "devto-5255379",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   This project is...",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-19T16:13:11Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffd7g707wy5238h1413wd.png",
+      "readTime": "5 min read",
+      "reactions": 20
     },
     {
       "id": "devto-5178817",
@@ -677,45 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png",
       "readTime": "9 min read",
       "reactions": 196
-    },
-    {
-      "id": "devto-5274406",
-      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
-      "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
-      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-15T16:50:31Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png",
-      "readTime": "9 min read",
-      "reactions": 38
-    },
-    {
-      "id": "devto-5274098",
-      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
-      "summary": "For most of the project, the numbers made us happy. Our classifier could look at what an AI agent did...",
-      "url": "https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-15T16:03:41Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmbg5umxt4jvqrdnn04l.png",
-      "readTime": "6 min read",
-      "reactions": 84
-    },
-    {
-      "id": "devto-5182455",
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-15T13:09:15Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png",
-      "readTime": "5 min read",
-      "reactions": 106
     }
   ]
 }
