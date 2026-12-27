@@ -1,58 +1,123 @@
 {
-  "updatedAt": "2026-12-27T04:19:20.044Z",
+  "updatedAt": "2026-12-27T12:40:27.202Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51069669",
-      "title": "Ask HN: How Would AI Smell?",
-      "summary": "Discussion with 28 upvotes and 37 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51069669",
+      "id": "hn-51072633",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "summary": "Discussion with 93 upvotes and 22 comments on Hacker News.",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T11:10:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 93
+    },
+    {
+      "id": "hn-51072336",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "summary": "Discussion with 92 upvotes and 42 comments on Hacker News.",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T10:13:54.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 92
+    },
+    {
+      "id": "hn-51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "Discussion with 155 upvotes and 106 comments on Hacker News.",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 28
+      "reactions": 155
     },
     {
-      "id": "hn-51069573",
-      "title": "Show HN: An ESP32 Car Gauge",
-      "summary": "Discussion with 23 upvotes and 6 comments on Hacker News.",
-      "url": "https://github.com/zhengnanli/round-gauge",
+      "id": "hn-51071146",
+      "title": "Dav1d 1.6.0 Concorde",
+      "summary": "Discussion with 165 upvotes and 34 comments on Hacker News.",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-27T02:35:48.000Z",
+      "publishedAt": "2026-12-27T06:48:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 23
+      "reactions": 165
     },
     {
-      "id": "hn-51069516",
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "summary": "Discussion with 21 upvotes and 2 comments on Hacker News.",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "id": "hn-51071138",
+      "title": "Stryker – What is mutation testing?",
+      "summary": "Discussion with 59 upvotes and 32 comments on Hacker News.",
+      "url": "https://stryker-mutator.io/docs/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-27T02:28:47.000Z",
+      "publishedAt": "2026-12-27T06:47:44.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 59
     },
     {
-      "id": "hn-51068052",
-      "title": "The Art of the Holzhausen",
-      "summary": "Discussion with 43 upvotes and 10 comments on Hacker News.",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "id": "hn-51070459",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Discussion with 69 upvotes and 29 comments on Hacker News.",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 69
+    },
+    {
+      "id": "hn-51070392",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "summary": "Discussion with 84 upvotes and 7 comments on Hacker News.",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-26T23:19:56.000Z",
+      "publishedAt": "2026-12-27T04:36:46.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 43
+      "reactions": 84
+    },
+    {
+      "id": "hn-51070142",
+      "title": "Dither is a programming language for creative coding",
+      "summary": "Discussion with 108 upvotes and 24 comments on Hacker News.",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T03:57:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 108
+    },
+    {
+      "id": "hn-51070087",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "summary": "Discussion with 119 upvotes and 155 comments on Hacker News.",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T03:47:52.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 119
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -68,19 +133,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51066798",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "summary": "Discussion with 138 upvotes and 31 comments on Hacker News.",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T21:18:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 138
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "It’s a tough time for influencers",
       "summary": "There’s been a sharp downturn in the financial prospects for most influencers....",
@@ -94,22 +146,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51066416",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "summary": "Discussion with 151 upvotes and 42 comments on Hacker News.",
-      "url": "https://ukpirateradio.co.uk/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T20:44:20.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 151
-    },
-    {
       "id": "hn-51065904",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "Discussion with 71 upvotes and 2 comments on Hacker News.",
+      "summary": "Discussion with 378 upvotes and 30 comments on Hacker News.",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,7 +156,7 @@
       "publishedAt": "2026-12-26T20:01:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 71
+      "reactions": 378
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -135,7 +174,7 @@
     {
       "id": "hn-51062875",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Discussion with 860 upvotes and 362 comments on Hacker News.",
+      "summary": "Discussion with 1076 upvotes and 421 comments on Hacker News.",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,7 +182,7 @@
       "publishedAt": "2026-12-26T16:19:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 860
+      "reactions": 1076
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -159,19 +198,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51061881",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "summary": "Discussion with 1454 upvotes and 1039 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T15:10:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1454
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories....",
@@ -185,35 +211,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51061657",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary": "Discussion with 316 upvotes and 343 comments on Hacker News.",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T14:51:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 316
-    },
-    {
-      "id": "hn-51057952",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "summary": "Discussion with 195 upvotes and 50 comments on Hacker News.",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-26T06:07:48.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 195
-    },
-    {
       "id": "hn-51055663",
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "summary": "Discussion with 278 upvotes and 68 comments on Hacker News.",
+      "summary": "Discussion with 330 upvotes and 77 comments on Hacker News.",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,7 +221,7 @@
       "publishedAt": "2026-12-26T00:31:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 278
+      "reactions": 330
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -250,19 +250,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51053815",
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "summary": "Discussion with 254 upvotes and 106 comments on Hacker News.",
-      "url": "https://roughlyhere.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T20:55:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 254
-    },
-    {
       "id": "devto-5363632",
       "title": "Replying to a comment is much harder now 😖",
       "summary": "Previously, replying to a comment was just:   Read the comment Write the reply Press...",
@@ -273,7 +260,7 @@
       "publishedAt": "2026-12-25T11:50:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbmsrjksyaoqmbkjrelqy.jpg",
       "readTime": "1 min read",
-      "reactions": 63
+      "reactions": 69
     },
     {
       "id": "devto-5367613",
@@ -299,20 +286,7 @@
       "publishedAt": "2026-12-25T11:20:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fehtqnmsjaolj5i21af9w.png",
       "readTime": "3 min read",
-      "reactions": 59
-    },
-    {
-      "id": "hn-51047491",
-      "title": "Rethinking the Linux desktop as a terminal multiplexer",
-      "summary": "Discussion with 47 upvotes and 19 comments on Hacker News.",
-      "url": "https://ratspace.io/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T08:42:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 47
+      "reactions": 61
     },
     {
       "id": "devto-5362533",
@@ -325,7 +299,7 @@
       "publishedAt": "2026-12-25T00:17:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
       "readTime": "6 min read",
-      "reactions": 14
+      "reactions": 15
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -354,6 +328,19 @@
       "reactions": 100
     },
     {
+      "id": "devto-5360209",
+      "title": "AI Dev: Specs Don't Work",
+      "summary": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its...",
+      "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-24T16:12:22Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zd3unab66t93f0lurgf.png",
+      "readTime": "7 min read",
+      "reactions": 28
+    },
+    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Why tech made us feel insane this year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
@@ -380,17 +367,30 @@
       "reactions": 99
     },
     {
-      "id": "hn-51032454",
-      "title": "We Built the Saturn V",
-      "summary": "Discussion with 144 upvotes and 47 comments on Hacker News.",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "id": "hn-51035710",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "summary": "Discussion with 50 upvotes and 16 comments on Hacker News.",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-24T02:53:05.000Z",
+      "publishedAt": "2026-12-24T10:27:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 144
+      "reactions": 50
+    },
+    {
+      "id": "hn-51035138",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "Discussion with 77 upvotes and 30 comments on Hacker News.",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-24T09:07:27.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 77
     },
     {
       "id": "devto-5345774",
@@ -403,7 +403,7 @@
       "publishedAt": "2026-12-24T00:57:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png",
       "readTime": "8 min read",
-      "reactions": 71
+      "reactions": 73
     },
     {
       "id": "devto-5353164",
@@ -416,7 +416,20 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 74
+      "reactions": 75
+    },
+    {
+      "id": "hn-51023882",
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "summary": "Discussion with 29 upvotes and 2 comments on Hacker News.",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-23T14:53:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 29
     },
     {
       "id": "devto-5322017",
@@ -429,7 +442,20 @@
       "publishedAt": "2026-12-22T17:30:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3bp4g3na89nlekqmr42f.jpg",
       "readTime": "4 min read",
-      "reactions": 44
+      "reactions": 45
+    },
+    {
+      "id": "devto-5340633",
+      "title": "Building a Recovery App with AI, Carefully",
+      "summary": "AI helps us build Sobers, our recovery app. It's also deliberately kept out of the app itself. Here's where we draw that line, and why restraint was the most important design decision we made.",
+      "url": "https://dev.to/eleftheriabatsou/building-a-recovery-app-with-ai-carefully-4hn6",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-22T16:07:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3pf5qwzuzgyeraal3lzo.png",
+      "readTime": "5 min read",
+      "reactions": 13
     },
     {
       "id": "devto-5325484",
@@ -442,7 +468,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 85
+      "reactions": 86
     },
     {
       "id": "devto-5319969",
@@ -482,6 +508,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzpibl32jb0aj3mf23pto.gif",
       "readTime": "5 min read",
       "reactions": 75
+    },
+    {
+      "id": "devto-5288084",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+      "summary": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-21T13:49:52Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4uy7zf5dau0rh5f2znfd.jpg",
+      "readTime": "7 min read",
+      "reactions": 35
     },
     {
       "id": "devto-5325494",
@@ -611,7 +650,7 @@
       "publishedAt": "2026-12-18T10:18:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4amdx9oqbxbyi779vqy.jpg",
       "readTime": "13 min read",
-      "reactions": 75
+      "reactions": 80
     },
     {
       "id": "devto-5297846",
@@ -677,45 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fampt4l6khpi98a8phopl.jpg",
       "readTime": "10 min read",
       "reactions": 54
-    },
-    {
-      "id": "devto-5290999",
-      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge             What I Built   IncidentLens...",
-      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-17T07:47:07Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FRobinaMirbahar%2Fincidentlens-sentry-agent%2Fmain%2Fassets%2Fincidentlens_visual_guide_banner.jpg",
-      "readTime": "7 min read",
-      "reactions": 20
-    },
-    {
-      "id": "devto-5288180",
-      "title": "The Third Cup: Less Is More",
-      "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-17T06:00:57Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jr6nhr4ttq4ksllbx0t.png",
-      "readTime": "11 min read",
-      "reactions": 118
-    },
-    {
-      "id": "devto-5273986",
-      "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
-      "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
-      "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-17T04:37:23Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png",
-      "readTime": "2 min read",
-      "reactions": 60
     }
   ]
 }
