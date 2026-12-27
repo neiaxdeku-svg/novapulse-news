@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-26T21:23:09.511Z",
+  "updatedAt": "2026-12-27T04:19:20.044Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "Discussion with 28 upvotes and 37 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 28
+    },
+    {
+      "id": "hn-51069573",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "summary": "Discussion with 23 upvotes and 6 comments on Hacker News.",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T02:35:48.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 23
+    },
+    {
+      "id": "hn-51069516",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "summary": "Discussion with 21 upvotes and 2 comments on Hacker News.",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T02:28:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-51068052",
+      "title": "The Art of the Holzhausen",
+      "summary": "Discussion with 43 upvotes and 10 comments on Hacker News.",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 43
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five wor...",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51066798",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "Discussion with 138 upvotes and 31 comments on Hacker News.",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 138
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "It’s a tough time for influencers",
@@ -17,8 +95,8 @@
     },
     {
       "id": "hn-51066416",
-      "title": "UK Pirate Radio – the archive of British pirate radio stations",
-      "summary": "Discussion with 29 upvotes and 0 comments on Hacker News.",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "Discussion with 151 upvotes and 42 comments on Hacker News.",
       "url": "https://ukpirateradio.co.uk/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,20 +104,20 @@
       "publishedAt": "2026-12-26T20:44:20.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 151
     },
     {
-      "id": "hn-51066178",
-      "title": "C/C++: Faster Than Light Compiler",
-      "summary": "Discussion with 12 upvotes and 8 comments on Hacker News.",
-      "url": "https://rysana.com/ftlc",
+      "id": "hn-51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "Discussion with 71 upvotes and 2 comments on Hacker News.",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-26T20:23:20.000Z",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 12
+      "reactions": 71
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -55,22 +133,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51063954",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Discussion with 96 upvotes and 29 comments on Hacker News.",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-26T17:35:31.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 96
-    },
-    {
       "id": "hn-51062875",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Discussion with 551 upvotes and 225 comments on Hacker News.",
+      "summary": "Discussion with 860 upvotes and 362 comments on Hacker News.",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,7 +143,7 @@
       "publishedAt": "2026-12-26T16:19:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 551
+      "reactions": 860
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +161,7 @@
     {
       "id": "hn-51061881",
       "title": "Tell HN: Everyone is building something and no one is using anything",
-      "summary": "Discussion with 955 upvotes and 711 comments on Hacker News.",
+      "summary": "Discussion with 1454 upvotes and 1039 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,7 +169,7 @@
       "publishedAt": "2026-12-26T15:10:46.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 955
+      "reactions": 1454
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -122,7 +187,7 @@
     {
       "id": "hn-51061657",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary": "Discussion with 162 upvotes and 197 comments on Hacker News.",
+      "summary": "Discussion with 316 upvotes and 343 comments on Hacker News.",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,51 +195,12 @@
       "publishedAt": "2026-12-26T14:51:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 162
-    },
-    {
-      "id": "hn-51060641",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "summary": "Discussion with 281 upvotes and 139 comments on Hacker News.",
-      "url": "https://namios.dev/#",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T13:08:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 281
-    },
-    {
-      "id": "hn-51059688",
-      "title": "Logic Theorist",
-      "summary": "Discussion with 59 upvotes and 3 comments on Hacker News.",
-      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T10:52:03.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 59
-    },
-    {
-      "id": "hn-51058779",
-      "title": "Moonotype: A font that runs Lua",
-      "summary": "Discussion with 53 upvotes and 8 comments on Hacker News.",
-      "url": "https://moonotype.jross.dev/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T08:22:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 53
+      "reactions": 316
     },
     {
       "id": "hn-51057952",
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "summary": "Discussion with 109 upvotes and 16 comments on Hacker News.",
+      "summary": "Discussion with 195 upvotes and 50 comments on Hacker News.",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,12 +208,12 @@
       "publishedAt": "2026-12-26T06:07:48.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 109
+      "reactions": 195
     },
     {
       "id": "hn-51055663",
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "summary": "Discussion with 174 upvotes and 30 comments on Hacker News.",
+      "summary": "Discussion with 278 upvotes and 68 comments on Hacker News.",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,7 +221,7 @@
       "publishedAt": "2026-12-26T00:31:37.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 174
+      "reactions": 278
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -224,22 +250,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51054650",
-      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-      "summary": "Discussion with 46 upvotes and 7 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/1507.05724",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T22:33:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 46
-    },
-    {
       "id": "hn-51053815",
       "title": "Roughly Here: Finds where you are from network delay alone",
-      "summary": "Discussion with 127 upvotes and 57 comments on Hacker News.",
+      "summary": "Discussion with 254 upvotes and 106 comments on Hacker News.",
       "url": "https://roughlyhere.com/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,20 +260,7 @@
       "publishedAt": "2026-12-25T20:55:43.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 127
-    },
-    {
-      "id": "hn-51052680",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "summary": "Discussion with 65 upvotes and 13 comments on Hacker News.",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T19:02:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 65
+      "reactions": 254
     },
     {
       "id": "devto-5363632",
@@ -286,7 +286,7 @@
       "publishedAt": "2026-12-25T11:38:04Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png",
       "readTime": "1 min read",
-      "reactions": 46
+      "reactions": 51
     },
     {
       "id": "devto-5357033",
@@ -300,6 +300,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fehtqnmsjaolj5i21af9w.png",
       "readTime": "3 min read",
       "reactions": 59
+    },
+    {
+      "id": "hn-51047491",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "summary": "Discussion with 47 upvotes and 19 comments on Hacker News.",
+      "url": "https://ratspace.io/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T08:42:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 47
     },
     {
       "id": "devto-5362533",
@@ -354,19 +367,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms....",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-24T15:40:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5356216",
       "title": "My account got suspended, because of my own tool 😢",
       "summary": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
@@ -382,7 +382,7 @@
     {
       "id": "hn-51032454",
       "title": "We Built the Saturn V",
-      "summary": "Discussion with 56 upvotes and 18 comments on Hacker News.",
+      "summary": "Discussion with 144 upvotes and 47 comments on Hacker News.",
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -390,7 +390,7 @@
       "publishedAt": "2026-12-24T02:53:05.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 56
+      "reactions": 144
     },
     {
       "id": "devto-5345774",
@@ -442,7 +442,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 84
+      "reactions": 85
     },
     {
       "id": "devto-5319969",
