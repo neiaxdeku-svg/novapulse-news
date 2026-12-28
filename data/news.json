@@ -1,7 +1,189 @@
 {
-  "updatedAt": "2026-12-27T21:52:55.157Z",
+  "updatedAt": "2026-12-28T04:47:10.032Z",
   "totalArticles": 55,
   "articles": [
+    {
+      "id": "hn-51081563",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "summary": "Discussion with 12 upvotes and 10 comments on Hacker News.",
+      "url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T03:56:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 12
+    },
+    {
+      "id": "hn-51081274",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "summary": "Discussion with 6 upvotes and 1 comments on Hacker News.",
+      "url": "https://chord.xerus.ai",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T03:23:34.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 6
+    },
+    {
+      "id": "hn-51081082",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "summary": "Discussion with 26 upvotes and 4 comments on Hacker News.",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-28T03:00:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
+      "id": "hn-51081074",
+      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+      "summary": "Discussion with 57 upvotes and 8 comments on Hacker News.",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T02:59:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 57
+    },
+    {
+      "id": "hn-51080911",
+      "title": "My Little Software Factory",
+      "summary": "Discussion with 17 upvotes and 5 comments on Hacker News.",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T02:42:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 17
+    },
+    {
+      "id": "hn-51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "Discussion with 479 upvotes and 132 comments on Hacker News.",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-28T02:32:15.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 479
+    },
+    {
+      "id": "hn-51080492",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "summary": "Discussion with 48 upvotes and 25 comments on Hacker News.",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T01:49:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 48
+    },
+    {
+      "id": "hn-51080118",
+      "title": "Why people don't use RSS readers",
+      "summary": "Discussion with 58 upvotes and 30 comments on Hacker News.",
+      "url": "https://dynomight.net/feed-readers/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T01:08:01.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 58
+    },
+    {
+      "id": "hn-51080048",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "summary": "Discussion with 278 upvotes and 122 comments on Hacker News.",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 278
+    },
+    {
+      "id": "hn-51079983",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "summary": "Discussion with 102 upvotes and 41 comments on Hacker News.",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T00:46:43.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 102
+    },
+    {
+      "id": "hn-51079811",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "summary": "Discussion with 55 upvotes and 14 comments on Hacker News.",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-28T00:21:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 55
+    },
+    {
+      "id": "hn-51079804",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "Discussion with 73 upvotes and 39 comments on Hacker News.",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-28T00:19:36.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 73
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"...",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive....",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Elizabeth Holmes has a new legal team",
@@ -27,45 +209,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51077249",
-      "title": "AI debt insurance cost surges to record level",
-      "summary": "Discussion with 84 upvotes and 29 comments on Hacker News.",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-27T19:28:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 84
-    },
-    {
-      "id": "hn-51076992",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "summary": "Discussion with 13 upvotes and 2 comments on Hacker News.",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T19:02:55.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 13
-    },
-    {
-      "id": "hn-51076855",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "summary": "Discussion with 142 upvotes and 52 comments on Hacker News.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T18:46:34.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 142
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +239,7 @@
     {
       "id": "hn-51075712",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "summary": "Discussion with 348 upvotes and 64 comments on Hacker News.",
+      "summary": "Discussion with 518 upvotes and 92 comments on Hacker News.",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,20 +247,7 @@
       "publishedAt": "2026-12-27T16:51:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 348
-    },
-    {
-      "id": "hn-51075346",
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "summary": "Discussion with 54 upvotes and 3 comments on Hacker News.",
-      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T16:16:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 54
+      "reactions": 518
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -133,22 +263,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51074580",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "summary": "Discussion with 177 upvotes and 85 comments on Hacker News.",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T15:05:27.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 177
-    },
-    {
       "id": "hn-51074546",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "summary": "Discussion with 555 upvotes and 233 comments on Hacker News.",
+      "title": "Pulling up the ladder, locking down the future",
+      "summary": "Discussion with 1239 upvotes and 558 comments on Hacker News.",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +273,7 @@
       "publishedAt": "2026-12-27T15:02:38.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 555
+      "reactions": 1239
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -172,32 +289,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51073734",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "summary": "Discussion with 269 upvotes and 49 comments on Hacker News.",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T13:45:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 269
-    },
-    {
-      "id": "hn-51073598",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Discussion with 301 upvotes and 216 comments on Hacker News.",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-27T13:29:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 301
-    },
-    {
       "id": "devto-5378096",
       "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
       "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
@@ -208,12 +299,12 @@
       "publishedAt": "2026-12-27T12:20:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg",
       "readTime": "3 min read",
-      "reactions": 50
+      "reactions": 59
     },
     {
       "id": "hn-51072633",
       "title": "New Collision Attacks on SHA-512",
-      "summary": "Discussion with 487 upvotes and 156 comments on Hacker News.",
+      "summary": "Discussion with 577 upvotes and 176 comments on Hacker News.",
       "url": "https://eprint.iacr.org/2026/3595",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,20 +312,7 @@
       "publishedAt": "2026-12-27T11:10:56.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 487
-    },
-    {
-      "id": "hn-51072336",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "summary": "Discussion with 405 upvotes and 168 comments on Hacker News.",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T10:13:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 405
+      "reactions": 577
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -259,32 +337,6 @@
       "category": "dev",
       "publishedAt": "2026-12-26T20:56:38.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study....",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selecte...",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
     },
@@ -328,19 +380,6 @@
       "reactions": 62
     },
     {
-      "id": "hn-51045308",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "summary": "Discussion with 44 upvotes and 14 comments on Hacker News.",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T02:05:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 44
-    },
-    {
       "id": "devto-5362533",
       "title": "We're Using StoreString on the Wire Here",
       "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
@@ -380,32 +419,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51036693",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "summary": "Discussion with 96 upvotes and 33 comments on Hacker News.",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-24T12:27:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 96
-    },
-    {
-      "id": "hn-51035710",
-      "title": "I spent 4 days trying to fake a human mouse",
-      "summary": "Discussion with 304 upvotes and 82 comments on Hacker News.",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-24T10:27:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 304
-    },
-    {
       "id": "devto-5345774",
       "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
       "summary": "Three years of trust in a working relationship between an imperfect human and AI.   Just the...",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-24T00:57:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png",
       "readTime": "8 min read",
-      "reactions": 76
+      "reactions": 73
     },
     {
       "id": "devto-5353164",
@@ -429,20 +442,7 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 76
-    },
-    {
-      "id": "hn-51024725",
-      "title": "Predictive store forwarding on Zen 3",
-      "summary": "Discussion with 42 upvotes and 7 comments on Hacker News.",
-      "url": "https://hexrat.cc/pages/blog/2026_12_23",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-23T15:53:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 42
+      "reactions": 80
     },
     {
       "id": "devto-5322017",
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 88
+      "reactions": 89
     },
     {
       "id": "devto-5319969",
@@ -585,7 +585,7 @@
       "publishedAt": "2026-12-20T01:02:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
       "readTime": "10 min read",
-      "reactions": 67
+      "reactions": 68
     },
     {
       "id": "devto-5315522",
@@ -663,7 +663,7 @@
       "publishedAt": "2026-12-18T10:45:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg",
       "readTime": "2 min read",
-      "reactions": 76
+      "reactions": 77
     },
     {
       "id": "devto-5261811",
