@@ -1,45 +1,123 @@
 {
-  "updatedAt": "2026-12-29T01:29:07.289Z",
+  "updatedAt": "2026-12-29T14:33:17.290Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51097345",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "summary": "Discussion with 12 upvotes and 2 comments on Hacker News.",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-29T01:05:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 12
-    },
-    {
-      "id": "hn-51096845",
-      "title": "Inference Cooperative",
-      "summary": "Discussion with 17 upvotes and 2 comments on Hacker News.",
-      "url": "https://inference.coop/",
+      "id": "hn-51104011",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "summary": "Discussion with 63 upvotes and 20 comments on Hacker News.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 17
+      "reactions": 63
     },
     {
-      "id": "hn-51095595",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "summary": "Discussion with 151 upvotes and 61 comments on Hacker News.",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "id": "hn-51103319",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "summary": "Discussion with 44 upvotes and 6 comments on Hacker News.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T13:22:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 44
+    },
+    {
+      "id": "hn-51102377",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "summary": "Discussion with 62 upvotes and 17 comments on Hacker News.",
+      "url": "https://github.com/constantterm/gln",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-28T22:35:04.000Z",
+      "publishedAt": "2026-12-29T11:58:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 151
+      "reactions": 62
+    },
+    {
+      "id": "hn-51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Discussion with 324 upvotes and 189 comments on Hacker News.",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 324
+    },
+    {
+      "id": "hn-51101985",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Discussion with 254 upvotes and 94 comments on Hacker News.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 254
+    },
+    {
+      "id": "hn-51101836",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "summary": "Discussion with 138 upvotes and 39 comments on Hacker News.",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T10:54:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 138
+    },
+    {
+      "id": "devto-5400892",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
+      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-29T04:30:25Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
+      "readTime": "9 min read",
+      "reactions": 59
+    },
+    {
+      "id": "hn-51097527",
+      "title": "OpenRouter for Uncensored Models",
+      "summary": "Discussion with 513 upvotes and 176 comments on Hacker News.",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 513
+    },
+    {
+      "id": "hn-51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "summary": "Discussion with 904 upvotes and 647 comments on Hacker News.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 904
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -57,7 +135,7 @@
     {
       "id": "hn-51095312",
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary": "Discussion with 66 upvotes and 15 comments on Hacker News.",
+      "summary": "Discussion with 297 upvotes and 59 comments on Hacker News.",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,7 +143,7 @@
       "publishedAt": "2026-12-28T22:13:22.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 66
+      "reactions": 297
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -94,58 +172,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51093899",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "summary": "Discussion with 390 upvotes and 80 comments on Hacker News.",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T20:39:57.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 390
-    },
-    {
-      "id": "hn-51093891",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "summary": "Discussion with 111 upvotes and 32 comments on Hacker News.",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:39:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 111
-    },
-    {
-      "id": "hn-51093851",
-      "title": "Check if Claude's trojan ran on your device",
-      "summary": "Discussion with 663 upvotes and 218 comments on Hacker News.",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:36:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 663
-    },
-    {
-      "id": "hn-51093837",
-      "title": "Time to DeClaude",
-      "summary": "Discussion with 1160 upvotes and 235 comments on Hacker News.",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:36:07.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1160
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in ...",
@@ -159,22 +185,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51093501",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Discussion with 588 upvotes and 289 comments on Hacker News.",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:16:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 588
-    },
-    {
       "id": "hn-51093131",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "Discussion with 273 upvotes and 151 comments on Hacker News.",
+      "summary": "Discussion with 771 upvotes and 356 comments on Hacker News.",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,7 +195,7 @@
       "publishedAt": "2026-12-28T19:51:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 273
+      "reactions": 771
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -200,7 +213,7 @@
     {
       "id": "hn-51092981",
       "title": "What will enter the public domain in 2027?",
-      "summary": "Discussion with 281 upvotes and 83 comments on Hacker News.",
+      "summary": "Discussion with 532 upvotes and 194 comments on Hacker News.",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -208,7 +221,7 @@
       "publishedAt": "2026-12-28T19:39:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 281
+      "reactions": 532
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -226,7 +239,7 @@
     {
       "id": "hn-51090466",
       "title": "Major breach of Ansible's official registry",
-      "summary": "Discussion with 434 upvotes and 99 comments on Hacker News.",
+      "summary": "Discussion with 624 upvotes and 176 comments on Hacker News.",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,12 +247,12 @@
       "publishedAt": "2026-12-28T17:00:54.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 434
+      "reactions": 624
     },
     {
       "id": "hn-51090336",
       "title": "Claymation with Three.js",
-      "summary": "Discussion with 585 upvotes and 101 comments on Hacker News.",
+      "summary": "Discussion with 916 upvotes and 153 comments on Hacker News.",
       "url": "https://github.com/fournarin/claymation",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,7 +260,7 @@
       "publishedAt": "2026-12-28T16:52:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 585
+      "reactions": 916
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -289,19 +302,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51087429",
-      "title": "OpenSSH 10.7",
-      "summary": "Discussion with 508 upvotes and 140 comments on Hacker News.",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T13:41:43.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 508
-    },
-    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -312,7 +312,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 14
+      "reactions": 26
     },
     {
       "id": "devto-5388156",
@@ -325,7 +325,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 64
+      "reactions": 78
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -341,17 +341,17 @@
       "reactions": 100
     },
     {
-      "id": "hn-51069475",
-      "title": "Lockfree Programming: A Mental Model",
-      "summary": "Discussion with 33 upvotes and 7 comments on Hacker News.",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "id": "hn-51063549",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "summary": "Discussion with 62 upvotes and 5 comments on Hacker News.",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-27T02:22:32.000Z",
+      "publishedAt": "2026-12-26T17:03:18.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 33
+      "reactions": 62
     },
     {
       "id": "devto-5370925",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-25T19:40:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fmulti-agent-loop-gemma4-local-iterations%2Fmain%2Fdocs%2Fdevto-cover.47f9238d.jpg",
       "readTime": "7 min read",
-      "reactions": 24
+      "reactions": 25
     },
     {
       "id": "devto-5220641",
@@ -377,7 +377,7 @@
       "publishedAt": "2026-12-25T14:56:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl4z4yrat2wkr49j3w84r.jpg",
       "readTime": "4 min read",
-      "reactions": 20
+      "reactions": 22
     },
     {
       "id": "devto-5367613",
@@ -390,7 +390,7 @@
       "publishedAt": "2026-12-25T11:38:04Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png",
       "readTime": "1 min read",
-      "reactions": 51
+      "reactions": 52
     },
     {
       "id": "devto-5357033",
@@ -403,7 +403,20 @@
       "publishedAt": "2026-12-25T11:20:18Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fehtqnmsjaolj5i21af9w.png",
       "readTime": "3 min read",
-      "reactions": 62
+      "reactions": 63
+    },
+    {
+      "id": "hn-51046697",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "summary": "Discussion with 49 upvotes and 10 comments on Hacker News.",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-25T06:22:06.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 49
     },
     {
       "id": "devto-5362533",
@@ -416,7 +429,7 @@
       "publishedAt": "2026-12-25T00:17:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
       "readTime": "6 min read",
-      "reactions": 20
+      "reactions": 29
     },
     {
       "id": "devto-5360209",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-24T15:38:57Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96xf8ta8t16fuj3dlpgf.png",
       "readTime": "2 min read",
-      "reactions": 100
+      "reactions": 101
     },
     {
       "id": "devto-5358238",
@@ -455,7 +468,7 @@
       "publishedAt": "2026-12-24T11:50:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf9bth32911i0tsm4a3l.jpg",
       "readTime": "6 min read",
-      "reactions": 24
+      "reactions": 25
     },
     {
       "id": "devto-5356065",
@@ -468,7 +481,7 @@
       "publishedAt": "2026-12-24T07:45:56Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftqd1kjmtv3kjsb7mzbf6.jpeg",
       "readTime": "2 min read",
-      "reactions": 29
+      "reactions": 30
     },
     {
       "id": "devto-5345774",
@@ -494,7 +507,7 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 83
+      "reactions": 84
     },
     {
       "id": "devto-5220621",
@@ -507,7 +520,7 @@
       "publishedAt": "2026-12-23T14:20:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw51qqkou8p11t0y3ros8.jpg",
       "readTime": "4 min read",
-      "reactions": 27
+      "reactions": 28
     },
     {
       "id": "devto-5322017",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-12-22T13:28:59Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "11 min read",
-      "reactions": 89
+      "reactions": 91
     },
     {
       "id": "devto-5336007",
@@ -559,7 +572,7 @@
       "publishedAt": "2026-12-22T07:34:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
       "readTime": "9 min read",
-      "reactions": 97
+      "reactions": 98
     },
     {
       "id": "devto-5333073",
@@ -572,7 +585,7 @@
       "publishedAt": "2026-12-22T07:32:43Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frz5xfhm35xgyfmkyu7xr.png",
       "readTime": "3 min read",
-      "reactions": 96
+      "reactions": 98
     },
     {
       "id": "devto-5329681",
@@ -625,19 +638,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
       "reactions": 77
-    },
-    {
-      "id": "devto-5323612",
-      "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
-      "summary": "If you have built anything with LLMs lately, you have run into three terms that always travel...",
-      "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-21T03:44:01Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6zswzs6s0vausjx7e66t.png",
-      "readTime": "12 min read",
-      "reactions": 28
     },
     {
       "id": "devto-5310272",
