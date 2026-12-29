@@ -1,11 +1,258 @@
 {
-  "updatedAt": "2026-12-29T14:33:17.290Z",
+  "updatedAt": "2026-12-29T23:05:00.936Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-51110905",
+      "title": "Why is everyone making the same game?",
+      "summary": "Discussion with 41 upvotes and 9 comments on Hacker News.",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T22:09:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 41
+    },
+    {
+      "id": "hn-51110347",
+      "title": "String operations are evil, pick a better data structure instead",
+      "summary": "Discussion with 21 upvotes and 5 comments on Hacker News.",
+      "url": "https://boppreh.com/strings",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T21:29:12.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "summary": "Discussion with 148 upvotes and 105 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T20:50:58.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 148
+    },
+    {
+      "id": "hn-51109304",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary": "Discussion with 108 upvotes and 16 comments on Hacker News.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T20:17:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 108
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four...",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51109261",
+      "title": "5.4M Solar Panels",
+      "summary": "Discussion with 56 upvotes and 15 comments on Hacker News.",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T20:13:52.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 56
+    },
+    {
+      "id": "hn-51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "summary": "Discussion with 469 upvotes and 143 comments on Hacker News.",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 469
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are kee...",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-29T19:44:30.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51108394",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "summary": "Discussion with 112 upvotes and 41 comments on Hacker News.",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T19:14:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 112
+    },
+    {
+      "id": "hn-51106581",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "summary": "Discussion with 80 upvotes and 4 comments on Hacker News.",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 80
+    },
+    {
+      "id": "hn-51106419",
+      "title": "Europe's Electricity, Live",
+      "summary": "Discussion with 506 upvotes and 212 comments on Hacker News.",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T16:56:17.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 506
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventiona...",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-29T16:17:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments....",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees...",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "Discussion with 411 upvotes and 109 comments on Hacker News.",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 411
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and w...",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51105149",
+      "title": "The next wave of software innovation will come from removing layers",
+      "summary": "Discussion with 24 upvotes and 10 comments on Hacker News.",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T15:33:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 24
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterpris...",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51104263",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "summary": "Discussion with 291 upvotes and 97 comments on Hacker News.",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-29T14:34:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 291
+    },
+    {
       "id": "hn-51104011",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "Discussion with 63 upvotes and 20 comments on Hacker News.",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "summary": "Discussion with 1429 upvotes and 731 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,72 +260,20 @@
       "publishedAt": "2026-12-29T14:16:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 63
+      "reactions": 1429
     },
     {
-      "id": "hn-51103319",
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "summary": "Discussion with 44 upvotes and 6 comments on Hacker News.",
-      "url": "https://github.com/constantterm/gln/tree/main",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-29T13:22:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 44
-    },
-    {
-      "id": "hn-51102377",
-      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-      "summary": "Discussion with 62 upvotes and 17 comments on Hacker News.",
-      "url": "https://github.com/constantterm/gln",
+      "id": "hn-51099258",
+      "title": "EWM – Emacs Wayland Manager",
+      "summary": "Discussion with 78 upvotes and 4 comments on Hacker News.",
+      "url": "https://codeberg.org/ezemtsov/ewm",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-29T11:58:22.000Z",
+      "publishedAt": "2026-12-29T05:16:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 62
-    },
-    {
-      "id": "hn-51102198",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Discussion with 324 upvotes and 189 comments on Hacker News.",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-29T11:37:46.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 324
-    },
-    {
-      "id": "hn-51101985",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Discussion with 254 upvotes and 94 comments on Hacker News.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-29T11:12:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 254
-    },
-    {
-      "id": "hn-51101836",
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "summary": "Discussion with 138 upvotes and 39 comments on Hacker News.",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T10:54:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 138
+      "reactions": 78
     },
     {
       "id": "devto-5400892",
@@ -91,33 +286,46 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 59
+      "reactions": 67
     },
     {
-      "id": "hn-51097527",
-      "title": "OpenRouter for Uncensored Models",
-      "summary": "Discussion with 513 upvotes and 176 comments on Hacker News.",
-      "url": "https://openuncensored.com",
+      "id": "hn-51098506",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "summary": "Discussion with 27 upvotes and 4 comments on Hacker News.",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "publishedAt": "2026-12-29T03:36:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 513
+      "reactions": 27
     },
     {
-      "id": "hn-51097445",
-      "title": "Removing a fraud prevention test from Claude",
-      "summary": "Discussion with 904 upvotes and 647 comments on Hacker News.",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
+      "id": "devto-5393345",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "summary": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-29T01:18:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 904
+      "publishedAt": "2026-12-29T02:15:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
+      "readTime": "8 min read",
+      "reactions": 29
+    },
+    {
+      "id": "devto-5400018",
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-29T02:07:31Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
+      "readTime": "11 min read",
+      "reactions": 26
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -131,19 +339,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51095312",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary": "Discussion with 297 upvotes and 59 comments on Hacker News.",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T22:13:22.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 297
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -172,136 +367,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in ...",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:33:01.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51093131",
-      "title": "The Mind of a DeepSeek Engineer",
-      "summary": "Discussion with 771 upvotes and 356 comments on Hacker News.",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T19:51:59.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 771
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds....",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T19:41:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51092981",
-      "title": "What will enter the public domain in 2027?",
-      "summary": "Discussion with 532 upvotes and 194 comments on Hacker News.",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T19:39:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 532
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary G...",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T19:08:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51090466",
-      "title": "Major breach of Ansible's official registry",
-      "summary": "Discussion with 624 upvotes and 176 comments on Hacker News.",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-28T17:00:54.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 624
-    },
-    {
-      "id": "hn-51090336",
-      "title": "Claymation with Three.js",
-      "summary": "Discussion with 916 upvotes and 153 comments on Hacker News.",
-      "url": "https://github.com/fournarin/claymation",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T16:52:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 916
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield...",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 ...",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further....",
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T14:04:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -312,7 +377,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 26
+      "reactions": 31
     },
     {
       "id": "devto-5388156",
@@ -325,33 +390,20 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 78
+      "reactions": 80
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"...",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
+      "id": "devto-5376311",
+      "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
+      "summary": "Hey everyone 👋,  Today's post is a little different, but it still falls into the category of my...",
+      "url": "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
       "category": "ai",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51063549",
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "summary": "Discussion with 62 upvotes and 5 comments on Hacker News.",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-26T17:03:18.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 62
+      "publishedAt": "2026-12-26T11:58:20Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgys3r8sxcmj9w3eujvar.png",
+      "readTime": "18 min read",
+      "reactions": 76
     },
     {
       "id": "devto-5370925",
@@ -406,19 +458,6 @@
       "reactions": 63
     },
     {
-      "id": "hn-51046697",
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "summary": "Discussion with 49 upvotes and 10 comments on Hacker News.",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-25T06:22:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 49
-    },
-    {
       "id": "devto-5362533",
       "title": "We're Using StoreString on the Wire Here",
       "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
@@ -429,7 +468,7 @@
       "publishedAt": "2026-12-25T00:17:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
       "readTime": "6 min read",
-      "reactions": 29
+      "reactions": 32
     },
     {
       "id": "devto-5360209",
@@ -442,7 +481,7 @@
       "publishedAt": "2026-12-24T16:12:22Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zd3unab66t93f0lurgf.png",
       "readTime": "7 min read",
-      "reactions": 30
+      "reactions": 31
     },
     {
       "id": "devto-5356216",
@@ -481,7 +520,7 @@
       "publishedAt": "2026-12-24T07:45:56Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftqd1kjmtv3kjsb7mzbf6.jpeg",
       "readTime": "2 min read",
-      "reactions": 30
+      "reactions": 31
     },
     {
       "id": "devto-5345774",
@@ -494,7 +533,7 @@
       "publishedAt": "2026-12-24T00:57:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png",
       "readTime": "8 min read",
-      "reactions": 77
+      "reactions": 78
     },
     {
       "id": "devto-5353164",
@@ -507,7 +546,7 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 84
+      "reactions": 85
     },
     {
       "id": "devto-5220621",
@@ -677,45 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "readTime": "6 min read",
       "reactions": 67
-    },
-    {
-      "id": "devto-5314049",
-      "title": "Can you prove why your AI declined a customer?",
-      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-19T18:19:54Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
-      "readTime": "4 min read",
-      "reactions": 145
-    },
-    {
-      "id": "devto-5255379",
-      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   This project is...",
-      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-19T16:13:11Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffd7g707wy5238h1413wd.png",
-      "readTime": "5 min read",
-      "reactions": 20
-    },
-    {
-      "id": "devto-5178817",
-      "title": "When Does an MLflow Span End for a Streamed Response?",
-      "summary": "My synthetic response iterator threw after its first text event. The caller caught the error. The...",
-      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-19T14:56:00Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn5fzha69yvqsv3llaqvz.jpg",
-      "readTime": "3 min read",
-      "reactions": 29
     }
   ]
 }
