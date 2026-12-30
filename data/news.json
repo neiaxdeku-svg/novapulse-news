@@ -1,11 +1,63 @@
 {
-  "updatedAt": "2026-12-29T23:05:00.936Z",
+  "updatedAt": "2026-12-30T04:56:16.113Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-51114340",
+      "title": "I Can't Afford to Quit Facebook",
+      "summary": "Discussion with 19 upvotes and 10 comments on Hacker News.",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T04:23:57.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 19
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going....",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "summary": "Discussion with 201 upvotes and 14 comments on Hacker News.",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "cybersecurity",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 201
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech....",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
       "id": "hn-51110905",
       "title": "Why is everyone making the same game?",
-      "summary": "Discussion with 41 upvotes and 9 comments on Hacker News.",
+      "summary": "Discussion with 408 upvotes and 280 comments on Hacker News.",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,12 +65,12 @@
       "publishedAt": "2026-12-29T22:09:08.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 41
+      "reactions": 408
     },
     {
       "id": "hn-51110347",
-      "title": "String operations are evil, pick a better data structure instead",
-      "summary": "Discussion with 21 upvotes and 5 comments on Hacker News.",
+      "title": "String operations are evil",
+      "summary": "Discussion with 121 upvotes and 61 comments on Hacker News.",
       "url": "https://boppreh.com/strings",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,12 +78,12 @@
       "publishedAt": "2026-12-29T21:29:12.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 121
     },
     {
       "id": "hn-51109767",
       "title": "Ask HN: Best short but information dense books?",
-      "summary": "Discussion with 148 upvotes and 105 comments on Hacker News.",
+      "summary": "Discussion with 415 upvotes and 313 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -39,12 +91,12 @@
       "publishedAt": "2026-12-29T20:50:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 148
+      "reactions": 415
     },
     {
       "id": "hn-51109304",
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "summary": "Discussion with 108 upvotes and 16 comments on Hacker News.",
+      "summary": "Discussion with 187 upvotes and 31 comments on Hacker News.",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,7 +104,7 @@
       "publishedAt": "2026-12-29T20:17:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 108
+      "reactions": 187
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -68,22 +120,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51109261",
-      "title": "5.4M Solar Panels",
-      "summary": "Discussion with 56 upvotes and 15 comments on Hacker News.",
-      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T20:13:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 56
-    },
-    {
       "id": "hn-51109070",
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "Discussion with 469 upvotes and 143 comments on Hacker News.",
+      "summary": "Discussion with 893 upvotes and 366 comments on Hacker News.",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,7 +130,7 @@
       "publishedAt": "2026-12-29T20:01:30.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 469
+      "reactions": 893
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +148,7 @@
     {
       "id": "hn-51108394",
       "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "summary": "Discussion with 112 upvotes and 41 comments on Hacker News.",
+      "summary": "Discussion with 178 upvotes and 96 comments on Hacker News.",
       "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,12 +156,25 @@
       "publishedAt": "2026-12-29T19:14:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 112
+      "reactions": 178
+    },
+    {
+      "id": "devto-5223230",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:22:09Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
+      "readTime": "9 min read",
+      "reactions": 17
     },
     {
       "id": "hn-51106581",
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "summary": "Discussion with 80 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 236 upvotes and 28 comments on Hacker News.",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,12 +182,12 @@
       "publishedAt": "2026-12-29T17:06:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 80
+      "reactions": 236
     },
     {
       "id": "hn-51106419",
       "title": "Europe's Electricity, Live",
-      "summary": "Discussion with 506 upvotes and 212 comments on Hacker News.",
+      "summary": "Discussion with 635 upvotes and 259 comments on Hacker News.",
       "url": "https://380kv.eu/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,7 +195,7 @@
       "publishedAt": "2026-12-29T16:56:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 506
+      "reactions": 635
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +239,7 @@
     {
       "id": "hn-51105330",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "Discussion with 411 upvotes and 109 comments on Hacker News.",
+      "summary": "Discussion with 484 upvotes and 123 comments on Hacker News.",
       "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,7 +247,7 @@
       "publishedAt": "2026-12-29T15:45:09.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 411
+      "reactions": 484
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -213,7 +265,7 @@
     {
       "id": "hn-51105149",
       "title": "The next wave of software innovation will come from removing layers",
-      "summary": "Discussion with 24 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 170 upvotes and 86 comments on Hacker News.",
       "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,7 +273,7 @@
       "publishedAt": "2026-12-29T15:33:56.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 24
+      "reactions": 170
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -239,7 +291,7 @@
     {
       "id": "hn-51104263",
       "title": "1700 rave tapes uploaded to the Internet Archive",
-      "summary": "Discussion with 291 upvotes and 97 comments on Hacker News.",
+      "summary": "Discussion with 421 upvotes and 132 comments on Hacker News.",
       "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -247,12 +299,12 @@
       "publishedAt": "2026-12-29T14:34:50.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 291
+      "reactions": 421
     },
     {
       "id": "hn-51104011",
       "title": "Unauthorized exfiltration from a testing environment",
-      "summary": "Discussion with 1429 upvotes and 731 comments on Hacker News.",
+      "summary": "Discussion with 1591 upvotes and 801 comments on Hacker News.",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -260,20 +312,7 @@
       "publishedAt": "2026-12-29T14:16:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1429
-    },
-    {
-      "id": "hn-51099258",
-      "title": "EWM – Emacs Wayland Manager",
-      "summary": "Discussion with 78 upvotes and 4 comments on Hacker News.",
-      "url": "https://codeberg.org/ezemtsov/ewm",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T05:16:12.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 78
+      "reactions": 1591
     },
     {
       "id": "devto-5400892",
@@ -286,12 +325,12 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 67
+      "reactions": 74
     },
     {
       "id": "hn-51098506",
       "title": "A £6 radar motion sensor that detects people through a closed door",
-      "summary": "Discussion with 27 upvotes and 4 comments on Hacker News.",
+      "summary": "Discussion with 114 upvotes and 19 comments on Hacker News.",
       "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -299,7 +338,7 @@
       "publishedAt": "2026-12-29T03:36:59.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 27
+      "reactions": 114
     },
     {
       "id": "devto-5393345",
@@ -312,7 +351,7 @@
       "publishedAt": "2026-12-29T02:15:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
       "readTime": "8 min read",
-      "reactions": 29
+      "reactions": 30
     },
     {
       "id": "devto-5400018",
@@ -325,7 +364,7 @@
       "publishedAt": "2026-12-29T02:07:31Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
       "readTime": "11 min read",
-      "reactions": 26
+      "reactions": 27
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -341,32 +380,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds....",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is sep...",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T21:24:37.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -377,7 +390,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 31
+      "reactions": 35
     },
     {
       "id": "devto-5388156",
@@ -390,7 +403,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 80
+      "reactions": 84
     },
     {
       "id": "devto-5376311",
@@ -456,6 +469,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fehtqnmsjaolj5i21af9w.png",
       "readTime": "3 min read",
       "reactions": 63
+    },
+    {
+      "id": "devto-5302887",
+      "title": "Connecting Women's Health Signals with Presage SmartSpectra",
+      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I Built   A...",
+      "url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-25T06:30:39Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdrtve2hvwy1txoz7p36s.jpg",
+      "readTime": "6 min read",
+      "reactions": 15
     },
     {
       "id": "devto-5362533",
@@ -690,32 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
       "readTime": "4 min read",
       "reactions": 91
-    },
-    {
-      "id": "devto-5315636",
-      "title": "To Ship or Not to Ship... Not Quite",
-      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return...",
-      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-20T01:02:25Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
-      "readTime": "10 min read",
-      "reactions": 68
-    },
-    {
-      "id": "devto-5315522",
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-20T00:19:07Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
-      "readTime": "6 min read",
-      "reactions": 67
     }
   ]
 }
