@@ -1,71 +1,279 @@
 {
-  "updatedAt": "2026-12-30T13:40:02.647Z",
+  "updatedAt": "2026-12-30T23:55:42.381Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51118354",
-      "title": "The end of coding, and the beginning of doing",
-      "summary": "Discussion with 24 upvotes and 20 comments on Hacker News.",
-      "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+      "id": "hn-51125868",
+      "title": "How to Install Anubis on SteamOS",
+      "summary": "Discussion with 25 upvotes and 10 comments on Hacker News.",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-30T12:57:39.000Z",
+      "publishedAt": "2026-12-30T23:00:52.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 24
+      "reactions": 25
     },
     {
-      "id": "hn-51117176",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "summary": "Discussion with 110 upvotes and 72 comments on Hacker News.",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "id": "hn-51125724",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "summary": "Discussion with 139 upvotes and 42 comments on Hacker News.",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 139
+    },
+    {
+      "id": "hn-51125566",
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "summary": "Discussion with 59 upvotes and 15 comments on Hacker News.",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 59
+    },
+    {
+      "id": "hn-51125217",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "Discussion with 106 upvotes and 28 comments on Hacker News.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T22:10:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 106
+    },
+    {
+      "id": "hn-51125212",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary": "Discussion with 63 upvotes and 10 comments on Hacker News.",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T22:09:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 63
+    },
+    {
+      "id": "hn-51125003",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "summary": "Discussion with 95 upvotes and 24 comments on Hacker News.",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T21:55:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 95
+    },
+    {
+      "id": "hn-51123718",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "summary": "Discussion with 267 upvotes and 102 comments on Hacker News.",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T20:12:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 267
+    },
+    {
+      "id": "hn-51123381",
+      "title": "Terminal Graphics Kit",
+      "summary": "Discussion with 85 upvotes and 42 comments on Hacker News.",
+      "url": "https://www.tgk.dev/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T19:51:05.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 85
+    },
+    {
+      "id": "hn-51123175",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "summary": "Discussion with 79 upvotes and 49 comments on Hacker News.",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T19:38:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 79
+    },
+    {
+      "id": "hn-51122861",
+      "title": "My Dinner with Rasputin (1924)",
+      "summary": "Discussion with 52 upvotes and 18 comments on Hacker News.",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T19:16:23.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 52
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Is Kalshi stacked against the little guy?",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge....",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "devto-5406508",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀                     ...",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-30T17:22:49Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
+      "readTime": "6 min read",
+      "reactions": 58
+    },
+    {
+      "id": "hn-51121362",
+      "title": "Down the USB-C rabbit hole",
+      "summary": "Discussion with 281 upvotes and 168 comments on Hacker News.",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 281
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of ...",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
       "category": "cybersecurity",
-      "publishedAt": "2026-12-30T10:37:45.000Z",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 110
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
-      "id": "hn-51115843",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "summary": "Discussion with 109 upvotes and 39 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "id": "hn-51120999",
+      "title": "Ladybird is now available for Windows",
+      "summary": "Discussion with 839 upvotes and 423 comments on Hacker News.",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 839
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027....",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "hn-51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Discussion with 651 upvotes and 135 comments on Hacker News.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 651
+    },
+    {
+      "id": "hn-51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "Discussion with 351 upvotes and 115 comments on Hacker News.",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 109
+      "reactions": 351
     },
     {
-      "id": "hn-51115249",
-      "title": "Beating Neural Nets with Code",
-      "summary": "Discussion with 168 upvotes and 63 comments on Hacker News.",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-30T06:35:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 168
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you. ...",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T15:43:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
-      "id": "hn-51114459",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "Discussion with 780 upvotes and 304 comments on Hacker News.",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away....",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
       "category": "ai",
-      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 780
+      "readTime": "5 min read",
+      "reactions": 100
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 se...",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "startups",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -81,19 +289,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51111927",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "summary": "Discussion with 315 upvotes and 26 comments on Hacker News.",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "cybersecurity",
-      "publishedAt": "2026-12-29T23:33:38.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 315
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech....",
@@ -107,19 +302,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51109767",
-      "title": "Ask HN: Best short but information dense books?",
-      "summary": "Discussion with 659 upvotes and 443 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T20:50:58.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 659
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four...",
@@ -131,19 +313,6 @@
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
-    },
-    {
-      "id": "hn-51109070",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "Discussion with 1213 upvotes and 535 comments on Hacker News.",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T20:01:30.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1213
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -169,7 +338,7 @@
       "publishedAt": "2026-12-29T18:33:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
       "readTime": "2 min read",
-      "reactions": 50
+      "reactions": 54
     },
     {
       "id": "devto-5223230",
@@ -182,124 +351,7 @@
       "publishedAt": "2026-12-29T18:22:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "9 min read",
-      "reactions": 30
-    },
-    {
-      "id": "hn-51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "summary": "Discussion with 342 upvotes and 54 comments on Hacker News.",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T17:06:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 342
-    },
-    {
-      "id": "hn-51106419",
-      "title": "Europe's Electricity, Live",
-      "summary": "Discussion with 806 upvotes and 371 comments on Hacker News.",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T16:56:17.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 806
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventiona...",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-29T16:17:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments....",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-29T16:05:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees...",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and w...",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51105149",
-      "title": "The next wave of software innovation will come from removing layers",
-      "summary": "Discussion with 330 upvotes and 203 comments on Hacker News.",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T15:33:56.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 330
-    },
-    {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterpris...",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "startups",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51102019",
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "summary": "Discussion with 59 upvotes and 34 comments on Hacker News.",
-      "url": "https://danluu.com/nothing-works/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T11:16:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 59
+      "reactions": 39
     },
     {
       "id": "devto-5400892",
@@ -312,7 +364,7 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 79
+      "reactions": 96
     },
     {
       "id": "devto-5393345",
@@ -338,33 +390,20 @@
       "publishedAt": "2026-12-29T02:07:31Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
       "readTime": "11 min read",
-      "reactions": 29
+      "reactions": 31
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber thre...",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
-      "id": "hn-51090202",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "summary": "Discussion with 514 upvotes and 339 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51090202",
+      "id": "hn-51095175",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "summary": "Discussion with 24 upvotes and 1 comments on Hacker News.",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-28T16:44:20.000Z",
+      "publishedAt": "2026-12-28T22:04:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 514
+      "reactions": 24
     },
     {
       "id": "devto-5386115",
@@ -377,7 +416,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 44
+      "reactions": 45
     },
     {
       "id": "devto-5388156",
@@ -390,33 +429,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 86
-    },
-    {
-      "id": "hn-51076195",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "summary": "Discussion with 50 upvotes and 9 comments on Hacker News.",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2026-12-27T17:39:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 50
-    },
-    {
-      "id": "hn-51073518",
-      "title": "Ttf.wtf – Lying with Ligatures",
-      "summary": "Discussion with 64 upvotes and 33 comments on Hacker News.",
-      "url": "https://ttf.wtf/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-27T13:18:52.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 64
+      "reactions": 85
     },
     {
       "id": "devto-5376311",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-25T19:40:55Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fmulti-agent-loop-gemma4-local-iterations%2Fmain%2Fdocs%2Fdevto-cover.47f9238d.jpg",
       "readTime": "7 min read",
-      "reactions": 25
+      "reactions": 26
     },
     {
       "id": "devto-5220641",
@@ -572,7 +585,7 @@
       "publishedAt": "2026-12-24T00:32:37Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp",
       "readTime": "10 min read",
-      "reactions": 85
+      "reactions": 86
     },
     {
       "id": "devto-5220621",
@@ -703,19 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png",
       "readTime": "4 min read",
       "reactions": 77
-    },
-    {
-      "id": "devto-5310272",
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-20T13:51:21Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
-      "readTime": "4 min read",
-      "reactions": 91
     }
   ]
 }
