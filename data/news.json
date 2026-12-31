@@ -1,24 +1,50 @@
 {
-  "updatedAt": "2026-12-30T23:55:42.381Z",
+  "updatedAt": "2026-12-31T04:59:31.063Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51125868",
-      "title": "How to Install Anubis on SteamOS",
-      "summary": "Discussion with 25 upvotes and 10 comments on Hacker News.",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "id": "hn-51128612",
+      "title": "Request Your Claude Data",
+      "summary": "Discussion with 7 upvotes and 0 comments on Hacker News.",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-31T04:22:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 7
+    },
+    {
+      "id": "hn-51127216",
+      "title": "Computer, Please",
+      "summary": "Discussion with 87 upvotes and 32 comments on Hacker News.",
+      "url": "https://computerplease.dev/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-30T23:00:52.000Z",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 25
+      "reactions": 87
+    },
+    {
+      "id": "hn-51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Discussion with 269 upvotes and 69 comments on Hacker News.",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-31T01:14:32.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 269
     },
     {
       "id": "hn-51125724",
       "title": "NIST – Cryptographic Algorithm Transitions",
-      "summary": "Discussion with 139 upvotes and 42 comments on Hacker News.",
+      "summary": "Discussion with 437 upvotes and 275 comments on Hacker News.",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,38 +52,25 @@
       "publishedAt": "2026-12-30T22:47:32.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 139
+      "reactions": 437
     },
     {
-      "id": "hn-51125566",
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "summary": "Discussion with 59 upvotes and 15 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.40127",
+      "id": "hn-51125610",
+      "title": "Running Windows NT on a PlayStation 2",
+      "summary": "Discussion with 64 upvotes and 42 comments on Hacker News.",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 59
-    },
-    {
-      "id": "hn-51125217",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "summary": "Discussion with 106 upvotes and 28 comments on Hacker News.",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-30T22:10:02.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 106
+      "reactions": 64
     },
     {
       "id": "hn-51125212",
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "summary": "Discussion with 63 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 135 upvotes and 43 comments on Hacker News.",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,25 +78,12 @@
       "publishedAt": "2026-12-30T22:09:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 63
-    },
-    {
-      "id": "hn-51125003",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "summary": "Discussion with 95 upvotes and 24 comments on Hacker News.",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-30T21:55:29.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 95
+      "reactions": 135
     },
     {
       "id": "hn-51123718",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "summary": "Discussion with 267 upvotes and 102 comments on Hacker News.",
+      "title": "RSS is the modern web at a more sensible pace",
+      "summary": "Discussion with 364 upvotes and 139 comments on Hacker News.",
       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -91,46 +91,20 @@
       "publishedAt": "2026-12-30T20:12:23.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 267
+      "reactions": 364
     },
     {
-      "id": "hn-51123381",
-      "title": "Terminal Graphics Kit",
-      "summary": "Discussion with 85 upvotes and 42 comments on Hacker News.",
-      "url": "https://www.tgk.dev/",
+      "id": "hn-51122603",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "summary": "Discussion with 73 upvotes and 26 comments on Hacker News.",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-30T19:51:05.000Z",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 85
-    },
-    {
-      "id": "hn-51123175",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "summary": "Discussion with 79 upvotes and 49 comments on Hacker News.",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-30T19:38:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 79
-    },
-    {
-      "id": "hn-51122861",
-      "title": "My Dinner with Rasputin (1924)",
-      "summary": "Discussion with 52 upvotes and 18 comments on Hacker News.",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-30T19:16:23.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 52
+      "reactions": 73
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -156,12 +130,12 @@
       "publishedAt": "2026-12-30T17:22:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
       "readTime": "6 min read",
-      "reactions": 58
+      "reactions": 82
     },
     {
       "id": "hn-51121362",
       "title": "Down the USB-C rabbit hole",
-      "summary": "Discussion with 281 upvotes and 168 comments on Hacker News.",
+      "summary": "Discussion with 368 upvotes and 224 comments on Hacker News.",
       "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,7 +143,7 @@
       "publishedAt": "2026-12-30T17:21:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 281
+      "reactions": 368
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -187,7 +161,7 @@
     {
       "id": "hn-51120999",
       "title": "Ladybird is now available for Windows",
-      "summary": "Discussion with 839 upvotes and 423 comments on Hacker News.",
+      "summary": "Discussion with 1021 upvotes and 479 comments on Hacker News.",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -195,7 +169,7 @@
       "publishedAt": "2026-12-30T16:50:14.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 839
+      "reactions": 1021
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -211,9 +185,22 @@
       "reactions": 100
     },
     {
+      "id": "hn-51120890",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "summary": "Discussion with 265 upvotes and 120 comments on Hacker News.",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 265
+    },
+    {
       "id": "hn-51120884",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "Discussion with 651 upvotes and 135 comments on Hacker News.",
+      "summary": "Discussion with 870 upvotes and 187 comments on Hacker News.",
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -221,12 +208,12 @@
       "publishedAt": "2026-12-30T16:38:29.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 651
+      "reactions": 870
     },
     {
       "id": "hn-51120843",
       "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "Discussion with 351 upvotes and 115 comments on Hacker News.",
+      "summary": "Discussion with 467 upvotes and 145 comments on Hacker News.",
       "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -234,7 +221,7 @@
       "publishedAt": "2026-12-30T16:34:35.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 351
+      "reactions": 467
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -274,6 +261,19 @@
       "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80",
       "readTime": "5 min read",
       "reactions": 100
+    },
+    {
+      "id": "hn-51116563",
+      "title": "Why I love Julia",
+      "summary": "Discussion with 98 upvotes and 39 comments on Hacker News.",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T09:22:20.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 98
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-29T18:22:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "9 min read",
-      "reactions": 39
+      "reactions": 41
     },
     {
       "id": "devto-5400892",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 96
+      "reactions": 104
     },
     {
       "id": "devto-5393345",
@@ -377,7 +377,7 @@
       "publishedAt": "2026-12-29T02:15:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
       "readTime": "8 min read",
-      "reactions": 31
+      "reactions": 33
     },
     {
       "id": "devto-5400018",
@@ -393,19 +393,6 @@
       "reactions": 31
     },
     {
-      "id": "hn-51095175",
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "summary": "Discussion with 24 upvotes and 1 comments on Hacker News.",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T22:04:32.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 24
-    },
-    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -416,7 +403,33 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 45
+      "reactions": 46
+    },
+    {
+      "id": "hn-51081645",
+      "title": "What's Under VLC's Santa Hat?",
+      "summary": "Discussion with 35 upvotes and 17 comments on Hacker News.",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T04:06:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 35
+    },
+    {
+      "id": "devto-5390017",
+      "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+      "summary": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
+      "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-28T03:42:10Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j1t65wktz506zz81sxl.png",
+      "readTime": "3 min read",
+      "reactions": 58
     },
     {
       "id": "devto-5388156",
@@ -546,7 +559,7 @@
       "publishedAt": "2026-12-24T11:50:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf9bth32911i0tsm4a3l.jpg",
       "readTime": "6 min read",
-      "reactions": 25
+      "reactions": 26
     },
     {
       "id": "devto-5356065",
@@ -664,19 +677,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frz5xfhm35xgyfmkyu7xr.png",
       "readTime": "3 min read",
       "reactions": 98
-    },
-    {
-      "id": "devto-5329681",
-      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge  I put my phone on the microwave's shelf,...",
-      "url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-21T14:44:27Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fraw.githubusercontent.com%2FLabreo%2Frattle%2Fmain%2Fdocs%2Fpost%2Fimg%2Fcover.gif",
-      "readTime": "16 min read",
-      "reactions": 40
     },
     {
       "id": "devto-5329643",
