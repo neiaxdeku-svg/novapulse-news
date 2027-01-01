@@ -1,24 +1,63 @@
 {
-  "updatedAt": "2026-12-31T23:09:39.276Z",
+  "updatedAt": "2027-01-01T05:22:53.272Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51139671",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "summary": "Discussion with 17 upvotes and 6 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "id": "hn-51142878",
+      "title": "The Joy of Kintsugi",
+      "summary": "Discussion with 20 upvotes and 1 comments on Hacker News.",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-31T22:33:02.000Z",
+      "publishedAt": "2027-01-01T04:28:53.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 17
+      "reactions": 20
+    },
+    {
+      "id": "hn-51141224",
+      "title": "Keeping SSH keys off my laptop",
+      "summary": "Discussion with 47 upvotes and 9 comments on Hacker News.",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T01:13:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 47
+    },
+    {
+      "id": "hn-51140829",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "summary": "Discussion with 78 upvotes and 31 comments on Hacker News.",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-01T00:33:49.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 78
+    },
+    {
+      "id": "tc-aHR0cHM6Ly90ZWNo",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too....",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "category": "ai",
+      "publishedAt": "2027-01-01T00:27:13.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "5 min read",
+      "reactions": 100
     },
     {
       "id": "hn-51139625",
       "title": "Open Problems in History",
-      "summary": "Discussion with 19 upvotes and 3 comments on Hacker News.",
+      "summary": "Discussion with 124 upvotes and 40 comments on Hacker News.",
       "url": "https://historyproblems.com/about",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,38 +65,25 @@
       "publishedAt": "2026-12-31T22:28:34.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 19
+      "reactions": 124
     },
     {
-      "id": "hn-51139415",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "Discussion with 36 upvotes and 15 comments on Hacker News.",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-31T22:05:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 36
-    },
-    {
-      "id": "hn-51138850",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "summary": "Discussion with 206 upvotes and 88 comments on Hacker News.",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "id": "hn-51139122",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "summary": "Discussion with 24 upvotes and 0 comments on Hacker News.",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-31T21:12:35.000Z",
+      "publishedAt": "2026-12-31T21:37:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 206
+      "reactions": 24
     },
     {
       "id": "hn-51138528",
       "title": "Grok 5",
-      "summary": "Discussion with 476 upvotes and 339 comments on Hacker News.",
+      "summary": "Discussion with 839 upvotes and 604 comments on Hacker News.",
       "url": "https://spacexsi.com/news/grok-5",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,20 +91,7 @@
       "publishedAt": "2026-12-31T20:43:39.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 476
-    },
-    {
-      "id": "hn-51138194",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary": "Discussion with 40 upvotes and 8 comments on Hacker News.",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T20:11:10.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 40
+      "reactions": 839
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -94,22 +107,48 @@
       "reactions": 100
     },
     {
-      "id": "hn-51137522",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "summary": "Discussion with 79 upvotes and 11 comments on Hacker News.",
-      "url": "https://orlp.net/blog/anchorsort/",
+      "id": "hn-51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary": "Discussion with 98 upvotes and 5 comments on Hacker News.",
+      "url": "https://thelastshelf.org/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-31T19:20:25.000Z",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 79
+      "reactions": 98
+    },
+    {
+      "id": "hn-51137210",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "summary": "Discussion with 50 upvotes and 30 comments on Hacker News.",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 50
+    },
+    {
+      "id": "hn-51136895",
+      "title": "Bliss lies on the other side of boredom",
+      "summary": "Discussion with 22 upvotes and 0 comments on Hacker News.",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-31T18:36:08.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 22
     },
     {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Discussion with 407 upvotes and 84 comments on Hacker News.",
+      "summary": "Discussion with 708 upvotes and 177 comments on Hacker News.",
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,7 +156,7 @@
       "publishedAt": "2026-12-31T18:35:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 407
+      "reactions": 708
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -146,22 +185,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51135159",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "summary": "Discussion with 135 upvotes and 37 comments on Hacker News.",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T16:39:45.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 135
-    },
-    {
       "id": "hn-51134890",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "Discussion with 539 upvotes and 518 comments on Hacker News.",
+      "summary": "Discussion with 776 upvotes and 596 comments on Hacker News.",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,7 +195,7 @@
       "publishedAt": "2026-12-31T16:22:24.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 539
+      "reactions": 776
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -185,19 +211,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51134572",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "summary": "Discussion with 11 upvotes and 0 comments on Hacker News.",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T16:03:25.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 11
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
       "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year....",
@@ -211,43 +224,17 @@
       "reactions": 100
     },
     {
-      "id": "hn-51133672",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "summary": "Discussion with 1239 upvotes and 439 comments on Hacker News.",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "id": "hn-51133319",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "summary": "Discussion with 24 upvotes and 4 comments on Hacker News.",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "publishedAt": "2026-12-31T14:36:05.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 1239
-    },
-    {
-      "id": "hn-51132881",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "summary": "Discussion with 234 upvotes and 142 comments on Hacker News.",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T14:04:36.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 234
-    },
-    {
-      "id": "hn-51131787",
-      "title": "Performance Prompts",
-      "summary": "Discussion with 288 upvotes and 51 comments on Hacker News.",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T12:15:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 288
+      "reactions": 24
     },
     {
       "id": "devto-5423627",
@@ -263,6 +250,19 @@
       "reactions": 36
     },
     {
+      "id": "hn-51130998",
+      "title": "The Art of Spying",
+      "summary": "Discussion with 13 upvotes and 0 comments on Hacker News.",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-31T10:40:51.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 13
+    },
+    {
       "id": "devto-5421481",
       "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
       "summary": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
@@ -274,6 +274,19 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2c8e4pbopfai6y1hv75o.png",
       "readTime": "2 min read",
       "reactions": 45
+    },
+    {
+      "id": "hn-51124141",
+      "title": "TinyGo on a Macintosh Plus",
+      "summary": "Discussion with 7 upvotes and 0 comments on Hacker News.",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T20:44:14.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 7
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -299,7 +312,7 @@
       "publishedAt": "2026-12-30T17:22:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
       "readTime": "6 min read",
-      "reactions": 107
+      "reactions": 113
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -341,19 +354,6 @@
       "reactions": 100
     },
     {
-      "id": "tc-aHR0cHM6Ly90ZWNo",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away....",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com",
-      "category": "ai",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "5 min read",
-      "reactions": 100
-    },
-    {
       "id": "devto-5407718",
       "title": "OpenAI's researchers couldn't say what their own AI agents decided",
       "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
@@ -380,19 +380,6 @@
       "reactions": 53
     },
     {
-      "id": "hn-51105134",
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "summary": "Discussion with 24 upvotes and 6 comments on Hacker News.",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-29T15:33:06.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 24
-    },
-    {
       "id": "devto-5400892",
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
@@ -403,7 +390,7 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 122
+      "reactions": 126
     },
     {
       "id": "devto-5393345",
@@ -455,7 +442,20 @@
       "publishedAt": "2026-12-28T03:42:10Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j1t65wktz506zz81sxl.png",
       "readTime": "3 min read",
-      "reactions": 66
+      "reactions": 68
+    },
+    {
+      "id": "hn-51081370",
+      "title": "1950s television – 6 channels, live streaming",
+      "summary": "Discussion with 14 upvotes and 3 comments on Hacker News.",
+      "url": "https://1950stelevision.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T03:33:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 14
     },
     {
       "id": "devto-5388156",
@@ -468,7 +468,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 93
+      "reactions": 96
     },
     {
       "id": "devto-5376311",
