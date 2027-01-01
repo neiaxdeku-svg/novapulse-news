@@ -1,45 +1,97 @@
 {
-  "updatedAt": "2027-01-01T05:22:53.272Z",
+  "updatedAt": "2027-01-01T14:30:03.016Z",
   "totalArticles": 55,
   "articles": [
     {
-      "id": "hn-51142878",
-      "title": "The Joy of Kintsugi",
-      "summary": "Discussion with 20 upvotes and 1 comments on Hacker News.",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "id": "hn-51146184",
+      "title": "localhost has automatic subdomains",
+      "summary": "Discussion with 140 upvotes and 39 comments on Hacker News.",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 140
+    },
+    {
+      "id": "hn-51146010",
+      "title": "How not to release historic source code (2024)",
+      "summary": "Discussion with 39 upvotes and 12 comments on Hacker News.",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2027-01-01T04:28:53.000Z",
+      "publishedAt": "2027-01-01T12:23:28.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 20
+      "reactions": 39
     },
     {
-      "id": "hn-51141224",
-      "title": "Keeping SSH keys off my laptop",
-      "summary": "Discussion with 47 upvotes and 9 comments on Hacker News.",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "id": "hn-51145835",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "summary": "Discussion with 134 upvotes and 77 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2027-01-01T01:13:03.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "category": "ai",
+      "publishedAt": "2027-01-01T12:02:37.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
+      "reactions": 134
+    },
+    {
+      "id": "devto-5427763",
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "summary": "Every green dashboard is a polite lie until you check whether the river moved.   ☕ A quick note...",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2027-01-01T10:39:00Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
+      "readTime": "6 min read",
       "reactions": 47
     },
     {
-      "id": "hn-51140829",
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "summary": "Discussion with 78 upvotes and 31 comments on Hacker News.",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "id": "hn-51144190",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "Discussion with 173 upvotes and 52 comments on Hacker News.",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T08:13:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 173
+    },
+    {
+      "id": "hn-51143884",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "Discussion with 698 upvotes and 159 comments on Hacker News.",
+      "url": "https://github.com/openai/codex/issues/71902",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2027-01-01T00:33:49.000Z",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 78
+      "reactions": 698
+    },
+    {
+      "id": "hn-51143406",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "summary": "Discussion with 326 upvotes and 99 comments on Hacker News.",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-01T05:54:22.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 326
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -55,22 +107,22 @@
       "reactions": 100
     },
     {
-      "id": "hn-51139625",
-      "title": "Open Problems in History",
-      "summary": "Discussion with 124 upvotes and 40 comments on Hacker News.",
-      "url": "https://historyproblems.com/about",
+      "id": "hn-51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "summary": "Discussion with 764 upvotes and 561 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "dev",
-      "publishedAt": "2026-12-31T22:28:34.000Z",
+      "publishedAt": "2026-12-31T22:33:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 124
+      "reactions": 764
     },
     {
       "id": "hn-51139122",
       "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "summary": "Discussion with 24 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 139 upvotes and 22 comments on Hacker News.",
       "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -78,20 +130,7 @@
       "publishedAt": "2026-12-31T21:37:17.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 24
-    },
-    {
-      "id": "hn-51138528",
-      "title": "Grok 5",
-      "summary": "Discussion with 839 upvotes and 604 comments on Hacker News.",
-      "url": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T20:43:39.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 839
+      "reactions": 139
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -109,7 +148,7 @@
     {
       "id": "hn-51137492",
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "Discussion with 98 upvotes and 5 comments on Hacker News.",
+      "summary": "Discussion with 769 upvotes and 168 comments on Hacker News.",
       "url": "https://thelastshelf.org/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -117,12 +156,12 @@
       "publishedAt": "2026-12-31T19:19:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 98
+      "reactions": 769
     },
     {
       "id": "hn-51137210",
       "title": "Optimus Gen 3 plays soccer [video]",
-      "summary": "Discussion with 50 upvotes and 30 comments on Hacker News.",
+      "summary": "Discussion with 206 upvotes and 281 comments on Hacker News.",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,12 +169,12 @@
       "publishedAt": "2026-12-31T19:00:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 50
+      "reactions": 206
     },
     {
       "id": "hn-51136895",
       "title": "Bliss lies on the other side of boredom",
-      "summary": "Discussion with 22 upvotes and 0 comments on Hacker News.",
+      "summary": "Discussion with 192 upvotes and 38 comments on Hacker News.",
       "url": "https://www.henrikkarlsson.xyz/p/boredom",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,12 +182,12 @@
       "publishedAt": "2026-12-31T18:36:08.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 22
+      "reactions": 192
     },
     {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Discussion with 708 upvotes and 177 comments on Hacker News.",
+      "summary": "Discussion with 943 upvotes and 241 comments on Hacker News.",
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,7 +195,7 @@
       "publishedAt": "2026-12-31T18:35:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 708
+      "reactions": 943
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -185,19 +224,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51134890",
-      "title": "Claude Sift Beacon Evidence",
-      "summary": "Discussion with 776 upvotes and 596 comments on Hacker News.",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-31T16:22:24.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 776
-    },
-    {
       "id": "tc-aHR0cHM6Ly90ZWNo",
       "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants....",
@@ -224,19 +250,6 @@
       "reactions": 100
     },
     {
-      "id": "hn-51133319",
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "summary": "Discussion with 24 upvotes and 4 comments on Hacker News.",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-31T14:36:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 24
-    },
-    {
       "id": "devto-5423627",
       "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
       "summary": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
@@ -247,20 +260,7 @@
       "publishedAt": "2026-12-31T11:12:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepyfvp5t7483apsmqkcn.png",
       "readTime": "6 min read",
-      "reactions": 36
-    },
-    {
-      "id": "hn-51130998",
-      "title": "The Art of Spying",
-      "summary": "Discussion with 13 upvotes and 0 comments on Hacker News.",
-      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-31T10:40:51.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 13
+      "reactions": 40
     },
     {
       "id": "devto-5421481",
@@ -273,20 +273,7 @@
       "publishedAt": "2026-12-31T06:17:41Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2c8e4pbopfai6y1hv75o.png",
       "readTime": "2 min read",
-      "reactions": 45
-    },
-    {
-      "id": "hn-51124141",
-      "title": "TinyGo on a Macintosh Plus",
-      "summary": "Discussion with 7 upvotes and 0 comments on Hacker News.",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-30T20:44:14.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 7
+      "reactions": 46
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -312,7 +299,7 @@
       "publishedAt": "2026-12-30T17:22:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
       "readTime": "6 min read",
-      "reactions": 113
+      "reactions": 115
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -354,6 +341,45 @@
       "reactions": 100
     },
     {
+      "id": "hn-51114742",
+      "title": "Lisp Interpreter in SQL (2025)",
+      "summary": "Discussion with 26 upvotes and 0 comments on Hacker News.",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T05:17:55.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
+      "id": "hn-51114427",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "summary": "Discussion with 115 upvotes and 43 comments on Hacker News.",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-30T04:35:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 115
+    },
+    {
+      "id": "devto-5409740",
+      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+      "summary": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…",
+      "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-30T00:47:42Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fc366631c-f2a9-4ef7-80ee-9f8ad145b0c5%2Fpublic",
+      "readTime": "7 min read",
+      "reactions": 24
+    },
+    {
       "id": "devto-5407718",
       "title": "OpenAI's researchers couldn't say what their own AI agents decided",
       "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
@@ -364,7 +390,7 @@
       "publishedAt": "2026-12-29T18:33:13Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
       "readTime": "2 min read",
-      "reactions": 66
+      "reactions": 67
     },
     {
       "id": "devto-5223230",
@@ -377,7 +403,7 @@
       "publishedAt": "2026-12-29T18:22:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "9 min read",
-      "reactions": 53
+      "reactions": 55
     },
     {
       "id": "devto-5400892",
@@ -390,7 +416,7 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 126
+      "reactions": 127
     },
     {
       "id": "devto-5393345",
@@ -403,7 +429,7 @@
       "publishedAt": "2026-12-29T02:15:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
       "readTime": "8 min read",
-      "reactions": 35
+      "reactions": 36
     },
     {
       "id": "devto-5400018",
@@ -419,6 +445,19 @@
       "reactions": 32
     },
     {
+      "id": "hn-51096376",
+      "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+      "summary": "Discussion with 9 upvotes and 1 comments on Hacker News.",
+      "url": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-28T23:34:29.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 9
+    },
+    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -429,7 +468,20 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 53
+      "reactions": 54
+    },
+    {
+      "id": "devto-5393200",
+      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+      "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
+      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2026-12-28T09:43:40Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg",
+      "readTime": "8 min read",
+      "reactions": 24
     },
     {
       "id": "devto-5390017",
@@ -442,20 +494,7 @@
       "publishedAt": "2026-12-28T03:42:10Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j1t65wktz506zz81sxl.png",
       "readTime": "3 min read",
-      "reactions": 68
-    },
-    {
-      "id": "hn-51081370",
-      "title": "1950s television – 6 channels, live streaming",
-      "summary": "Discussion with 14 upvotes and 3 comments on Hacker News.",
-      "url": "https://1950stelevision.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T03:33:53.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 14
+      "reactions": 73
     },
     {
       "id": "devto-5388156",
@@ -468,7 +507,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 96
+      "reactions": 98
     },
     {
       "id": "devto-5376311",
@@ -507,7 +546,7 @@
       "publishedAt": "2026-12-25T14:56:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl4z4yrat2wkr49j3w84r.jpg",
       "readTime": "4 min read",
-      "reactions": 22
+      "reactions": 23
     },
     {
       "id": "devto-5367613",
@@ -677,45 +716,6 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3pf5qwzuzgyeraal3lzo.png",
       "readTime": "5 min read",
       "reactions": 13
-    },
-    {
-      "id": "devto-5325484",
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-22T13:28:59Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png",
-      "readTime": "11 min read",
-      "reactions": 91
-    },
-    {
-      "id": "devto-5336007",
-      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
-      "summary": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
-      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-22T07:34:50Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png",
-      "readTime": "9 min read",
-      "reactions": 98
-    },
-    {
-      "id": "devto-5333073",
-      "title": "How Much AI Does a Toaster Actually Need?",
-      "summary": "In Poland, Christmas is a pretty big deal, and naturally, that means buying presents for everyone....",
-      "url": "https://dev.to/sylwia-lask/how-much-ai-does-a-toaster-actually-need-4h5m",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-22T07:32:43Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frz5xfhm35xgyfmkyu7xr.png",
-      "readTime": "3 min read",
-      "reactions": 98
     }
   ]
 }
