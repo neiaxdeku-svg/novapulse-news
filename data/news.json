@@ -1,11 +1,76 @@
 {
-  "updatedAt": "2027-01-01T23:15:11.596Z",
+  "updatedAt": "2027-01-02T04:51:45.459Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-51156201",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "summary": "Discussion with 5 upvotes and 1 comments on Hacker News.",
+      "url": "https://ghost.hack.build",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 5
+    },
+    {
+      "id": "hn-51155532",
+      "title": "Stewart Brand has died",
+      "summary": "Discussion with 183 upvotes and 34 comments on Hacker News.",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 183
+    },
+    {
+      "id": "hn-51155182",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "summary": "Discussion with 173 upvotes and 83 comments on Hacker News.",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T01:59:26.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 173
+    },
+    {
+      "id": "hn-51154827",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "Discussion with 112 upvotes and 45 comments on Hacker News.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 112
+    },
+    {
+      "id": "hn-51154626",
+      "title": "OpenAudible has been discontinued",
+      "summary": "Discussion with 58 upvotes and 28 comments on Hacker News.",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T00:52:42.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 58
+    },
+    {
       "id": "hn-51153027",
       "title": "Is there anything left in the dream of cold fusion?",
-      "summary": "Discussion with 19 upvotes and 10 comments on Hacker News.",
+      "summary": "Discussion with 81 upvotes and 129 comments on Hacker News.",
       "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,38 +78,12 @@
       "publishedAt": "2027-01-01T22:25:11.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 19
-    },
-    {
-      "id": "hn-51152947",
-      "title": "Weirdstuff Warehouse Reopens",
-      "summary": "Discussion with 20 upvotes and 4 comments on Hacker News.",
-      "url": "https://weirdstuff.com/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T22:17:40.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 20
-    },
-    {
-      "id": "hn-51152127",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "summary": "Discussion with 1 upvotes and 0 comments on Hacker News.",
-      "url": "https://www.heliosinc.ai/engineer",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T21:00:50.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 1
+      "reactions": 81
     },
     {
       "id": "hn-51152038",
       "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "Discussion with 75 upvotes and 18 comments on Hacker News.",
+      "summary": "Discussion with 180 upvotes and 31 comments on Hacker News.",
       "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,12 +91,12 @@
       "publishedAt": "2027-01-01T20:54:03.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 75
+      "reactions": 180
     },
     {
       "id": "hn-51151577",
       "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "summary": "Discussion with 103 upvotes and 23 comments on Hacker News.",
+      "summary": "Discussion with 190 upvotes and 62 comments on Hacker News.",
       "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -65,20 +104,7 @@
       "publishedAt": "2027-01-01T20:14:16.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 103
-    },
-    {
-      "id": "hn-51150413",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "Discussion with 266 upvotes and 74 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T18:48:35.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 266
+      "reactions": 190
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -96,7 +122,7 @@
     {
       "id": "hn-51148915",
       "title": "TRELLIS.3",
-      "summary": "Discussion with 588 upvotes and 191 comments on Hacker News.",
+      "summary": "Discussion with 740 upvotes and 243 comments on Hacker News.",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -104,7 +130,7 @@
       "publishedAt": "2027-01-01T17:06:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 588
+      "reactions": 740
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,22 +146,9 @@
       "reactions": 100
     },
     {
-      "id": "hn-51148809",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "summary": "Discussion with 15 upvotes and 0 comments on Hacker News.",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T16:58:18.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 15
-    },
-    {
       "id": "hn-51147917",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Discussion with 401 upvotes and 411 comments on Hacker News.",
+      "summary": "Discussion with 531 upvotes and 481 comments on Hacker News.",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -143,25 +156,12 @@
       "publishedAt": "2027-01-01T15:43:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 401
-    },
-    {
-      "id": "hn-51147904",
-      "title": "Italian Radio 1983: A technical discussion",
-      "summary": "Discussion with 25 upvotes and 3 comments on Hacker News.",
-      "url": "https://nihilarity.com/reconstructing-rock-time/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T15:42:15.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 25
+      "reactions": 531
     },
     {
       "id": "hn-51147014",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "Discussion with 59 upvotes and 79 comments on Hacker News.",
+      "summary": "Discussion with 403 upvotes and 357 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,12 +169,12 @@
       "publishedAt": "2027-01-01T14:12:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 59
+      "reactions": 403
     },
     {
       "id": "hn-51146566",
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "summary": "Discussion with 110 upvotes and 87 comments on Hacker News.",
+      "summary": "Discussion with 197 upvotes and 99 comments on Hacker News.",
       "url": "https://ooopsie.dev/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -182,20 +182,20 @@
       "publishedAt": "2027-01-01T13:29:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 110
+      "reactions": 197
     },
     {
-      "id": "hn-51146184",
-      "title": "localhost has automatic subdomains",
-      "summary": "Discussion with 823 upvotes and 188 comments on Hacker News.",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "id": "hn-51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Discussion with 466 upvotes and 950 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
       "category": "ai",
-      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 823
+      "reactions": 466
     },
     {
       "id": "devto-5427763",
@@ -208,20 +208,7 @@
       "publishedAt": "2027-01-01T10:39:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
       "readTime": "6 min read",
-      "reactions": 57
-    },
-    {
-      "id": "hn-51142435",
-      "title": "We got a copy of a scammer's computer drive",
-      "summary": "Discussion with 21 upvotes and 3 comments on Hacker News.",
-      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T03:22:05.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 21
+      "reactions": 59
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -315,6 +302,19 @@
       "reactions": 41
     },
     {
+      "id": "hn-51130128",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "summary": "Discussion with 53 upvotes and 7 comments on Hacker News.",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2026-12-31T08:43:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 53
+    },
+    {
       "id": "devto-5421481",
       "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
       "summary": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
@@ -351,7 +351,7 @@
       "publishedAt": "2026-12-30T17:22:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
       "readTime": "6 min read",
-      "reactions": 120
+      "reactions": 122
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -429,7 +429,7 @@
       "publishedAt": "2026-12-29T18:22:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "9 min read",
-      "reactions": 57
+      "reactions": 59
     },
     {
       "id": "devto-5400892",
@@ -473,7 +473,7 @@
     {
       "id": "hn-51092557",
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "summary": "Discussion with 29 upvotes and 5 comments on Hacker News.",
+      "summary": "Discussion with 169 upvotes and 44 comments on Hacker News.",
       "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -481,7 +481,7 @@
       "publishedAt": "2026-12-28T19:09:21.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 29
+      "reactions": 169
     },
     {
       "id": "devto-5386115",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 57
+      "reactions": 58
     },
     {
       "id": "devto-5393200",
@@ -520,7 +520,7 @@
       "publishedAt": "2026-12-28T03:42:10Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5j1t65wktz506zz81sxl.png",
       "readTime": "3 min read",
-      "reactions": 77
+      "reactions": 78
     },
     {
       "id": "devto-5388156",
@@ -533,7 +533,7 @@
       "publishedAt": "2026-12-27T22:23:34Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
       "readTime": "6 min read",
-      "reactions": 105
+      "reactions": 106
     },
     {
       "id": "devto-5376311",
