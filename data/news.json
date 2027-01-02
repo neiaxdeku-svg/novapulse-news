@@ -1,11 +1,76 @@
 {
-  "updatedAt": "2027-01-02T04:51:45.459Z",
+  "updatedAt": "2027-01-02T13:00:30.030Z",
   "totalArticles": 55,
   "articles": [
     {
+      "id": "hn-51159201",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "summary": "Discussion with 6 upvotes and 2 comments on Hacker News.",
+      "url": "https://42-decks.vercel.app/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T12:08:03.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 6
+    },
+    {
+      "id": "hn-51159124",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "summary": "Discussion with 67 upvotes and 41 comments on Hacker News.",
+      "url": "https://data.pewdiepie.com/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 67
+    },
+    {
+      "id": "hn-51159069",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "summary": "Discussion with 21 upvotes and 12 comments on Hacker News.",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "ai",
+      "publishedAt": "2027-01-02T11:48:35.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 21
+    },
+    {
+      "id": "hn-51157653",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "summary": "Discussion with 127 upvotes and 39 comments on Hacker News.",
+      "url": "https://font.subf.dev/?v=8",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T08:15:53.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 127
+    },
+    {
+      "id": "hn-51156787",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "summary": "Discussion with 400 upvotes and 152 comments on Hacker News.",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2027-01-02T05:49:21.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 400
+    },
+    {
       "id": "hn-51156201",
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "summary": "Discussion with 5 upvotes and 1 comments on Hacker News.",
+      "summary": "Discussion with 216 upvotes and 76 comments on Hacker News.",
       "url": "https://ghost.hack.build",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -13,12 +78,12 @@
       "publishedAt": "2027-01-02T04:13:42.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 5
+      "reactions": 216
     },
     {
       "id": "hn-51155532",
       "title": "Stewart Brand has died",
-      "summary": "Discussion with 183 upvotes and 34 comments on Hacker News.",
+      "summary": "Discussion with 621 upvotes and 109 comments on Hacker News.",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -26,25 +91,12 @@
       "publishedAt": "2027-01-02T02:42:33.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 183
-    },
-    {
-      "id": "hn-51155182",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "summary": "Discussion with 173 upvotes and 83 comments on Hacker News.",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-02T01:59:26.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 173
+      "reactions": 621
     },
     {
       "id": "hn-51154827",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "Discussion with 112 upvotes and 45 comments on Hacker News.",
+      "summary": "Discussion with 315 upvotes and 157 comments on Hacker News.",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -52,59 +104,7 @@
       "publishedAt": "2027-01-02T01:14:47.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 112
-    },
-    {
-      "id": "hn-51154626",
-      "title": "OpenAudible has been discontinued",
-      "summary": "Discussion with 58 upvotes and 28 comments on Hacker News.",
-      "url": "https://openaudible.org/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-02T00:52:42.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 58
-    },
-    {
-      "id": "hn-51153027",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "summary": "Discussion with 81 upvotes and 129 comments on Hacker News.",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T22:25:11.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 81
-    },
-    {
-      "id": "hn-51152038",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "Discussion with 180 upvotes and 31 comments on Hacker News.",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2027-01-01T20:54:03.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 180
-    },
-    {
-      "id": "hn-51151577",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "summary": "Discussion with 190 upvotes and 62 comments on Hacker News.",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "gadgets",
-      "publishedAt": "2027-01-01T20:14:16.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 190
+      "reactions": 315
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -120,9 +120,22 @@
       "reactions": 100
     },
     {
+      "id": "devto-5433758",
+      "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027  I published 40...",
+      "url": "https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck",
+      "source": "Dev Community",
+      "sourceUrl": "https://dev.to",
+      "category": "ai",
+      "publishedAt": "2027-01-01T17:44:28Z",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98frdsfdc5uf8jlscuy2.png",
+      "readTime": "5 min read",
+      "reactions": 16
+    },
+    {
       "id": "hn-51148915",
       "title": "TRELLIS.3",
-      "summary": "Discussion with 740 upvotes and 243 comments on Hacker News.",
+      "summary": "Discussion with 828 upvotes and 255 comments on Hacker News.",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -130,7 +143,7 @@
       "publishedAt": "2027-01-01T17:06:58.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 740
+      "reactions": 828
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -148,7 +161,7 @@
     {
       "id": "hn-51147917",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Discussion with 531 upvotes and 481 comments on Hacker News.",
+      "summary": "Discussion with 641 upvotes and 553 comments on Hacker News.",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -156,12 +169,12 @@
       "publishedAt": "2027-01-01T15:43:02.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 531
+      "reactions": 641
     },
     {
       "id": "hn-51147014",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "Discussion with 403 upvotes and 357 comments on Hacker News.",
+      "summary": "Discussion with 609 upvotes and 537 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
@@ -169,33 +182,7 @@
       "publishedAt": "2027-01-01T14:12:19.000Z",
       "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 403
-    },
-    {
-      "id": "hn-51146566",
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "summary": "Discussion with 197 upvotes and 99 comments on Hacker News.",
-      "url": "https://ooopsie.dev/",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2027-01-01T13:29:19.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 197
-    },
-    {
-      "id": "hn-51146328",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "Discussion with 466 upvotes and 950 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2027-01-01T13:04:49.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 466
+      "reactions": 609
     },
     {
       "id": "devto-5427763",
@@ -208,7 +195,7 @@
       "publishedAt": "2027-01-01T10:39:00Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
       "readTime": "6 min read",
-      "reactions": 59
+      "reactions": 65
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -299,20 +286,20 @@
       "publishedAt": "2026-12-31T11:12:50Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepyfvp5t7483apsmqkcn.png",
       "readTime": "6 min read",
-      "reactions": 41
+      "reactions": 43
     },
     {
-      "id": "hn-51130128",
-      "title": "Turn your Mermaid architecture into claymotion",
-      "summary": "Discussion with 53 upvotes and 7 comments on Hacker News.",
-      "url": "https://suvirbhargav.github.io/claymaid/",
+      "id": "hn-51130398",
+      "title": "How many hours does it take to make a friend?",
+      "summary": "Discussion with 90 upvotes and 45 comments on Hacker News.",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "category": "ai",
-      "publishedAt": "2026-12-31T08:43:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+      "category": "dev",
+      "publishedAt": "2026-12-31T09:24:37.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
       "readTime": "3 min read",
-      "reactions": 53
+      "reactions": 90
     },
     {
       "id": "devto-5421481",
@@ -326,6 +313,32 @@
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2c8e4pbopfai6y1hv75o.png",
       "readTime": "2 min read",
       "reactions": 48
+    },
+    {
+      "id": "hn-51126426",
+      "title": "My 250-kilowatt home radar system",
+      "summary": "Discussion with 112 upvotes and 11 comments on Hacker News.",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T23:56:19.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 112
+    },
+    {
+      "id": "hn-51122560",
+      "title": "3D printing: How we print our own server parts",
+      "summary": "Discussion with 179 upvotes and 86 comments on Hacker News.",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T18:55:50.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 179
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -351,7 +364,7 @@
       "publishedAt": "2026-12-30T17:22:49Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
       "readTime": "6 min read",
-      "reactions": 122
+      "reactions": 124
     },
     {
       "id": "tc-aHR0cHM6Ly90ZWNo",
@@ -367,6 +380,19 @@
       "reactions": 100
     },
     {
+      "id": "hn-51120632",
+      "title": "Fonts Can Do What?",
+      "summary": "Discussion with 26 upvotes and 0 comments on Hacker News.",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "category": "dev",
+      "publishedAt": "2026-12-30T16:18:18.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+      "readTime": "3 min read",
+      "reactions": 26
+    },
+    {
       "id": "devto-5415969",
       "title": "Vibe Coding, Where Are You? In My Personal Toolbox.",
       "summary": "This is my last post of 2026 and my first post for The Startup Café. While typing this, it reminded...",
@@ -380,29 +406,16 @@
       "reactions": 37
     },
     {
-      "id": "devto-5393354",
-      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
-      "summary": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a...",
-      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
-      "source": "Dev Community",
-      "sourceUrl": "https://dev.to",
-      "category": "ai",
-      "publishedAt": "2026-12-30T02:15:00Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqq1nr74aehpimism407.jpg",
-      "readTime": "9 min read",
-      "reactions": 21
-    },
-    {
       "id": "devto-5409740",
-      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
-      "summary": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…",
+      "title": "My agent team costs 7x one chat. Here is what it bought.",
+      "summary": "Same ticket, 5 runs each. One Sonnet chat averaged $0.12, my agent team $0.82. Two extra sentences in the chat's prompt bought most of the difference for 4…",
       "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
       "source": "Dev Community",
       "sourceUrl": "https://dev.to",
       "category": "ai",
       "publishedAt": "2026-12-30T00:47:42Z",
-      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fc366631c-f2a9-4ef7-80ee-9f8ad145b0c5%2Fpublic",
-      "readTime": "7 min read",
+      "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2F1c45bb56-c481-4a8d-8928-f584af4ff8b7%2Fpublic",
+      "readTime": "8 min read",
       "reactions": 25
     },
     {
@@ -429,7 +442,7 @@
       "publishedAt": "2026-12-29T18:22:09Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
       "readTime": "9 min read",
-      "reactions": 59
+      "reactions": 65
     },
     {
       "id": "devto-5400892",
@@ -442,7 +455,7 @@
       "publishedAt": "2026-12-29T04:30:25Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
       "readTime": "9 min read",
-      "reactions": 132
+      "reactions": 143
     },
     {
       "id": "devto-5393345",
@@ -471,19 +484,6 @@
       "reactions": 32
     },
     {
-      "id": "hn-51092557",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "summary": "Discussion with 169 upvotes and 44 comments on Hacker News.",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "category": "dev",
-      "publishedAt": "2026-12-28T19:09:21.000Z",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-      "readTime": "3 min read",
-      "reactions": 169
-    },
-    {
       "id": "devto-5386115",
       "title": "Trying to Get Hired While AI Writes the Code?",
       "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
@@ -494,7 +494,7 @@
       "publishedAt": "2026-12-28T10:07:35Z",
       "imageUrl": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png",
       "readTime": "4 min read",
-      "reactions": 58
+      "reactions": 59
     },
     {
       "id": "devto-5393200",
